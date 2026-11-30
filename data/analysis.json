@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T11:10:00Z",
-  "price": 3659,
-  "change": 0.4,
-  "priceTime": "30 nov. · 12h10 Paris (3 659 $ selon Trading Economics, +0,41 % ; plus haut du jour vers 3 700 $ ; vers 3 687 $ en début de matinée selon Mitrade)",
+  "updatedAt": "2026-11-30T12:10:00Z",
+  "price": 3651,
+  "change": 0.2,
+  "priceTime": "30 nov. · 13h10 Paris (3 650–3 652 $ selon Trading Economics, +0,2 % ; plus de 3 663 $ en début de matinée selon Goodreturns)",
   "bias": "sell",
   "biasLabel": "Baissier (l'or rejeté sous 3 700)",
-  "summary": "L'or a touché presque 3 700 $ tôt ce lundi puis a reculé : il tourne vers 3 659 $ (+0,4 %, Trading Economics), soutenu par le rebond des valeurs technologiques qui calme les ventes forcées. La résistance 3 679–3 694 tient (Mitrade) : le plan de vente 3 700–3 730 reste en attente, sans signal. Le fond reste lourd : dollar vers 104,3, taux américains vers 4,93 %, une hausse de la Fed le 9 décembre est entièrement attendue et une hausse d'un demi-point en janvier est jugée probable à 68 % (Trading Economics). Supports proches vers 3 653 puis 3 583–3 600 ; achats de la Chine et demande physique soutiennent les baisses. Semaine chargée : ISM et JOLTS mardi, ADP mercredi et l'emploi américain vendredi 4 décembre (90 000 à 100 000 postes attendus).",
+  "summary": "L'or s'essouffle sous 3 700 $ : il revient vers 3 651 $ (+0,2 %, Trading Economics) après être monté au-dessus de 3 663 $ ce matin (Goodreturns). Le rebond des valeurs technologiques limite les ventes forcées, mais le dollar reste au-dessus de 104 (104,27), au plus haut depuis mars 2025, et le taux américain à 10 ans tourne vers 4,92 %. Une hausse de la Fed le 9 décembre est entièrement attendue, et une hausse d'un demi-point en janvier est jugée probable à 68 % (Trading Economics). Le biais reste vendeur sous 3 700 : aucun plan n'est touché, la vente 3 700–3 730 et l'achat 3 600–3 612 restent en attente. Semaine chargée : ISM et JOLTS mardi, ADP mercredi et l'emploi américain vendredi 4 décembre.",
   "setups": [
     {
       "side": "sell",
@@ -312,7 +312,7 @@
     {
       "name": "Rendement américain à 10 ans",
       "impact": -1,
-      "text": "Le 10 ans a fini vendredi vers 4,94 %, après un plus bas de 4,801 % ; niveau clé 4,863 %, moyenne 50 jours 5,067 % (FXEmpire, FinanceFeeds). Des taux hauts pèsent sur l'or. Lundi matin : 10 ans vers 4,93 % (Trading Economics)."
+      "text": "Le 10 ans a fini vendredi vers 4,94 %, après un plus bas de 4,801 % ; niveau clé 4,863 %, moyenne 50 jours 5,067 % (FXEmpire, FinanceFeeds). Des taux hauts pèsent sur l'or. Lundi midi : 10 ans vers 4,92 % (Trading Economics)."
     },
     {
       "name": "Banque d'Angleterre",
@@ -462,8 +462,12 @@
   ],
   "sources": [
     {
-      "title": "Trading Economics : l'or à 3 659 $ (+0,41 %) porté par le rebond des valeurs technologiques, hausse de la Fed en décembre intégrée, 68 % pour un demi-point en janvier (30 nov.)",
+      "title": "Trading Economics : l'or vers 3 650–3 652 $ (+0,2 %), dollar 104,27, hausse de la Fed en décembre intégrée, 68 % pour un demi-point en janvier (30 nov.)",
       "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "Goodreturns : l'or au comptant au-dessus de 3 663 $ ce matin, dollar au-dessus de 104 (plus haut depuis mars 2025), Brent vers 92 $ (30 nov.)",
+      "url": "https://www.goodreturns.in/news/gold-silver-rate-today-30-11-2026-live-updates-spot-gold-silver-price-mcx-gold-24k-22k-18k-gold-rate-1550415.html"
     },
     {
       "title": "Mitrade : l'or vers 3 686,70 $ ce matin, résistances 3 679–3 694 / 3 760–3 785, supports 3 583–3 600 / 3 500–3 520, NFP attendu à 90 000–100 000 (30 nov.)",
