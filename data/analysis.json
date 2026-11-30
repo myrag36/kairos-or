@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T09:10:00Z",
-  "price": 3657,
-  "change": 0.1,
-  "priceTime": "30 nov. · 10h10 Paris (3 655 $ à 8h09 GMT selon FXBrokerTrust ; 3 658,63 $ à 5h45 GMT selon Gulf News ; plus haut du jour vers 3 700 $ ; clôture de vendredi 3 653 $)",
+  "updatedAt": "2026-11-30T10:10:00Z",
+  "price": 3651,
+  "change": 0.2,
+  "priceTime": "30 nov. · 11h10 Paris (3 651 $ selon Trading Economics, +0,19 % ; plus haut du jour vers 3 700 $ ; clôture de vendredi 3 653 $)",
   "bias": "sell",
   "biasLabel": "Baissier (l'or rejeté sous 3 700)",
-  "summary": "L'or a touché presque 3 700 $ tôt ce lundi (+1,4 % au plus haut selon Gulf News), puis a rendu l'essentiel de ses gains : il revient vers 3 655–3 660 $. La résistance 3 679–3 700 tient (Mitrade) : le plan de vente 3 700–3 730 reste en attente, sans signal pour l'instant. Le fond reste lourd : troisième baisse mensuelle en vue, inflation d'octobre plus forte que prévu, et une hausse de la Fed le 9 décembre est presque certaine, avec jusqu'à trois autres hausses possibles (Gulf News). Les achats de la Chine et la demande physique en Asie soutiennent les baisses ; JPMorgan vise 4 600 $ fin 2027 (FXBrokerTrust). Semaine chargée : ISM et JOLTS mardi, ADP mercredi et l'emploi américain vendredi 4 décembre.",
+  "summary": "L'or a touché presque 3 700 $ tôt ce lundi puis a rendu ses gains : il tourne vers 3 650 $ (+0,2 %, Trading Economics). La résistance 3 700 tient (FinScans, Mitrade) : le plan de vente 3 700–3 730 reste en attente, sans signal. Le fond reste lourd : dollar vers 104,3, 10 ans vers 4,93 %, une hausse de la Fed le 9 décembre est entièrement attendue et une hausse d'un demi-point en janvier est jugée probable à 68 % (Trading Economics). Les achats de la Chine et la demande physique soutiennent les baisses ; support proche vers 3 653 (moyenne 50 périodes) puis 3 600. Semaine chargée : ISM et JOLTS mardi, ADP mercredi et l'emploi américain vendredi 4 décembre.",
   "setups": [
     {
       "side": "sell",
@@ -22,7 +22,7 @@
         3600
       ],
       "invalidAbove": 3766,
-      "note": "Plan gardé : l'or a touché presque 3 700 ce matin puis est retombé vers 3 655 (Gulf News, FXBrokerTrust), sans entrer dans la zone. Attendre une remontée dans 3 700–3 730 et une bougie 1 h de rejet. Résistances : 3 679–3 694 (Mitrade), 3 697 (FXEmpire, 50 % de la baisse), S1 journalier 3 754 (Babypips). Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan."
+      "note": "Plan gardé : l'or a touché presque 3 700 ce matin puis est retombé vers 3 650 (Gulf News, Trading Economics), sans entrer dans la zone. Attendre une remontée dans 3 700–3 730 et une bougie 1 h de rejet. Résistances : 3 679–3 694 (Mitrade), 3 697 (FXEmpire, 50 % de la baisse), S1 journalier 3 754 (Babypips). Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan."
     },
     {
       "side": "sell",
@@ -39,7 +39,7 @@
         3760
       ],
       "invalidAbove": 3862,
-      "note": "Plan gardé : l'or est vers 3 675, environ 160 $ sous la zone ; le plan attend un fort rebond. Au-dessus de 3 697, FXEmpire vise 3 784 et Mitrade 3 760–3 785, puis 3 860–3 890. Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan."
+      "note": "Plan gardé : l'or est vers 3 650, environ 180 $ sous la zone ; le plan attend un fort rebond. Au-dessus de 3 697, FXEmpire vise 3 784 et Mitrade 3 760–3 785, puis 3 860–3 890. Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan."
     },
     {
       "side": "sell",
@@ -56,7 +56,7 @@
         3905
       ],
       "invalidAbove": 4020,
-      "note": "Plan gardé : l'or est vers 3 675, environ 320 $ sous la zone, peu probable à court terme. Ancien plancher 4 000 devenu résistance, moyenne 50 jours vers 4 018 (FXEmpire). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Objectif 1 vers 3 945, objectif 2 avant 3 905. Une clôture 1 h au-dessus de 4 020 annule le plan."
+      "note": "Plan gardé : l'or est vers 3 650, environ 345 $ sous la zone, peu probable à court terme. Ancien plancher 4 000 devenu résistance, moyenne 50 jours vers 4 018 (FXEmpire). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Objectif 1 vers 3 945, objectif 2 avant 3 905. Une clôture 1 h au-dessus de 4 020 annule le plan."
     },
     {
       "side": "buy",
@@ -73,7 +73,7 @@
         3690
       ],
       "invalidBelow": 3585,
-      "note": "Plan gardé : l'or est vers 3 675, au-dessus de la zone 3 600–3 612 ; 3 585 n'a pas été cassé. Support Mitrade 3 583–3 600, pivot FXEmpire 3 595. Plan à contre-sens du biais, donc taille réduite. Stop sous 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan."
+      "note": "Plan gardé : l'or est vers 3 650, au-dessus de la zone 3 600–3 612 ; 3 585 n'a pas été cassé. Support Mitrade 3 583–3 600, pivot FXEmpire 3 595. Plan à contre-sens du biais, donc taille réduite. Stop sous 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan."
     }
   ],
   "levels": [
@@ -307,12 +307,12 @@
     {
       "name": "Fed et taux directeurs",
       "impact": -1,
-      "text": "Taux à 3,75–4 %. La hausse d'un quart de point les 8–9 décembre est presque entièrement attendue (CME FedWatch via Reuters, 30 nov.) ; 92 % sur les marchés de prédiction Robinhood (FinanceFeeds). Les marchés voient aussi 66 % de chances d'une hausse d'un demi-point en janvier (Rallies). Des analystes craignent une erreur de politique : resserrer face à une inflation venue de l'énergie et des droits de douane (Mitrade). Les marchés voient jusqu'à trois autres hausses dans ce cycle ; inflation d'octobre plus forte que prévu pour le troisième mois de suite (Gulf News)."
+      "text": "Taux à 3,75–4 %. La hausse d'un quart de point les 8–9 décembre est presque entièrement attendue (CME FedWatch via Reuters, 30 nov.) ; 92 % sur les marchés de prédiction Robinhood (FinanceFeeds). Les marchés voient aussi 66 % de chances d'une hausse d'un demi-point en janvier (Rallies). Des analystes craignent une erreur de politique : resserrer face à une inflation venue de l'énergie et des droits de douane (Mitrade). Les marchés voient jusqu'à trois autres hausses dans ce cycle ; inflation d'octobre plus forte que prévu pour le troisième mois de suite (Gulf News). Trading Economics (30 nov.) : hausse de décembre entièrement intégrée, 68 % de chances d'un demi-point en janvier."
     },
     {
       "name": "Rendement américain à 10 ans",
       "impact": -1,
-      "text": "Le 10 ans a fini vendredi vers 4,94 %, après un plus bas de 4,801 % ; niveau clé 4,863 %, moyenne 50 jours 5,067 % (FXEmpire, FinanceFeeds). Des taux hauts pèsent sur l'or."
+      "text": "Le 10 ans a fini vendredi vers 4,94 %, après un plus bas de 4,801 % ; niveau clé 4,863 %, moyenne 50 jours 5,067 % (FXEmpire, FinanceFeeds). Des taux hauts pèsent sur l'or. Lundi matin : 10 ans vers 4,93 % (Trading Economics)."
     },
     {
       "name": "Banque d'Angleterre",
@@ -332,7 +332,7 @@
     {
       "name": "Dollar",
       "impact": -1,
-      "text": "L'indice du dollar a fini vendredi vers 104,04 (plus haut récent 104,53, FXEmpire) et approche lundi un plus haut de 20 mois (Reuters via FXEmpire). Un dollar fort freine le rebond de l'or. Lundi matin : indice Bloomberg du dollar +0,1 % (Gulf News)."
+      "text": "L'indice du dollar a fini vendredi vers 104,04 (plus haut récent 104,53, FXEmpire) et approche lundi un plus haut de 20 mois (Reuters via FXEmpire). Un dollar fort freine le rebond de l'or. Lundi matin : indice Bloomberg du dollar +0,1 % (Gulf News). Vers 11h Paris : indice du dollar à 104,32 (+0,3 %, Trading Economics)."
     },
     {
       "name": "Élections de mi-mandat",
@@ -347,7 +347,7 @@
     {
       "name": "Technique",
       "impact": -1,
-      "text": "Lundi, l'or a touché presque 3 700 puis est revenu vers 3 655 (Gulf News, FXBrokerTrust) : la résistance 3 679–3 694 (Mitrade) et 3 697 (FXEmpire) tient. Au-dessus, 3 754 (Babypips) puis 3 760–3 785 (Mitrade). Supports 3 652, puis pivot 3 595 (FXEmpire), 3 583–3 600 (Mitrade), plus bas de novembre vers 3 426–3 442. RSI journalier vers 40, hebdomadaire vers 35 (Babypips) ; moyennes 100 et 200 jours au-dessus du prix, tendance journalière baissière sous une ligne descendante depuis février (Babypips). La tendance de fond reste baissière sous 3 700."
+      "text": "Lundi, l'or a touché presque 3 700 puis est revenu vers 3 655 (Gulf News, FXBrokerTrust) : la résistance 3 679–3 694 (Mitrade) et 3 697 (FXEmpire) tient. Au-dessus, 3 754 (Babypips) puis 3 760–3 785 (Mitrade). Supports 3 652, puis pivot 3 595 (FXEmpire), 3 583–3 600 (Mitrade), plus bas de novembre vers 3 426–3 442. RSI journalier vers 40, hebdomadaire vers 35 (Babypips) ; moyennes 100 et 200 jours au-dessus du prix, tendance journalière baissière sous une ligne descendante depuis février (Babypips). La tendance de fond reste baissière sous 3 700. Moyenne 50 périodes vers 3 653 et retracement 23,6 % vers 3 601 (FinScans, 30 nov.)."
     },
     {
       "name": "Achats des banques centrales",
@@ -462,6 +462,18 @@
   ],
   "sources": [
     {
+      "title": "Trading Economics : l'or à 3 651 $ (+0,19 %), dollar 104,32, 10 ans 4,93 %, 68 % de chances d'un demi-point en janvier (30 nov.)",
+      "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "FinScans (d'après FXStreet) : l'or bute sur 3 700 $, supports 3 653 (moyenne 50 périodes) et 3 601 (30 nov., 4h31 UTC)",
+      "url": "https://finscans.com/news/2026/11/30/gold-stalls-near-3700-as-fed-hike-bets-and-geopolitical"
+    },
+    {
+      "title": "Mitrade : l'or approche 3 700 $, support 3 600, résistances 3 700 / 3 800 / 3 870",
+      "url": "https://www.mitrade.com/au/insights/commodity-analysis/gold-price/gold-price-nears-3700"
+    },
+    {
       "title": "Gulf News : l'or monte jusqu'à près de 3 700 $ puis revient à 3 658,63 $, troisième baisse mensuelle en vue (30 nov.)",
       "url": "https://gulfnews.com/your-money/uae-gold-edges-up-as-global-rally-lifts-bullion-but-poised-for-third-monthly-decline-1.500765734"
     },
@@ -480,10 +492,6 @@
     {
       "title": "Reuters via MarketScreener : l'or vers une troisième baisse mensuelle, regard tourné vers l'emploi américain (30 nov.)",
       "url": "https://www.marketscreener.com/news/gold-poised-for-third-monthly-decline-as-focus-shifts-to-us-jobs-data-ce7851dedb8bf424"
-    },
-    {
-      "title": "FXEmpire : la Chine continue d'acheter, l'or peut-il passer 3 697 $ ? (30 nov.)",
-      "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-china-keeps-buying-can-gold-clear-3697-1648389"
     }
   ]
 }
