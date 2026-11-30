@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T10:10:00Z",
-  "price": 3651,
-  "change": 0.2,
-  "priceTime": "30 nov. · 11h10 Paris (3 651 $ selon Trading Economics, +0,19 % ; plus haut du jour vers 3 700 $ ; clôture de vendredi 3 653 $)",
+  "updatedAt": "2026-11-30T11:10:00Z",
+  "price": 3659,
+  "change": 0.4,
+  "priceTime": "30 nov. · 12h10 Paris (3 659 $ selon Trading Economics, +0,41 % ; plus haut du jour vers 3 700 $ ; vers 3 687 $ en début de matinée selon Mitrade)",
   "bias": "sell",
   "biasLabel": "Baissier (l'or rejeté sous 3 700)",
-  "summary": "L'or a touché presque 3 700 $ tôt ce lundi puis a rendu ses gains : il tourne vers 3 650 $ (+0,2 %, Trading Economics). La résistance 3 700 tient (FinScans, Mitrade) : le plan de vente 3 700–3 730 reste en attente, sans signal. Le fond reste lourd : dollar vers 104,3, 10 ans vers 4,93 %, une hausse de la Fed le 9 décembre est entièrement attendue et une hausse d'un demi-point en janvier est jugée probable à 68 % (Trading Economics). Les achats de la Chine et la demande physique soutiennent les baisses ; support proche vers 3 653 (moyenne 50 périodes) puis 3 600. Semaine chargée : ISM et JOLTS mardi, ADP mercredi et l'emploi américain vendredi 4 décembre.",
+  "summary": "L'or a touché presque 3 700 $ tôt ce lundi puis a reculé : il tourne vers 3 659 $ (+0,4 %, Trading Economics), soutenu par le rebond des valeurs technologiques qui calme les ventes forcées. La résistance 3 679–3 694 tient (Mitrade) : le plan de vente 3 700–3 730 reste en attente, sans signal. Le fond reste lourd : dollar vers 104,3, taux américains vers 4,93 %, une hausse de la Fed le 9 décembre est entièrement attendue et une hausse d'un demi-point en janvier est jugée probable à 68 % (Trading Economics). Supports proches vers 3 653 puis 3 583–3 600 ; achats de la Chine et demande physique soutiennent les baisses. Semaine chargée : ISM et JOLTS mardi, ADP mercredi et l'emploi américain vendredi 4 décembre (90 000 à 100 000 postes attendus).",
   "setups": [
     {
       "side": "sell",
@@ -22,7 +22,7 @@
         3600
       ],
       "invalidAbove": 3766,
-      "note": "Plan gardé : l'or a touché presque 3 700 ce matin puis est retombé vers 3 650 (Gulf News, Trading Economics), sans entrer dans la zone. Attendre une remontée dans 3 700–3 730 et une bougie 1 h de rejet. Résistances : 3 679–3 694 (Mitrade), 3 697 (FXEmpire, 50 % de la baisse), S1 journalier 3 754 (Babypips). Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan."
+      "note": "Plan gardé : l'or a touché presque 3 700 ce matin puis est retombé vers 3 659 (Gulf News, Trading Economics), sans entrer dans la zone. Attendre une remontée dans 3 700–3 730 et une bougie 1 h de rejet. Résistances : 3 679–3 694 (Mitrade), 3 697 (FXEmpire, 50 % de la baisse), S1 journalier 3 754 (Babypips). Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan."
     },
     {
       "side": "sell",
@@ -73,7 +73,7 @@
         3690
       ],
       "invalidBelow": 3585,
-      "note": "Plan gardé : l'or est vers 3 650, au-dessus de la zone 3 600–3 612 ; 3 585 n'a pas été cassé. Support Mitrade 3 583–3 600, pivot FXEmpire 3 595. Plan à contre-sens du biais, donc taille réduite. Stop sous 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan."
+      "note": "Plan gardé : l'or est vers 3 659, au-dessus de la zone 3 600–3 612 ; 3 585 n'a pas été cassé. Support Mitrade 3 583–3 600, pivot FXEmpire 3 595. Plan à contre-sens du biais, donc taille réduite. Stop sous 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan."
     }
   ],
   "levels": [
@@ -462,8 +462,12 @@
   ],
   "sources": [
     {
-      "title": "Trading Economics : l'or à 3 651 $ (+0,19 %), dollar 104,32, 10 ans 4,93 %, 68 % de chances d'un demi-point en janvier (30 nov.)",
+      "title": "Trading Economics : l'or à 3 659 $ (+0,41 %) porté par le rebond des valeurs technologiques, hausse de la Fed en décembre intégrée, 68 % pour un demi-point en janvier (30 nov.)",
       "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "Mitrade : l'or vers 3 686,70 $ ce matin, résistances 3 679–3 694 / 3 760–3 785, supports 3 583–3 600 / 3 500–3 520, NFP attendu à 90 000–100 000 (30 nov.)",
+      "url": "https://www.mitrade.com/insights/commodity-analysis/gold/wall-street-bullish-gold-above-3600"
     },
     {
       "title": "FinScans (d'après FXStreet) : l'or bute sur 3 700 $, supports 3 653 (moyenne 50 périodes) et 3 601 (30 nov., 4h31 UTC)",
