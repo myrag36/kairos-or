@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T19:06:00Z",
-  "price": 3634,
-  "change": -0.3,
-  "priceTime": "30 nov. · 20h06 Paris (3 634–3 636 $ selon Trading Economics, -0,23 à -0,27 %)",
+  "updatedAt": "2026-11-30T20:06:00Z",
+  "price": 3635,
+  "change": -0.5,
+  "priceTime": "30 nov. · 19h59 Paris (Kitco 3 635 $, -0,49 % ; Trading Economics 3 629–3 631 $, -0,37 à -0,40 %)",
   "bias": "sell",
   "biasLabel": "Baissier (l'or reste sous 3 700)",
-  "summary": "L'or recule un peu vers 3 634 $ (-0,3 % sur la journée, Trading Economics), loin du plus haut de séance proche de 3 700 $ qui n'a pas tenu. Le dollar reste fort vers 104,44 (+0,40 %), près d'un plus haut de 20 mois, et le taux américain à 10 ans est vers 4,94 %. La hausse de la Fed le 9 décembre est presque certaine (99,6 % selon CME Group via LiteFinance), et un demi-point en janvier est jugé probable à 68 % (Trading Economics). Le biais reste vendeur sous 3 700 : aucun plan n'est invalidé, l'or tient juste au-dessus du support 3 623 (RoboForex) sans toucher la zone d'achat 3 600–3 612. Semaine chargée : ISM mardi, ADP mercredi et l'emploi américain vendredi 4 décembre.",
+  "summary": "L'or reste vers 3 635 $ (-0,5 % sur la journée, Kitco à 19h59 Paris), entre un plus bas du jour à 3 607,70 et un plus haut à 3 703,70 qui n'a pas tenu. Le dollar reste ferme vers 104,39 (+0,36 %) et le taux américain à 10 ans est vers 4,93 % (Trading Economics). Les marchés jugent la hausse de la Fed du 9 décembre acquise et voient environ 68 % de chances d'un demi-point en janvier (Trading Economics). Le biais reste vendeur sous 3 700 : aucun plan n'est invalidé, la zone d'achat 3 600–3 612 a été frôlée dans la journée (plus bas 3 607,70) mais 3 585 n'a pas été cassé. Semaine chargée : ISM et JOLTS mardi, ADP mercredi et l'emploi américain vendredi 4 décembre.",
   "setups": [
     {
       "side": "sell",
@@ -73,7 +73,7 @@
         3690
       ],
       "invalidBelow": 3585,
-      "note": "Plan gardé : l'or est vers 3 640 (Trading Economics), à environ 30–40 $ au-dessus de 3 600–3 612, sans toucher la zone ; 3 585 n'a pas été cassé. Support InvestingCube 3 624,33 et RoboForex 3 623,20, puis 3 590 et 3 570,70 (RoboForex), retracement 23,6 % vers 3 601 (FinScans), support Mitrade 3 583–3 600, pivot FXEmpire 3 595. Plan à contre-sens du biais, donc taille réduite. Attendre la bougie 1 h haussière dans la zone, ne pas anticiper. Stop sous 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan."
+      "note": "Plan gardé : l'or est vers 3 635 (Kitco) ; la zone 3 600–3 612 a été touchée dans la journée (plus bas 3 607,70 selon Kitco), mais 3 585 n'a pas été cassé et le stop 3 578 n'a pas été touché. Support RoboForex 3 623,20, puis 3 590 et 3 570,70, retracement 23,6 % vers 3 601 (FinScans), support Mitrade 3 583–3 600, pivot FXEmpire 3 595. Plan à contre-sens du biais, donc taille réduite. Attendre une bougie 1 h haussière dans la zone, ne pas acheter au-dessus. Stop sous 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan."
     }
   ],
   "levels": [
@@ -467,8 +467,16 @@
   ],
   "sources": [
     {
-      "title": "Trading Economics : l'or vers 3 640–3 642 $ (-0,04 à -0,11 %), dollar 104,49 (+0,46 %), 10 ans 4,96 %, 68 % pour un demi-point en janvier (30 nov., soir)",
+      "title": "Kitco : l'or à 3 635 $ (-0,49 %), plus bas 3 607,70, plus haut 3 703,70 (30 nov., 13h59 New York)",
+      "url": "https://www.kitco.com/charts/gold"
+    },
+    {
+      "title": "Trading Economics : l'or vers 3 629–3 631 $ (-0,37 à -0,40 %), dollar 104,39 (+0,36 %), taux US 4,93 %, 68 % pour un demi-point en janvier (30 nov., soir)",
       "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "Fortune : l'or à 3 623 $ à 8h55 heure de New York, contre 3 654 $ le 27 nov. (30 nov.)",
+      "url": "https://fortune.com/article/current-price-of-gold-11-30-2026/"
     },
     {
       "title": "RoboForex : l'or vers 3 653 $, support 3 623,20 / 3 570,70, résistance 3 689 puis 3 727,60 / 3 780, hausse de la Fed à 99 % (30 nov.)",
@@ -521,14 +529,6 @@
     {
       "title": "Reuters via MarketScreener : l'or vers une troisième baisse mensuelle, regard tourné vers l'emploi américain (30 nov.)",
       "url": "https://www.marketscreener.com/news/gold-poised-for-third-monthly-decline-as-focus-shifts-to-us-jobs-data-ce7851dedb8bf424"
-    },
-    {
-      "title": "LiteFinance : supports 3 643 / 3 581, résistance 3 729,82, hausse Fed à 99,6 % (30 nov.)",
-      "url": "https://www.litefinance.org/blog/analysts-opinions/gold-price-prediction-forecast/daily-and-weekly/"
-    },
-    {
-      "title": "FXEmpire : l'or à 3 636,73 $ à 15h38 UTC (-1,55 %) (30 nov.)",
-      "url": "https://www.fxempire.com/commodities/gold"
     }
   ]
 }
