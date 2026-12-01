@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T17:05:00Z",
-  "price": 3610,
-  "change": -0.48,
-  "priceTime": "1er déc. · 18h05 Paris (Trading Economics 3 609,76 $, -0,48 % ; USAGOLD 3 608,39 $, -0,54 %)",
+  "updatedAt": "2026-12-01T18:05:00Z",
+  "price": 3598,
+  "change": -0.81,
+  "priceTime": "1er déc. · 19h05 Paris (Trading Economics 3 597–3 600 $, -0,75 à -0,83 %)",
   "bias": "sell",
   "biasLabel": "Baissier (l'or reste sous 3 700)",
-  "summary": "L'or reste vers 3 610 $ (-0,48 %, Trading Economics ; 3 608 $ selon USAGOLD) après l'ISM et les JOLTS de 16h Paris, plus forts que prévu. Le dollar tient vers 104,7 et le taux à 10 ans vers 5,06 % : la hausse de la Fed du 9 décembre reste donnée à 92–95 %. Le biais reste vendeur sous 3 700, aucun plan n'est invalidé. L'or est toujours dans la zone d'achat 3 600–3 612 : achat seulement sur une bougie 1 h haussière, à contre-sens du biais, en taille réduite ; une clôture 1 h sous 3 585 annule ce plan. RoboForex place la résistance 4 h à 3 685 et le support 4 h à 3 565.",
+  "summary": "L'or recule vers 3 598 $ (-0,8 %, Trading Economics), au plus bas de la journée, après l'ISM et les JOLTS de 16h Paris plus forts que prévu : environ 310 milliards de dollars ont quitté l'or et l'argent en un quart d'heure (COINOTAG). Le dollar tient vers 104,7 et le taux américain vers 5,06 % : la hausse de la Fed du 9 décembre reste donnée à 92–95 %. Le biais reste vendeur sous 3 700 et aucun plan n'est invalidé. L'or touche le bas de la zone d'achat 3 600–3 612 : achat seulement sur une bougie 1 h haussière, à contre-sens du biais, en taille réduite ; une clôture 1 h sous 3 585 annule ce plan. Sous 3 585, les supports suivants sont 3 565 (RoboForex) puis 3 550 (Kitco).",
   "setups": [
     {
       "side": "sell",
@@ -22,7 +22,7 @@
         3600
       ],
       "invalidAbove": 3766,
-      "note": "Plan gardé : l'or est vers 3 610, environ 95 $ sous la zone ; lundi, 3 700 a rejeté le prix (plus haut 3 703,70). Attendre une nouvelle remontée dans 3 700–3 730 et une bougie 1 h de rejet. Résistances : 3 679–3 694 (Mitrade), R1 3 704,69 (IC Markets), 3 720 (InvestingCube). Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan. FXEmpire place le pivot à 3 690 : une clôture au-dessus viserait 3 792."
+      "note": "Plan gardé : l'or est vers 3 598, environ 95 $ sous la zone ; lundi, 3 700 a rejeté le prix (plus haut 3 703,70). Attendre une nouvelle remontée dans 3 700–3 730 et une bougie 1 h de rejet. Résistances : 3 679–3 694 (Mitrade), R1 3 704,69 (IC Markets), 3 720 (InvestingCube). Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan. FXEmpire place le pivot à 3 690 : une clôture au-dessus viserait 3 792."
     },
     {
       "side": "sell",
@@ -39,7 +39,7 @@
         3760
       ],
       "invalidAbove": 3862,
-      "note": "Plan gardé : l'or est vers 3 610, environ 225 $ sous la zone ; le plan attend un fort rebond. Au-dessus de 3 697, FXEmpire vise 3 784 et Mitrade 3 760–3 785, puis 3 860–3 890. Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan. Moyenne 20 jours vers 3 834 et résistance majeure 3 837–3 870 (InvestingCube) confortent la zone."
+      "note": "Plan gardé : l'or est vers 3 598, environ 225 $ sous la zone ; le plan attend un fort rebond. Au-dessus de 3 697, FXEmpire vise 3 784 et Mitrade 3 760–3 785, puis 3 860–3 890. Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan. Moyenne 20 jours vers 3 834 et résistance majeure 3 837–3 870 (InvestingCube) confortent la zone."
     },
     {
       "side": "sell",
@@ -56,7 +56,7 @@
         3905
       ],
       "invalidAbove": 4020,
-      "note": "Plan gardé : l'or est vers 3 610, environ 390 $ sous la zone, peu probable à court terme. Ancien plancher 4 000 devenu résistance, moyenne 50 jours vers 4 018 (FXEmpire). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Objectif 1 vers 3 945, objectif 2 avant 3 905. Une clôture 1 h au-dessus de 4 020 annule le plan."
+      "note": "Plan gardé : l'or est vers 3 598, environ 390 $ sous la zone, peu probable à court terme. Ancien plancher 4 000 devenu résistance, moyenne 50 jours vers 4 018 (FXEmpire). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Objectif 1 vers 3 945, objectif 2 avant 3 905. Une clôture 1 h au-dessus de 4 020 annule le plan."
     },
     {
       "side": "buy",
@@ -73,7 +73,7 @@
         3690
       ],
       "invalidBelow": 3585,
-      "note": "Plan gardé : l'or reste dans la zone, vers 3 610 (Trading Economics, USAGOLD), sans source montrant une cassure de 3 585 ; le stop 3 578 n'a pas été touché. Attendre une bougie 1 h haussière dans 3 600–3 612 avant d'entrer. Support S1 3 584,14 (FXEmpire), pivot 3 590,75 (IC Markets), support 3 583–3 600 (Mitrade). Mitrade : une clôture 1 h sous 3 583 ouvrirait 3 500–3 520. Plan à contre-sens du biais, avec des chiffres US solides : taille réduite. Stop sous 3 578. Objectif 1 vers 3 650 (pivot FXEmpire 3 644), objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan."
+      "note": "Plan gardé mais fragile : l'or est vers 3 598, au bas de la zone, sous la pression du dollar après l'ISM et les JOLTS. Pas d'achat sans bougie 1 h haussière clôturant au-dessus de 3 600. Stop sous le support 3 584 (Kitco), à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690 (résistance Mitrade 3 673–3 693). Une clôture 1 h sous 3 585 annule le plan ; le support 4 h suivant est à 3 565 (RoboForex)."
     }
   ],
   "levels": [
@@ -332,7 +332,7 @@
     {
       "name": "Rendement américain à 10 ans",
       "impact": -1,
-      "text": "Le 10 ans monte vers 5,03–5,06 % après les chiffres de 16h Paris (4,99 % avant, FXEmpire ; 5,06 % selon Trading Economics en fin d'après-midi) ; il avait fini lundi vers 4,92 % (Reuters via ANC). Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or. Moyenne 50 jours 5,067 %, niveau clé 4,863 % (FXEmpire)."
+      "text": "Le 10 ans tient vers 5,06 % en fin de journée (5,057 %, Trading Economics), contre 4,99 % avant les chiffres de 16h Paris (FXEmpire) et 4,92 % lundi soir (Reuters via ANC). Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or."
     },
     {
       "name": "Banque d'Angleterre",
@@ -352,7 +352,7 @@
     {
       "name": "Dollar",
       "impact": -1,
-      "text": "L'indice du dollar tient vers 104,7 après l'ISM et les JOLTS (104,68 selon FXEmpire et Trading Economics, 104,43 avant les chiffres), près du plus haut de 20 mois. Le dollar a pris 2,4 % en novembre. Un dollar fort freine le rebond de l'or."
+      "text": "L'indice du dollar tient vers 104,7 (104,70, +0,30 %, Trading Economics), près du plus haut de 20 mois, après l'ISM et les JOLTS plus forts que prévu. Le dollar a pris 2,4 % en novembre. Un dollar fort freine le rebond de l'or."
     },
     {
       "name": "Élections de mi-mandat",
@@ -362,7 +362,7 @@
     {
       "name": "Pétrole et Golfe",
       "impact": 1,
-      "text": "WTI clôturé lundi à 82,40 $ et Brent février à 90,44 $ (Mitrade, FXBrokerTrust) ; WTI vers 83,8 $ et Brent vers 92 $ ce mardi (Trading Economics). Le pétrole a perdu 19 à 21 % en novembre. 17 pétroliers attaqués dans le détroit d'Ormuz en novembre, attaque des Houthis sur le port de Djeddah, blocus américain des ports iraniens, et l'Iran élargit sa liste de navires « non conformes » (Mitrade, FXBrokerTrust). Pour l'instant, ce risque ne soutient que peu l'or, mais une hausse soudaine reste possible."
+      "text": "Le pétrole remonte fort ce mardi : brut vers 86 $ (+4,4 %, Trading Economics), après une perte de 19 à 21 % en novembre. 17 pétroliers attaqués dans le détroit d'Ormuz en novembre, attaque des Houthis sur le port de Djeddah, blocus américain des ports iraniens (Mitrade, FXBrokerTrust). Pour l'instant, ce risque ne soutient que peu l'or, mais une hausse soudaine reste possible."
     },
     {
       "name": "Technique",
@@ -470,8 +470,16 @@
   ],
   "sources": [
     {
-      "title": "Trading Economics : or 3 609,76 $ (-0,48 %), dollar 104,68, 10 ans 5,06 %, hausse de 25 pb à 92–95 % (1er déc., fin d'après-midi)",
+      "title": "Trading Economics : or 3 597–3 600 $ (-0,75 à -0,83 %), dollar 104,70, taux américain 5,057 %, brut 86 $ (+4,4 %), hausse de 25 pb vue à 92–95 % (1er déc., soir)",
       "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "Kitco : l'or passe dans le rouge après l'ISM manufacturier à 55,4, prix payés à 70,2 ; spot 3 619,36 $ (-0,19 %) (1er déc.)",
+      "url": "https://www.kitco.com/news/article/2026-12-01/gold-price-turns-negative-after-ism-manufacturing-pmi-dips-554-prices"
+    },
+    {
+      "title": "COINOTAG : l'or glisse de 3 655 à 3 610 $ en quelques minutes, 310 milliards effacés sur l'or et l'argent après des chiffres US solides (1er déc.)",
+      "url": "https://en.coinotag.com/bls-jobs-data-erases-310-billion-from-gold-silver"
     },
     {
       "title": "USAGOLD : or à 3 608,39 $ (-0,54 %) sur le cours en direct, résistance 3 690–3 710 et support 3 500 selon le World Gold Council (1er déc.)",
