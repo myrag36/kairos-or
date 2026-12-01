@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T13:05:00Z",
-  "price": 3665,
+  "updatedAt": "2026-12-01T14:05:00Z",
+  "price": 3663,
   "change": 1.0,
-  "priceTime": "1er déc. · 14h05 Paris (Trading Economics 3 663–3 665 $, +1,0 à +1,05 % ; PolitiKool 3 663 $)",
+  "priceTime": "1er déc. · 15h05 Paris (investingLive 3 662,91 $, +1,01 % ; Trading Economics 3 663–3 665 $)",
   "bias": "sell",
   "biasLabel": "Baissier (l'or reste sous 3 700)",
-  "summary": "L'or tient vers 3 660–3 665 $ ce mardi après-midi (+1 %, Trading Economics), après un passage vers 3 600 $ en Asie. Le dollar recule un peu (indice vers 104,26) mais reste près d'un plus haut de 20 mois, et le taux américain à 10 ans est vers 5 %. La hausse de la Fed du 9 décembre est donnée à environ 92–95 % (Trading Economics). Le biais reste vendeur sous 3 700 : aucun plan n'est invalidé, le prix bute sur la moyenne 200 heures vers 3 665, entre le support 3 583–3 600 et la résistance 3 679–3 700. Rendez-vous à 16h Paris avec l'ISM manufacturier (55 attendu) et les offres d'emploi JOLTS, puis l'emploi américain vendredi.",
+  "summary": "L'or reste vers 3 660–3 665 $ ce mardi après-midi (+1 %, investingLive et Trading Economics), après un passage vers 3 600 $ en Asie. Le dollar recule un peu mais reste près d'un plus haut de 20 mois, et le taux américain à 10 ans est vers 5 % (5,00 % selon investingLive). La hausse de la Fed du 9 décembre est donnée à environ 92–95 % (Trading Economics). Le biais reste vendeur sous 3 700 : aucun plan n'est invalidé, le prix bute sur la moyenne 200 heures vers 3 665, entre le support 3 583–3 600 et la résistance 3 679–3 700. Attention : l'ISM manufacturier (55 attendu, prix payés 71,4) et les offres d'emploi JOLTS (7,44 millions attendues) tombent dans l'heure, à 16h Paris : tous les plans restent en attente jusqu'à la première bougie 1 h après les chiffres.",
   "setups": [
     {
       "side": "sell",
@@ -317,7 +317,7 @@
     {
       "name": "Rendement américain à 10 ans",
       "impact": -1,
-      "text": "Le 10 ans a fini lundi vers 4,92 % (Reuters via ANC) et se traite vers 5,00 % ce mardi (Trading Economics), le 2 ans vers 4,77 % (Mitrade). Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or. Moyenne 50 jours 5,067 %, niveau clé 4,863 % (FXEmpire)."
+      "text": "Le 10 ans a fini lundi vers 4,92 % (Reuters via ANC) et se traite vers 5,00 % ce mardi (+7,8 points de base selon investingLive, Trading Economics), le 2 ans vers 4,78 % (investingLive). Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or. Moyenne 50 jours 5,067 %, niveau clé 4,863 % (FXEmpire)."
     },
     {
       "name": "Banque d'Angleterre",
@@ -425,7 +425,7 @@
       "at": "2026-12-01T15:00:00Z",
       "event": "Indice ISM manufacturier de novembre et offres d'emploi JOLTS",
       "importance": 2,
-      "why": "À 16h Paris. ISM attendu à 55 (55,5 avant), prix payés vers 71 (75,2 avant), JOLTS d'octobre vers 7,44–7,5 millions (Reuters via ANC, FinanceFeeds). Activité solide = hausse de taux confortée = pression sur l'or ; chiffres faibles = rebond possible vers 3 680–3 700."
+      "why": "À 16h Paris. ISM attendu à 55 (55,5 avant), prix payés vers 71,4 (75,2 avant), JOLTS d'octobre vers 7,44 millions (7,52 avant) (investingLive, Reuters via ANC). Activité solide = hausse de taux confortée = pression sur l'or ; chiffres faibles = rebond possible vers 3 680–3 700."
     },
     {
       "at": "2026-12-02T13:15:00Z",
@@ -453,6 +453,10 @@
     }
   ],
   "sources": [
+    {
+      "title": "investingLive : l'or +1,01 % à 3 662,91 $, 10 ans à 5,0037 %, ISM attendu à 55 et JOLTS à 7,44 M avant 16h Paris (1er déc.)",
+      "url": "https://investinglive.com/technical-analysis/morning-kickstart-u-s-stock-futures-rally-and-the-dollar-is-mixed-ahead-of-ism-and-jolts"
+    },
     {
       "title": "Trading Economics : or 3 665,16 $ (+1,05 %), dollar 104,26, hausse Fed à 92–95 % (1er déc.)",
       "url": "https://tradingeconomics.com/commodity/gold"
