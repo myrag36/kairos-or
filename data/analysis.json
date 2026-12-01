@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T14:05:00Z",
-  "price": 3663,
-  "change": 1.0,
-  "priceTime": "1er déc. · 15h05 Paris (investingLive 3 662,91 $, +1,01 % ; Trading Economics 3 663–3 665 $)",
+  "updatedAt": "2026-12-01T15:10:00Z",
+  "price": 3643,
+  "change": 0.44,
+  "priceTime": "1er déc. · 16h10 Paris (Trading Economics 3 643,05 $, +0,44 % ; FinanceFeeds 3 668 $ à 13h54 Paris ; Kitco 3 654,10 $ en début de séance US)",
   "bias": "sell",
   "biasLabel": "Baissier (l'or reste sous 3 700)",
-  "summary": "L'or reste vers 3 660–3 665 $ ce mardi après-midi (+1 %, investingLive et Trading Economics), après un passage vers 3 600 $ en Asie. Le dollar recule un peu mais reste près d'un plus haut de 20 mois, et le taux américain à 10 ans est vers 5 % (5,00 % selon investingLive). La hausse de la Fed du 9 décembre est donnée à environ 92–95 % (Trading Economics). Le biais reste vendeur sous 3 700 : aucun plan n'est invalidé, le prix bute sur la moyenne 200 heures vers 3 665, entre le support 3 583–3 600 et la résistance 3 679–3 700. Attention : l'ISM manufacturier (55 attendu, prix payés 71,4) et les offres d'emploi JOLTS (7,44 millions attendues) tombent dans l'heure, à 16h Paris : tous les plans restent en attente jusqu'à la première bougie 1 h après les chiffres.",
+  "summary": "L'or recule vers 3 643 $ (+0,44 %, Trading Economics) après un plus haut de séance vers 3 677 $ (Kitco) : il reste sous la résistance 3 680–3 700. Le dollar reste ferme vers 104,2–104,5, près d'un plus haut de 20 mois, et le taux à 10 ans est vers 5 %. La hausse de la Fed du 9 décembre est donnée à 92–95 % (CME FedWatch via CNBC et Trading Economics). Le biais reste vendeur sous 3 700 : aucun plan n'est invalidé, le prix est entre le support 3 584–3 600 et la résistance 3 680–3 700. L'ISM manufacturier et les offres d'emploi JOLTS viennent de tomber à 16h Paris, chiffres pas encore confirmés par nos sources : tous les plans restent en attente jusqu'à la clôture de la bougie 1 h de 17h Paris.",
   "setups": [
     {
       "side": "sell",
@@ -22,7 +22,7 @@
         3600
       ],
       "invalidAbove": 3766,
-      "note": "Plan gardé : l'or est vers 3 665, sous la zone ; lundi, 3 700 a rejeté le prix (plus haut 3 703,70). Attendre une nouvelle remontée dans 3 700–3 730 et une bougie 1 h de rejet. Résistances : 3 679–3 694 (Mitrade), R1 3 704,69 (IC Markets), 3 720 (InvestingCube). Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan. FXEmpire place le pivot à 3 690 : une clôture au-dessus viserait 3 792."
+      "note": "Plan gardé : l'or est vers 3 645, sous la zone ; lundi, 3 700 a rejeté le prix (plus haut 3 703,70). Attendre une nouvelle remontée dans 3 700–3 730 et une bougie 1 h de rejet. Résistances : 3 679–3 694 (Mitrade), R1 3 704,69 (IC Markets), 3 720 (InvestingCube). Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan. FXEmpire place le pivot à 3 690 : une clôture au-dessus viserait 3 792."
     },
     {
       "side": "sell",
@@ -39,7 +39,7 @@
         3760
       ],
       "invalidAbove": 3862,
-      "note": "Plan gardé : l'or est vers 3 660, environ 185 $ sous la zone ; le plan attend un fort rebond. Au-dessus de 3 697, FXEmpire vise 3 784 et Mitrade 3 760–3 785, puis 3 860–3 890. Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan. Moyenne 20 jours vers 3 834 et résistance majeure 3 837–3 870 (InvestingCube) confortent la zone."
+      "note": "Plan gardé : l'or est vers 3 645, environ 190 $ sous la zone ; le plan attend un fort rebond. Au-dessus de 3 697, FXEmpire vise 3 784 et Mitrade 3 760–3 785, puis 3 860–3 890. Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan. Moyenne 20 jours vers 3 834 et résistance majeure 3 837–3 870 (InvestingCube) confortent la zone."
     },
     {
       "side": "sell",
@@ -243,6 +243,11 @@
       "label": "Résistance 3 673–3 693 (Mitrade), objectif 3 690 de la sortie de biseau (StoneX) : objectif 2 de l'achat vers 3 605 ; résistance 3 689 (RoboForex), au-dessus 3 727,60 puis 3 780"
     },
     {
+      "p": 3680,
+      "kind": "res",
+      "label": "Première résistance 3 680 puis 3 690 (Kitco), plus haut de séance 3 677,20 ; au-dessus, 3 710 puis 3 792"
+    },
+    {
       "p": 3667,
       "kind": "res",
       "label": "Ancien plus bas de 14 mois à 3 667, cassé à la hausse ce lundi : l'or y revient vers 3 669 ; résistance Kitco 3 678"
@@ -276,6 +281,11 @@
       "p": 3595,
       "kind": "sup",
       "label": "Pivot 3 590,75 (IC Markets), 3 595 (FXEmpire), support 3 583–3 600 (Mitrade), soutien 3 587 en Asie mardi (FinScans) ; retracement 3 558–3 589 (FXEmpire)"
+    },
+    {
+      "p": 3584,
+      "kind": "sup",
+      "label": "Premier support 3 584,14 puis 3 550 (Kitco), plus bas de séance 3 587,20 ; 3 594 = retracement 23,6 % de la baisse de novembre (FinanceFeeds)"
     },
     {
       "p": 3567,
@@ -337,7 +347,7 @@
     {
       "name": "Dollar",
       "impact": -1,
-      "text": "L'indice du dollar recule légèrement vers 104,26 ce mardi (-0,12 %, Trading Economics), après 104,59 touché lundi, près d'un plus haut de 20 mois. Le dollar a pris 2,4 % en novembre, son meilleur mois depuis juillet 2025. IC Markets : pivot 104,10, résistance 104,53. Un dollar fort freine le rebond de l'or."
+      "text": "L'indice du dollar se tient vers 104,2–104,5 ce mardi (104,20 selon FinanceFeeds, 104,47 selon Trading Economics), après 104,59 touché lundi, plus haut de 20 mois. Le dollar a pris 2,4 % en novembre, son meilleur mois depuis juillet 2025. Un dollar fort freine le rebond de l'or."
     },
     {
       "name": "Élections de mi-mandat",
@@ -352,7 +362,7 @@
     {
       "name": "Technique",
       "impact": -1,
-      "text": "Lundi, l'or a touché 3 703,70 puis a fini vers 3 626 (-0,74 %, Mitrade) : 3 700 a rejeté le prix. Mardi, il recule jusqu'à 3 600 et brièvement en dessous en Asie (Reuters via ANC, Gold Traders Association), puis remonte vers 3 646–3 655 (Swissquote via ANC, Trading Economics 3 663–3 665 vers 14h Paris). Beinsure : une tenue au-dessus de 3 700 améliorerait l'élan, support de référence au plus bas de novembre vers 3 425. L'or a perdu 6,4 % en novembre, troisième mois de baisse de suite. Mitrade : supports 3 583–3 600, 3 500–3 520 et 3 440–3 460 ; résistances 3 679–3 694, 3 760–3 785 et 3 860–3 890 ; RSI 1 h retombé de 78 à 42–43. IC Markets : pivot 3 590,75, résistance 3 704,69. Clôture de novembre des futures vers 3 666 : première résistance selon ANC. Moyennes 20, 100 et 200 jours au-dessus du prix : la tendance de fond reste baissière sous 3 700. Trading Central (FXStreet via Mitrade) : RSI journalier vers 37, moyenne 20 jours vers 3 815, support à la bande de Bollinger basse vers 3 410."
+      "text": "Lundi, l'or a touché 3 703,70 puis a fini vers 3 626 (-0,74 %, Mitrade) : 3 700 a rejeté le prix. Mardi, il recule jusqu'à 3 600 et brièvement en dessous en Asie (Reuters via ANC, Gold Traders Association), puis remonte vers 3 646–3 655 (Swissquote via ANC, Trading Economics 3 663–3 665 vers 14h Paris). Beinsure : une tenue au-dessus de 3 700 améliorerait l'élan, support de référence au plus bas de novembre vers 3 425. L'or a perdu 6,4 % en novembre, troisième mois de baisse de suite. Mitrade : supports 3 583–3 600, 3 500–3 520 et 3 440–3 460 ; résistances 3 679–3 694, 3 760–3 785 et 3 860–3 890 ; RSI 1 h retombé de 78 à 42–43. IC Markets : pivot 3 590,75, résistance 3 704,69. Clôture de novembre des futures vers 3 666 : première résistance selon ANC. Moyennes 20, 100 et 200 jours au-dessus du prix : la tendance de fond reste baissière sous 3 700. Trading Central (FXStreet via Mitrade) : RSI journalier vers 37, moyenne 20 jours vers 3 815, support à la bande de Bollinger basse vers 3 410. Mardi après-midi : plus haut de séance 3 677,20, plus bas 3 587,20 (Kitco) ; Kitco place la résistance à 3 680 puis 3 690, le support à 3 584 puis 3 550. FinanceFeeds : base 3 606–3 700, 3 594 (23,6 %) en bas, 3 785 (50 %) en haut."
     },
     {
       "name": "Achats des banques centrales",
@@ -383,7 +393,7 @@
   "noTrade": [
     "Ne pas acheter vers 3 640–3 700 sous la résistance : attendre que l'or redescende dans 3 600–3 612 avec une bougie 1 h haussière.",
     "Ne pas vendre avant un signal de rejet dans 3 700–3 730 : une clôture 1 h au-dessus de 3 766 annule cette idée de vente.",
-    "Pas de nouvelle position juste avant 16h Paris (ISM et JOLTS) : attendre la première bougie 1 h après les chiffres.",
+    "Pas de nouvelle position avant la clôture de la bougie 1 h de 17h Paris, juste après l'ISM et les JOLTS.",
     "Semaine de l'emploi américain : taille réduite jusqu'au NFP de vendredi.",
     "Risque maximum de 1 % du capital par trade, stop toujours posé dès l'entrée."
   ],
@@ -425,7 +435,7 @@
       "at": "2026-12-01T15:00:00Z",
       "event": "Indice ISM manufacturier de novembre et offres d'emploi JOLTS",
       "importance": 2,
-      "why": "À 16h Paris. ISM attendu à 55 (55,5 avant), prix payés vers 71,4 (75,2 avant), JOLTS d'octobre vers 7,44 millions (7,52 avant) (investingLive, Reuters via ANC). Activité solide = hausse de taux confortée = pression sur l'or ; chiffres faibles = rebond possible vers 3 680–3 700."
+      "why": "À 16h Paris. ISM attendu à 55 (55,5 avant), prix payés vers 71,4 (75,2 avant), JOLTS d'octobre vers 7,44 millions (7,52 avant) (investingLive, Reuters via ANC). Activité solide = hausse de taux confortée = pression sur l'or ; chiffres faibles = rebond possible vers 3 680–3 700. Publié à 16h Paris : chiffres pas encore repris par nos sources à 16h10."
     },
     {
       "at": "2026-12-02T13:15:00Z",
@@ -454,12 +464,20 @@
   ],
   "sources": [
     {
-      "title": "investingLive : l'or +1,01 % à 3 662,91 $, 10 ans à 5,0037 %, ISM attendu à 55 et JOLTS à 7,44 M avant 16h Paris (1er déc.)",
-      "url": "https://investinglive.com/technical-analysis/morning-kickstart-u-s-stock-futures-rally-and-the-dollar-is-mixed-ahead-of-ism-and-jolts"
+      "title": "FinanceFeeds : l'or vers 3 668 $ à 12h54 GMT (+1,18 %), dollar vers 104,20, FedWatch 92 %, repères 3 594 / 3 785 (1er déc.)",
+      "url": "https://financefeeds.com/gold-price-today-3668-tuesday-rebounds-as-dollar-eases-from-20-month-high-bull-3785-bear-3594/"
     },
     {
-      "title": "Trading Economics : or 3 665,16 $ (+1,05 %), dollar 104,26, hausse Fed à 92–95 % (1er déc.)",
+      "title": "Kitco : l'or vers 3 654,10 $ (+0,78 %), séance 3 587,20–3 677,20, résistances 3 680 / 3 690, supports 3 584 / 3 550 (1er déc.)",
+      "url": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am"
+    },
+    {
+      "title": "Trading Economics : or 3 643,05 $ (+0,44 %), dollar 104,47, rendement US 5,00 % (1er déc.)",
       "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "investingLive : l'or +1,01 % à 3 662,91 $, 10 ans à 5,0037 %, ISM attendu à 55 et JOLTS à 7,44 M avant 16h Paris (1er déc.)",
+      "url": "https://investinglive.com/technical-analysis/morning-kickstart-u-s-stock-futures-rally-and-the-dollar-is-mixed-ahead-of-ism-and-jolts"
     },
     {
       "title": "FXStreet via Mitrade : l'or sous 3 650 $ en Asie sur dollar fort, RSI 36,65, moyenne 20 jours 3 815 (1er déc.)",
