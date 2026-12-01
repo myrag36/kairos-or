@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T19:05:00Z",
-  "price": 3608,
-  "change": -0.51,
-  "priceTime": "1er déc. · 20h05 Paris (Trading Economics 3 608–3 609 $, -0,49 à -0,53 %)",
+  "updatedAt": "2026-12-01T20:05:00Z",
+  "price": 3617,
+  "change": -0.26,
+  "priceTime": "1er déc. · 21h05 Paris (Trading Economics 3 617–3 618 $, -0,26 %)",
   "bias": "sell",
   "biasLabel": "Baissier (l'or reste sous 3 700)",
-  "summary": "L'or se stabilise vers 3 608 $ (-0,5 %, Trading Economics), un peu au-dessus du plus bas de la journée, après l'ISM et les JOLTS de 16h Paris plus forts que prévu. Le dollar tient vers 104,7 et le taux américain à 10 ans vers 5,06 % : la hausse de la Fed du 9 décembre reste donnée à 92–95 %. Le biais reste vendeur sous 3 700 et aucun plan n'est invalidé. L'or est dans la zone d'achat 3 600–3 612 : achat seulement sur une bougie 1 h haussière, à contre-sens du biais, en taille réduite ; une clôture 1 h sous 3 585 annule ce plan. Prochain rendez-vous : l'emploi privé ADP mercredi à 14h15 Paris, puis le NFP vendredi.",
+  "summary": "L'or remonte un peu vers 3 617 $ (-0,3 % sur la journée, Trading Economics), après un passage vers 3 598 sous la pression des chiffres ISM et JOLTS plus forts que prévu. Le dollar reste vers 104,7 et le taux américain à 10 ans vers 5,06 % : la hausse de la Fed du 9 décembre est donnée à 92–95 % (Trading Economics), et même au-dessus de 99 % selon TradingNews. Le biais reste vendeur sous 3 700 et aucun plan n'est invalidé. L'or est juste au-dessus de la zone d'achat 3 600–3 612 : l'achat reste à contre-sens du biais, seulement après une bougie 1 h haussière clôturant au-dessus de 3 612, en taille réduite ; une clôture 1 h sous 3 585 l'annule. Prochain rendez-vous : l'emploi privé ADP mercredi à 14h15 Paris, puis le NFP vendredi.",
   "setups": [
     {
       "side": "sell",
@@ -22,7 +22,7 @@
         3600
       ],
       "invalidAbove": 3766,
-      "note": "Plan gardé : l'or est vers 3 608, environ 90 $ sous la zone ; lundi, 3 700 a rejeté le prix (plus haut 3 703,70). Attendre une nouvelle remontée dans 3 700–3 730 et une bougie 1 h de rejet. Résistances : 3 679–3 694 (Mitrade), R1 3 704,69 (IC Markets), 3 720 (InvestingCube). Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan. FXEmpire place le pivot à 3 690 : une clôture au-dessus viserait 3 792."
+      "note": "Plan gardé : l'or est vers 3 617, environ 90 $ sous la zone ; lundi, 3 700 a rejeté le prix (plus haut 3 703,70). Attendre une nouvelle remontée dans 3 700–3 730 et une bougie 1 h de rejet. Résistances : 3 679–3 694 (Mitrade), R1 3 704,69 (IC Markets), 3 720 (InvestingCube). Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan. FXEmpire place le pivot à 3 690 : une clôture au-dessus viserait 3 792."
     },
     {
       "side": "sell",
@@ -39,7 +39,7 @@
         3760
       ],
       "invalidAbove": 3862,
-      "note": "Plan gardé : l'or est vers 3 608, environ 220 $ sous la zone ; le plan attend un fort rebond. Au-dessus de 3 697, FXEmpire vise 3 784 et Mitrade 3 760–3 785, puis 3 860–3 890. Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan. Moyenne 20 jours vers 3 834 et résistance majeure 3 837–3 870 (InvestingCube) confortent la zone."
+      "note": "Plan gardé : l'or est vers 3 617, environ 220 $ sous la zone ; le plan attend un fort rebond. Au-dessus de 3 697, FXEmpire vise 3 784 et Mitrade 3 760–3 785, puis 3 860–3 890. Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan. Moyenne 20 jours vers 3 834 et résistance majeure 3 837–3 870 (InvestingCube) confortent la zone."
     },
     {
       "side": "sell",
@@ -56,7 +56,7 @@
         3905
       ],
       "invalidAbove": 4020,
-      "note": "Plan gardé : l'or est vers 3 608, environ 385 $ sous la zone, peu probable à court terme. Ancien plancher 4 000 devenu résistance, moyenne 50 jours vers 4 018 (FXEmpire). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Objectif 1 vers 3 945, objectif 2 avant 3 905. Une clôture 1 h au-dessus de 4 020 annule le plan."
+      "note": "Plan gardé : l'or est vers 3 617, environ 385 $ sous la zone, peu probable à court terme. Ancien plancher 4 000 devenu résistance, moyenne 50 jours vers 4 018 (FXEmpire). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Objectif 1 vers 3 945, objectif 2 avant 3 905. Une clôture 1 h au-dessus de 4 020 annule le plan."
     },
     {
       "side": "buy",
@@ -73,7 +73,7 @@
         3690
       ],
       "invalidBelow": 3585,
-      "note": "Plan gardé mais fragile : l'or est vers 3 608, dans la zone, après un passage vers 3 598 sous la pression du dollar (ISM, JOLTS). Pas d'achat sans bougie 1 h haussière clôturant au-dessus de 3 612. Stop sous le support 3 584 (Kitco), à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690 (résistance Mitrade 3 673–3 693, résistance 4 h 3 685 selon RoboForex). Une clôture 1 h sous 3 585 annule le plan ; le support 4 h suivant est à 3 565 (RoboForex), puis 3 495 (RoboForex, D1)."
+      "note": "Plan gardé : l'or est vers 3 617, juste au-dessus de la zone, après un plus bas vers 3 598 sous la pression du dollar (ISM, JOLTS). Entrer seulement si une bougie 1 h haussière clôture au-dessus de 3 612 après un retour dans la zone ; ne pas courir après le prix. Stop sous le support 3 584 (Kitco), à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690 (résistance 3 689 selon TradingNews, 3 673–3 693 selon Mitrade). Une clôture 1 h sous 3 585 annule le plan ; supports suivants 3 570 (TradingNews, 4 h) puis 3 555 (hebdomadaire)."
     }
   ],
   "levels": [
@@ -120,7 +120,7 @@
     {
       "p": 4051,
       "kind": "res",
-      "label": "Pivot 4 051 (FXEmpire), moyenne 20 jours vers 4 061 (InvestingCube) : prix actuel vers 3 608, bien en dessous"
+      "label": "Pivot 4 051 (FXEmpire), moyenne 20 jours vers 4 061 (InvestingCube) : prix actuel vers 3 617, bien en dessous"
     },
     {
       "p": 4050,
@@ -367,7 +367,7 @@
     {
       "name": "Technique",
       "impact": -1,
-      "text": "Lundi, l'or a touché 3 703,70 puis a fini vers 3 626 (-0,74 %, Mitrade) : 3 700 a rejeté le prix. Mardi, il recule jusqu'à 3 600 et brièvement en dessous en Asie (Reuters via ANC, Gold Traders Association), puis remonte vers 3 646–3 655 (Swissquote via ANC, Trading Economics 3 663–3 665 vers 14h Paris). Beinsure : une tenue au-dessus de 3 700 améliorerait l'élan, support de référence au plus bas de novembre vers 3 425. L'or a perdu 6,4 % en novembre, troisième mois de baisse de suite. Mitrade : supports 3 583–3 600, 3 500–3 520 et 3 440–3 460 ; résistances 3 679–3 694, 3 760–3 785 et 3 860–3 890 ; RSI 1 h retombé de 78 à 42–43. IC Markets : pivot 3 590,75, résistance 3 704,69. Clôture de novembre des futures vers 3 666 : première résistance selon ANC. Moyennes 20, 100 et 200 jours au-dessus du prix : la tendance de fond reste baissière sous 3 700. Trading Central (FXStreet via Mitrade) : RSI journalier vers 37, moyenne 20 jours vers 3 815, support à la bande de Bollinger basse vers 3 410. Mardi après-midi : plus haut de séance 3 677,20, plus bas 3 587,20 (Kitco) ; Kitco place la résistance à 3 680 puis 3 690, le support à 3 584 puis 3 550. FinanceFeeds : base 3 606–3 700, 3 594 (23,6 %) en bas, 3 785 (50 %) en haut. Mardi soir : l'or revient vers 3 608 (Trading Economics). TradingNews : supports 3 594 (23,6 %) et 3 600, résistances 3 668 (plus haut de séance), 3 700 (38,2 %) et 3 785 (50 %). RoboForex : vue « modérément baissière », supports 3 565 (4 h) et 3 495 (journalier), résistances 3 685 (4 h) et 3 920 ; une tenue au-dessus de 3 715 annulerait le scénario baissier."
+      "text": "Lundi, l'or a touché 3 703,70 puis a fini vers 3 626 (-0,74 %, Mitrade) : 3 700 a rejeté le prix. Mardi, il recule jusqu'à 3 600 et brièvement en dessous en Asie (Reuters via ANC, Gold Traders Association), puis remonte vers 3 646–3 655 (Swissquote via ANC, Trading Economics 3 663–3 665 vers 14h Paris). Beinsure : une tenue au-dessus de 3 700 améliorerait l'élan, support de référence au plus bas de novembre vers 3 425. L'or a perdu 6,4 % en novembre, troisième mois de baisse de suite. Mitrade : supports 3 583–3 600, 3 500–3 520 et 3 440–3 460 ; résistances 3 679–3 694, 3 760–3 785 et 3 860–3 890 ; RSI 1 h retombé de 78 à 42–43. IC Markets : pivot 3 590,75, résistance 3 704,69. Clôture de novembre des futures vers 3 666 : première résistance selon ANC. Moyennes 20, 100 et 200 jours au-dessus du prix : la tendance de fond reste baissière sous 3 700. Trading Central (FXStreet via Mitrade) : RSI journalier vers 37, moyenne 20 jours vers 3 815, support à la bande de Bollinger basse vers 3 410. Mardi après-midi : plus haut de séance 3 677,20, plus bas 3 587,20 (Kitco) ; Kitco place la résistance à 3 680 puis 3 690, le support à 3 584 puis 3 550. FinanceFeeds : base 3 606–3 700, 3 594 (23,6 %) en bas, 3 785 (50 %) en haut. Mardi soir : l'or revient vers 3 608 puis 3 617 vers 21h Paris (Trading Economics). TradingNews : supports 3 594 (23,6 %) et 3 600, résistances 3 668 (plus haut de séance), 3 700 (38,2 %) et 3 785 (50 %). RoboForex : vue « modérément baissière », supports 3 565 (4 h) et 3 495 (journalier), résistances 3 685 (4 h) et 3 920 ; une tenue au-dessus de 3 715 annulerait le scénario baissier."
     },
     {
       "name": "Achats des banques centrales",
@@ -470,8 +470,12 @@
   ],
   "sources": [
     {
-      "title": "Trading Economics : l'or vers 3 608–3 609 $ (-0,5 %), dollar 104,71, 10 ans 5,058 % (1er déc. soir)",
+      "title": "Trading Economics : l'or vers 3 617–3 618 $ (-0,26 %), dollar 104,72, 10 ans 5,06 %, hausse de la Fed donnée à 92–95 % (1er déc. soir)",
       "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "TradingNews : l'or rejeté à 3 704 retombe vers 3 619 $, résistances 3 689 / 3 727, supports 3 591 / 3 570, RSI 40, moyenne 20 jours 3 834 (30 nov.)",
+      "url": "https://www.tradingnews.com/news/gold-xau-usd-fails-at-3704-slips-to-3619-3834-usd-target-hinges-on-payrolls"
     },
     {
       "title": "TradingNews : l'or bloqué sous 3 700 $ avec des taux à 5 %, supports 3 594 / 3 600, résistances 3 668 / 3 700 / 3 785 (1er déc.)",
