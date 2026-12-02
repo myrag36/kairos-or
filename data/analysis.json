@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T12:05:00Z",
-  "price": 3635,
-  "change": 0.76,
-  "priceTime": "2 déc. · 13h05 Paris (Trading Economics 3 634,98 $, +0,76 % ; 3 632,10 $ à 11h35 Paris selon Reuters via Rallies)",
+  "updatedAt": "2026-12-02T13:10:00Z",
+  "price": 3633,
+  "change": 1.04,
+  "priceTime": "2 déc. · 14h02 Paris (FXEmpire 3 632,77 $, +1,04 % ; 3 630,35 $ à 12h00 Paris selon USA Today via AOL)",
   "bias": "sell",
   "biasLabel": "Baissier (l'or reste sous 3 700)",
-  "summary": "L'or tient vers 3 635 $ ce mercredi en début d'après-midi (+0,76 %, Trading Economics), après être tombé de 1 % plus tôt dans la séance (Reuters via Rallies). Aucun plan n'est touché : l'achat 3 600–3 612 reste valable, à prendre seulement sur un repli confirmé, et les ventes attendent un rebond vers 3 700 ou plus haut. Le dollar reste près de son plus haut depuis 21 mois (indice vers 104,69) et le taux américain vers 5,07 % ; une hausse de la Fed le 9 décembre est donnée à 89 %, contre 11 % pour un demi-point (Reuters via Rallies). Le biais reste vendeur sous 3 700. Rendez-vous clé : l'emploi privé ADP à 14h15 Paris, puis le NFP vendredi.",
+  "summary": "L'or tient vers 3 633 $ ce mercredi en début d'après-midi (+1,04 %, FXEmpire), après un creux vers 3 587 $ dans la nuit. Aucun plan n'est touché : l'achat 3 600–3 612 reste valable mais passe en attente, car l'emploi privé ADP tombe à 14h15 Paris, dans quelques minutes. Le dollar reste près de son plus haut depuis 21 mois et le taux américain à 10 ans au-dessus de 5,05 % ; une hausse de la Fed le 9 décembre est donnée à 90,9 % (Mitrade). Le biais reste vendeur sous 3 700 : les ventes attendent un rebond vers 3 700 ou plus haut. Attendre la réaction à l'ADP avant d'entrer, puis le NFP vendredi.",
   "setups": [
     {
       "side": "sell",
@@ -61,7 +61,7 @@
     {
       "side": "buy",
       "name": "Achat sur retour vers 3 605",
-      "status": "active",
+      "status": "watch",
       "zone": [
         3600,
         3612
@@ -73,7 +73,7 @@
         3690
       ],
       "invalidBelow": 3585,
-      "note": "Plan gardé et actif : le creux de la nuit (3 586,70, Reuters) est resté au-dessus du seuil d'annulation 3 585, et l'or tient vers 3 630 (Trading Economics, 12h10 Paris ; 3 610 vers 8h45 Paris selon Swissquote via FXBrokerTrust), au-dessus de la zone. Entrer seulement après une bougie 1 h haussière clôturée au-dessus de 3 612 ; ne pas courir après le prix au-dessus de 3 625 et éviter d'entrer juste avant l'ADP de 14h15 Paris. Stop sous le support 3 584 (Kitco), à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690 (résistance 3 679–3 694 selon Mitrade, 3 690–3 700 selon TraderFactor). Une clôture 1 h sous 3 585 annule le plan ; supports suivants 3 571 (FXEmpire), 3 555–3 560 (TraderFactor) puis 3 500–3 520 (Mitrade)."
+      "note": "Plan gardé, mis en attente à cause de l'ADP de 14h15 Paris : le creux de la nuit (3 586,70, Reuters) est resté au-dessus du seuil d'annulation 3 585, et l'or tient vers 3 633 (FXEmpire, 14h02 Paris), au-dessus de la zone. Après l'ADP, entrer seulement sur un repli dans la zone et une bougie 1 h haussière clôturée au-dessus de 3 612 ; ne pas courir après le prix au-dessus de 3 625. Stop sous le support 3 584 (Kitco), à 3 578. Objectif 1 vers 3 650 (résistance 3 652,71 selon FXEmpire), objectif 2 vers 3 690 (résistance 3 679–3 694 selon Mitrade). Une clôture 1 h sous 3 585 annule le plan ; supports suivants 3 571 (FXEmpire), 3 555–3 560 (TraderFactor) puis 3 500–3 520 (Mitrade)."
     }
   ],
   "levels": [
@@ -406,7 +406,7 @@
     }
   ],
   "noTrade": [
-    "Ne pas acheter sans bougie 1 h haussière clôturant au-dessus de 3 612, ni courir après le prix au-dessus de 3 625 ; éviter d'entrer juste avant l'ADP (14h15 Paris).",
+    "Ne pas entrer juste avant ni juste après l'ADP (14h15 Paris) : attendre une bougie 1 h clôturée après le chiffre. Pas d'achat sans clôture 1 h au-dessus de 3 612, ni au-dessus de 3 625.",
     "Ne pas vendre l'or vers 3 600–3 625 au-dessus du support : attendre un rebond vers 3 700–3 730 avec un rejet.",
     "Ne pas vendre avant un signal de rejet dans 3 700–3 730 : une clôture 1 h au-dessus de 3 766 annule cette idée de vente.",
     "Semaine de l'emploi américain : taille réduite jusqu'au NFP de vendredi.",
@@ -480,6 +480,18 @@
   ],
   "sources": [
     {
+      "title": "FXEmpire : or à 3 632,77 $ (+1,04 %) à 13h02 UTC, support 3 620,05, résistance 3 652,71 (2 déc.)",
+      "url": "https://www.fxempire.com/forecasts/gold"
+    },
+    {
+      "title": "USA Today via AOL : or spot à 3 630,35 $ (+0,94 %) à 6h00 heure de New York (2 déc.)",
+      "url": "https://www.aol.com/articles/gold-price-today-december-02-110922000.html"
+    },
+    {
+      "title": "Mitrade : test de 3 596,72, Fed 90,9 % pour un quart de point, 10 ans au-dessus de 5,05 %, ADP à venir (2 déc.)",
+      "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-3600-ism-yields-ubs-cut"
+    },
+    {
       "title": "Gold rises with US payrolls in focus; strong dollar limits gains (Reuters via Rallies, 2 déc.)",
       "url": "https://rallies.ai/news/gold-rises-with-us-payrolls-in-focus-strong-dollar-limits-gains-409886dcc7c4c480"
     },
@@ -522,10 +534,6 @@
     {
       "title": "Reuters via Business Recorder : l'or recule à 3 586,70 $, dollar près d'un plus haut de 21 mois, hausse de la Fed à 88 % (2 déc.)",
       "url": "https://www.brecorder.com/news/40451710/gold-drops-as-dollar-firms-us-jobs-data-in-focus"
-    },
-    {
-      "title": "Mitrade : l'or teste 3 596,72, 10 ans au-dessus de 5,05 %, RSI 1 h vers 39–40 (2 déc.)",
-      "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-3600-ism-yields-ubs-cut"
     },
     {
       "title": "TraderFactor : ADP attendu vers 80 000 (86 000 avant), or vers 3 607, supports 3 600 et 3 555–3 560 (2 déc.)",
