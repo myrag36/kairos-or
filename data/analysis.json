@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T19:08:00Z",
-  "price": 3652,
-  "change": 1.3,
-  "priceTime": "2 déc. · 20h00 Paris (aucun relevé plus récent trouvé : dernier prix publié 3 652,43 $, +1,3 % selon ad-hoc-news/Bloomberg ; Kitco 3 674,10 $ à 15h05 Paris ; plus haut du jour 3 680,80, plus bas 3 569,90)",
+  "updatedAt": "2026-12-02T20:10:00Z",
+  "price": 3665,
+  "change": 1.6,
+  "priceTime": "2 déc. · 21h10 Paris (Trading Economics : 3 664,84 $, +1,59 % ; Kitco 3 645 $ à 17h20 Paris ; plus haut du jour 3 680,80, plus bas 3 569,90)",
   "bias": "sell",
   "biasLabel": "Baissier (l'or reste sous 3 700)",
-  "summary": "Pas de nouvelle majeure depuis 19h : l'or reste vers 3 650 $ (+1,3 %, ad-hoc-news/Bloomberg), après un pic à 3 680,80 $ porté par l'emploi privé ADP un peu faible (76 000 postes contre 80 000 attendus, Kitco). Il reste sous la résistance 3 679 (Kitco) sans approcher 3 700. Le dollar est près de son plus haut depuis 21 mois et le taux à 10 ans tourne vers 5,05–5,1 % ; le marché voit 88–89 % de chances d'une hausse d'un quart de point de la Fed le 9 décembre (CME FedWatch via Reuters). Le biais reste vendeur sous 3 700 : la vente attend un rejet dans 3 700–3 730, l'achat n'est à prendre que sur un repli vers 3 600–3 612. Prudence avant l'ISM des services jeudi et le NFP de vendredi.",
+  "summary": "Pas de nouvelle majeure depuis 20h : l'or se tient vers 3 665 $ (+1,6 %, Trading Economics), après un pic à 3 680,80 $ porté par l'emploi privé ADP un peu faible (76 000 postes contre 80 000 attendus, Kitco). Il reste sous la résistance 3 679 (Kitco) sans approcher 3 700. Le dollar reste près de son plus haut depuis 21 mois (104,84) et le taux à 10 ans tourne vers 5,08 % ; le marché voit environ 88 % de chances d'une hausse d'un quart de point de la Fed le 9 décembre (CME FedWatch, Trading Economics). Le biais reste vendeur sous 3 700 : la vente attend un rejet dans 3 700–3 730, l'achat n'est à prendre que sur un repli vers 3 600–3 612. Prudence avant l'ISM des services jeudi et le NFP de vendredi.",
   "setups": [
     {
       "side": "sell",
@@ -22,7 +22,7 @@
         3600
       ],
       "invalidAbove": 3766,
-      "note": "Plan gardé : l'or a touché 3 680,80 puis se tient vers 3 645–3 667 (Kitco, ad-hoc-news, USAGold), sans entrer dans la zone. Lundi, 3 700 a rejeté le prix (plus haut 3 703,70) ; résistances 3 679 (Kitco), 3 677–3 678 (plus haut de mardi) puis 3 704–3 706 (Admirals), R1 3 704,69 (IC Markets), 3 720 (InvestingCube). Attendre une montée dans 3 700–3 730 et une bougie 1 h de rejet. Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan."
+      "note": "Plan gardé : l'or a touché 3 680,80 puis se tient vers 3 645–3 665 (Kitco, Trading Economics), sans entrer dans la zone. Lundi, 3 700 a rejeté le prix (plus haut 3 703,70) ; résistances 3 679 (Kitco), 3 677–3 678 (plus haut de mardi) puis 3 704–3 706 (Admirals), R1 3 704,69 (IC Markets), 3 720 (InvestingCube). Attendre une montée dans 3 700–3 730 et une bougie 1 h de rejet. Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan."
     },
     {
       "side": "sell",
@@ -39,7 +39,7 @@
         3760
       ],
       "invalidAbove": 3862,
-      "note": "Plan gardé : l'or est vers 3 650, environ 180 $ sous la zone ; le plan attend un fort rebond. Au-dessus de 3 697, FXEmpire vise 3 784 et Mitrade 3 760–3 785, puis 3 860–3 890. Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan. Moyenne 20 jours vers 3 834 et résistance majeure 3 837–3 870 (InvestingCube) confortent la zone."
+      "note": "Plan gardé : l'or est vers 3 665, environ 165 $ sous la zone ; le plan attend un fort rebond. Au-dessus de 3 697, FXEmpire vise 3 784 et Mitrade 3 760–3 785, puis 3 860–3 890. Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan. Moyenne 20 jours vers 3 834 et résistance majeure 3 837–3 870 (InvestingCube) confortent la zone."
     },
     {
       "side": "sell",
@@ -56,7 +56,7 @@
         3905
       ],
       "invalidAbove": 4020,
-      "note": "Plan gardé : l'or est vers 3 650, environ 345 $ sous la zone, peu probable à court terme. Ancien plancher 4 000 devenu résistance, moyenne 50 jours vers 4 018 (FXEmpire). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Objectif 1 vers 3 945, objectif 2 avant 3 905. Une clôture 1 h au-dessus de 4 020 annule le plan."
+      "note": "Plan gardé : l'or est vers 3 665, environ 330 $ sous la zone, peu probable à court terme. Ancien plancher 4 000 devenu résistance, moyenne 50 jours vers 4 018 (FXEmpire). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Objectif 1 vers 3 945, objectif 2 avant 3 905. Une clôture 1 h au-dessus de 4 020 annule le plan."
     },
     {
       "side": "buy",
@@ -73,7 +73,7 @@
         3690
       ],
       "invalidBelow": 3585,
-      "note": "Plan gardé, toujours en attente : après un pic à 3 680,80, l'or se tient vers 3 645–3 667 (Kitco, ad-hoc-news, USAGold) mais n'est pas revenu dans la zone, donc pas d'entrée. Le plus bas de la journée (3 569,90 selon Kitco, 3 586,70 selon Reuters) n'a pas clôturé en 1 h sous 3 585. Entrer seulement sur un repli dans 3 600–3 612 et une bougie 1 h haussière clôturée au-dessus de 3 612 ; ne pas acheter au prix actuel. Stop sous le support 3 584 (Kitco), à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690 (résistance 3 679–3 694). Une clôture 1 h sous 3 585 annule le plan ; supports suivants 3 571 (Kitco, FXEmpire) puis 3 555–3 558."
+      "note": "Plan gardé, toujours en attente : après un pic à 3 680,80, l'or se tient vers 3 645–3 665 (Kitco, Trading Economics) mais n'est pas revenu dans la zone, donc pas d'entrée. Le plus bas de la journée (3 569,90 selon Kitco, 3 586,70 selon Reuters) n'a pas clôturé en 1 h sous 3 585. Entrer seulement sur un repli dans 3 600–3 612 et une bougie 1 h haussière clôturée au-dessus de 3 612 ; ne pas acheter au prix actuel. Stop sous le support 3 584 (Kitco), à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690 (résistance 3 679–3 694). Une clôture 1 h sous 3 585 annule le plan ; supports suivants 3 571 (Kitco, FXEmpire) puis 3 555–3 558."
     }
   ],
   "levels": [
@@ -347,7 +347,7 @@
     {
       "name": "Rendement américain à 10 ans",
       "impact": -1,
-      "text": "Le 10 ans reste au-dessus de 5 % : vers 5,06 % selon Trading Economics, clôture vers 5,05 % mardi (FXBrokerTrust) ; le 2 ans dépasse 4,83 %. Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or. Après l'ADP : 5,048 % (FXEmpire). Kitco le place « vers 5,1 % » mercredi ; 5,0764 % en Asie (Reuters via The Library)."
+      "text": "Le 10 ans reste au-dessus de 5 % : vers 5,06 % selon Trading Economics, clôture vers 5,05 % mardi (FXBrokerTrust) ; le 2 ans dépasse 4,83 %. Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or. Après l'ADP : 5,048 % (FXEmpire). Kitco le place « vers 5,1 % » mercredi ; 5,0764 % en Asie (Reuters via The Library). En soirée : vers 5,08 % (Trading Economics)."
     },
     {
       "name": "Banque d'Angleterre",
@@ -367,7 +367,7 @@
     {
       "name": "Dollar",
       "impact": -1,
-      "text": "L'indice du dollar reste au plus haut depuis mars 2025, vers 104,81 ce mercredi midi (Trading Economics), après 104,77 mardi (Yahoo Finance via FXBrokerTrust). Le dollar a pris 2,4 % en novembre. Un dollar fort freine le rebond de l'or. Après l'ADP : 104,747 contre 104,772 avant (FXEmpire), presque sans changement."
+      "text": "L'indice du dollar reste au plus haut depuis mars 2025, vers 104,81 ce mercredi midi (Trading Economics), après 104,77 mardi (Yahoo Finance via FXBrokerTrust). Le dollar a pris 2,4 % en novembre. Un dollar fort freine le rebond de l'or. Après l'ADP : 104,747 contre 104,772 avant (FXEmpire), presque sans changement. En soirée : 104,84 (+0,11 %, Trading Economics)."
     },
     {
       "name": "Élections de mi-mandat",
@@ -485,6 +485,14 @@
   ],
   "sources": [
     {
+      "title": "Trading Economics : or vers 3 665 $ (+1,59 %), dollar 104,84, hausse de janvier à plus de 70 % (2 déc.)",
+      "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "FXStreet : l'or résiste aux taux à 5 % après l'ADP plus faible (2 déc., 19h09 GMT)",
+      "url": "https://www.fxstreet.com/news/gold-defies-5-us-treasury-yields-as-adp-miss-lifts-bullion-202612021909"
+    },
+    {
       "title": "USAGold : l'argent bondit de 3,1 %, l'or monte à 3 667 $ avant la Fed (2 déc.)",
       "url": "https://www.usagold.com/daily-precious-metals-market-report-december-2-2026/"
     },
@@ -519,10 +527,6 @@
     {
       "title": "The Library : synthèse Kitco / Reuters, dollar 104,74, 10 ans 5,0764 %, Fed 88 % pour un quart de point (2 déc.)",
       "url": "https://thelibraryestate.com/precious-metals-daily-briefing-gold-rallies-toward-3700-as-silver-surges-on-subdued-private-hiring-dec-2-2026/"
-    },
-    {
-      "title": "Kitco : l'or près de ses plus hauts de séance, ADP à 76 000 en novembre (2 déc.)",
-      "url": "https://www.kitco.com/news/article/2026-12-02/gold-prices-trading-near-session-highs-adp-says-76k-jobs-created-november"
     },
     {
       "title": "GlobalEye24 : l'ADP manque à 76 000 et l'or bondit vers 3 676 $ (2 déc.)",
