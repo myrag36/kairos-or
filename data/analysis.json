@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T10:05:00Z",
-  "price": 3625,
-  "change": 0.49,
-  "priceTime": "2 déc. · 11h05 Paris (Trading Economics 3 625,37 $, +0,49 % ; creux de la nuit 3 586,70 $ selon Reuters)",
+  "updatedAt": "2026-12-02T11:10:00Z",
+  "price": 3630,
+  "change": 0.61,
+  "priceTime": "2 déc. · 12h10 Paris (Trading Economics 3 629,67 $, +0,61 % ; creux de la nuit 3 586,70 $ selon Reuters)",
   "bias": "sell",
   "biasLabel": "Baissier (l'or reste sous 3 700)",
-  "summary": "L'or se maintient ce mercredi vers 3 625 $ (+0,49 %, Trading Economics), après un creux à 3 586,70 $ dans la nuit (Reuters). Le seuil d'annulation 3 585 de l'achat a tenu : le plan d'achat 3 600–3 612 reste valable et actif, à prendre seulement sur un repli confirmé. Le dollar reste près de son plus haut de 21 mois (indice vers 104,75) et le taux américain à 10 ans vers 5,06 % ; la hausse de la Fed du 9 décembre est donnée à 88 % (CME FedWatch via Reuters). Le biais reste vendeur sous 3 700 : le rebond se heurte aux résistances 3 679–3 694 puis 3 700–3 730. Rendez-vous clé : l'emploi privé ADP à 14h15 Paris (vers 80 000 postes attendus), puis le NFP vendredi.",
+  "summary": "L'or tient vers 3 630 $ ce mercredi midi (+0,61 %, Trading Economics), au-dessus du creux de la nuit à 3 586,70 $ (Reuters). Aucun plan n'est touché : l'achat 3 600–3 612 reste valable, à prendre seulement sur un repli confirmé, et les ventes attendent un rebond vers 3 700 ou plus haut. Le dollar reste au plus haut depuis mars 2025 (indice vers 104,81) et le taux américain vers 5,06 % ; une hausse de la Fed le 9 décembre est quasi certaine, la probabilité d'un demi-point remonte à 11 % (CME FedWatch via TMGM). Le biais reste vendeur sous 3 700. Rendez-vous clé : l'emploi privé ADP à 14h15 Paris, puis le NFP vendredi.",
   "setups": [
     {
       "side": "sell",
@@ -22,7 +22,7 @@
         3600
       ],
       "invalidAbove": 3766,
-      "note": "Plan gardé : l'or est vers 3 624, environ 75 $ sous la zone ; mardi, le rebond a calé vers 3 675–3 680 (Mitrade) ; lundi, 3 700 a rejeté le prix (plus haut 3 703,70). Attendre une nouvelle remontée dans 3 700–3 730 et une bougie 1 h de rejet. Résistances : 3 679–3 694 (Mitrade), R1 3 704,69 (IC Markets), 3 720 (InvestingCube). Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan. FXEmpire place le pivot à 3 690 : une clôture au-dessus viserait 3 792."
+      "note": "Plan gardé : l'or est vers 3 630, environ 70 $ sous la zone ; mardi, le rebond a calé vers 3 675–3 680 (Mitrade) ; lundi, 3 700 a rejeté le prix (plus haut 3 703,70). Attendre une nouvelle remontée dans 3 700–3 730 et une bougie 1 h de rejet. Résistances : 3 679–3 694 (Mitrade), R1 3 704,69 (IC Markets), 3 720 (InvestingCube). Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan. FXEmpire place le pivot à 3 690 : une clôture au-dessus viserait 3 792."
     },
     {
       "side": "sell",
@@ -39,7 +39,7 @@
         3760
       ],
       "invalidAbove": 3862,
-      "note": "Plan gardé : l'or est vers 3 624, environ 230 $ sous la zone ; le plan attend un fort rebond. Au-dessus de 3 697, FXEmpire vise 3 784 et Mitrade 3 760–3 785, puis 3 860–3 890. Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan. Moyenne 20 jours vers 3 834 et résistance majeure 3 837–3 870 (InvestingCube) confortent la zone."
+      "note": "Plan gardé : l'or est vers 3 630, environ 200 $ sous la zone ; le plan attend un fort rebond. Au-dessus de 3 697, FXEmpire vise 3 784 et Mitrade 3 760–3 785, puis 3 860–3 890. Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan. Moyenne 20 jours vers 3 834 et résistance majeure 3 837–3 870 (InvestingCube) confortent la zone."
     },
     {
       "side": "sell",
@@ -56,7 +56,7 @@
         3905
       ],
       "invalidAbove": 4020,
-      "note": "Plan gardé : l'or est vers 3 624, environ 395 $ sous la zone, peu probable à court terme. Ancien plancher 4 000 devenu résistance, moyenne 50 jours vers 4 018 (FXEmpire). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Objectif 1 vers 3 945, objectif 2 avant 3 905. Une clôture 1 h au-dessus de 4 020 annule le plan."
+      "note": "Plan gardé : l'or est vers 3 630, environ 365 $ sous la zone, peu probable à court terme. Ancien plancher 4 000 devenu résistance, moyenne 50 jours vers 4 018 (FXEmpire). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Objectif 1 vers 3 945, objectif 2 avant 3 905. Une clôture 1 h au-dessus de 4 020 annule le plan."
     },
     {
       "side": "buy",
@@ -73,7 +73,7 @@
         3690
       ],
       "invalidBelow": 3585,
-      "note": "Plan gardé et actif : le creux de la nuit (3 586,70, Reuters) est resté au-dessus du seuil d'annulation 3 585, et l'or tient vers 3 625 (Trading Economics, 11h Paris ; 3 610 vers 8h45 Paris selon Swissquote via FXBrokerTrust), au-dessus de la zone. Entrer seulement après une bougie 1 h haussière clôturée au-dessus de 3 612 ; ne pas courir après le prix au-dessus de 3 625 et éviter d'entrer juste avant l'ADP de 14h15 Paris. Stop sous le support 3 584 (Kitco), à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690 (résistance 3 679–3 694 selon Mitrade, 3 690–3 700 selon TraderFactor). Une clôture 1 h sous 3 585 annule le plan ; supports suivants 3 571 (FXEmpire), 3 555–3 560 (TraderFactor) puis 3 500–3 520 (Mitrade)."
+      "note": "Plan gardé et actif : le creux de la nuit (3 586,70, Reuters) est resté au-dessus du seuil d'annulation 3 585, et l'or tient vers 3 630 (Trading Economics, 12h10 Paris ; 3 610 vers 8h45 Paris selon Swissquote via FXBrokerTrust), au-dessus de la zone. Entrer seulement après une bougie 1 h haussière clôturée au-dessus de 3 612 ; ne pas courir après le prix au-dessus de 3 625 et éviter d'entrer juste avant l'ADP de 14h15 Paris. Stop sous le support 3 584 (Kitco), à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690 (résistance 3 679–3 694 selon Mitrade, 3 690–3 700 selon TraderFactor). Une clôture 1 h sous 3 585 annule le plan ; supports suivants 3 571 (FXEmpire), 3 555–3 560 (TraderFactor) puis 3 500–3 520 (Mitrade)."
     }
   ],
   "levels": [
@@ -337,7 +337,7 @@
     {
       "name": "Fed et taux directeurs",
       "impact": -1,
-      "text": "Taux à 3,75–4 %. La hausse d'un quart de point du 9 décembre est donnée à 88 % par CME FedWatch (Reuters, 2 déc., 11,6 % pour un demi-point), 85–89 % selon FXEmpire et 90,9 % selon Mitrade ; le reste (9 à 15 %) va à un demi-point, relancé par les offres d'emploi JOLTS. Les marchés voient jusqu'à trois hausses d'ici mars 2027, vers 4,5–4,75 % (FinScans). Inflation d'octobre plus forte que prévu pour le troisième mois de suite. Des taux plus hauts pèsent sur l'or."
+      "text": "Taux à 3,75–4 %. La hausse d'un quart de point du 9 décembre est donnée à 88 % par CME FedWatch (Reuters, 2 déc., 11,6 % pour un demi-point), 85–89 % selon FXEmpire et 90,9 % selon Mitrade ; le reste (9 à 15 %) va à un demi-point, relancé par les offres d'emploi JOLTS (7,739 millions, +214 000). Selon TMGM (CME FedWatch), un demi-point remonte à 11 % et une nouvelle hausse en janvier est donnée à 64 %. Les marchés voient jusqu'à trois hausses d'ici mars 2027, vers 4,5–4,75 % (FinScans). Inflation d'octobre plus forte que prévu pour le troisième mois de suite. Des taux plus hauts pèsent sur l'or."
     },
     {
       "name": "Rendement américain à 10 ans",
@@ -362,7 +362,7 @@
     {
       "name": "Dollar",
       "impact": -1,
-      "text": "L'indice du dollar reste près de son plus haut de 21 mois, vers 104,75 ce mercredi (Trading Economics), après 104,77 mardi (Yahoo Finance via FXBrokerTrust). Le dollar a pris 2,4 % en novembre. Un dollar fort freine le rebond de l'or."
+      "text": "L'indice du dollar reste au plus haut depuis mars 2025, vers 104,81 ce mercredi midi (Trading Economics), après 104,77 mardi (Yahoo Finance via FXBrokerTrust). Le dollar a pris 2,4 % en novembre. Un dollar fort freine le rebond de l'or."
     },
     {
       "name": "Élections de mi-mandat",
@@ -480,8 +480,12 @@
   ],
   "sources": [
     {
-      "title": "Trading Economics : l'or vers 3 625 $ (+0,49 %) mercredi matin, dollar 104,75, hausse de la Fed à 88 % (2 déc.)",
+      "title": "Trading Economics : l'or vers 3 629,67 $ (+0,61 %) mercredi midi, dollar 104,81, hausse de la Fed à 88 % (2 déc.)",
       "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "TMGM : demi-point de la Fed remonté à 11 %, hausse en janvier à 64 %, dollar au plus haut depuis mars 2025 (2 déc.)",
+      "url": "https://www.tmgm.com/en/analysis/market-insight/gold-fed-hike-pressure"
     },
     {
       "title": "FXBrokerTrust : l'or se stabilise vers 3 600 $ (3 602,70 à 4h42 GMT, 3 610 à 7h43 GMT), UBS abaisse son objectif à 4 250 $ (2 déc.)",
