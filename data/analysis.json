@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T14:10:00Z",
-  "price": 3665,
-  "change": 1.6,
-  "priceTime": "2 déc. · 15h00 Paris (3 665 $ selon NowPrice ; 3 676,06 $ à 14h55 Paris selon GlobalEye24 ; 3 645,50 $ vers 14h20 Paris selon Kitco)",
+  "updatedAt": "2026-12-02T15:05:00Z",
+  "price": 3655,
+  "change": 1.3,
+  "priceTime": "2 déc. · 16h00 Paris (3 654,29 $, +1,3 % selon IUX24 vers 15h25 Paris ; 3 659,16 $ à 14h38 Paris selon FXEmpire ; 3 667 $ selon USAGOLD)",
   "bias": "sell",
   "biasLabel": "Baissier (l'or reste sous 3 700)",
-  "summary": "L'or monte vers 3 665 $ ce mercredi après-midi (environ +1,6 %), après l'emploi privé ADP plus faible que prévu : 76 000 postes contre 80 000 attendus, octobre révisé à 67 000 (Kitco). Il se rapproche de la résistance 3 677–3 706 (plus hauts de mardi et de lundi, Admirals). Le dollar reste près de son plus haut depuis 21 mois (vers 104,75) et le taux à 10 ans vers 5,06 % ; une hausse de la Fed le 9 décembre reste donnée à près de 90 %. Le biais reste vendeur sous 3 700 : la vente attend un rejet dans 3 700–3 730, et l'achat n'est à prendre que sur un repli vers 3 600–3 612. Prudence avant le NFP de vendredi.",
+  "summary": "L'or tient vers 3 655–3 667 $ ce mercredi après-midi (environ +1,3 %), après l'emploi privé ADP un peu plus faible que prévu : 76 000 postes contre 80 000 attendus, octobre révisé à 67 000 (Kitco, IUX24). Il reste sous la résistance 3 677–3 706 (plus hauts de mardi et de lundi). Le dollar reste vers 104,75 et le taux à 10 ans vers 5,05 % (FXEmpire) ; la hausse de la Fed du 9 décembre est quasi acquise et une nouvelle hausse en janvier est donnée à 72 % (IUX24). Le biais reste vendeur sous 3 700 : la vente attend un rejet dans 3 700–3 730, l'achat n'est à prendre que sur un repli vers 3 600–3 612. Prudence avant le NFP de vendredi.",
   "setups": [
     {
       "side": "sell",
@@ -22,7 +22,7 @@
         3600
       ],
       "invalidAbove": 3766,
-      "note": "Plan gardé : l'or est vers 3 665, environ 35 $ sous la zone, après le rebond qui a suivi l'ADP. Lundi, 3 700 a rejeté le prix (plus haut 3 703,70) ; résistances 3 677–3 678 (plus haut de mardi) puis 3 704–3 706 (Admirals), R1 3 704,69 (IC Markets), 3 720 (InvestingCube). Attendre une montée dans 3 700–3 730 et une bougie 1 h de rejet. Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan."
+      "note": "Plan gardé : l'or est vers 3 655–3 667, environ 35 à 45 $ sous la zone, après le rebond qui a suivi l'ADP. Lundi, 3 700 a rejeté le prix (plus haut 3 703,70) ; résistances 3 677–3 678 (plus haut de mardi) puis 3 704–3 706 (Admirals), R1 3 704,69 (IC Markets), 3 720 (InvestingCube). Attendre une montée dans 3 700–3 730 et une bougie 1 h de rejet. Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan."
     },
     {
       "side": "sell",
@@ -342,12 +342,12 @@
     {
       "name": "Fed et taux directeurs",
       "impact": -1,
-      "text": "Taux à 3,75–4 %. La hausse d'un quart de point du 9 décembre est donnée à 88 % par CME FedWatch (Reuters, 2 déc., 11,6 % pour un demi-point), 85–89 % selon FXEmpire et 90,9 % selon Mitrade ; le reste (9 à 15 %) va à un demi-point, relancé par les offres d'emploi JOLTS (7,739 millions, +214 000). Selon TMGM (CME FedWatch), un demi-point remonte à 11 % et une nouvelle hausse en janvier est donnée à 64 %. Les marchés voient jusqu'à trois hausses d'ici mars 2027, vers 4,5–4,75 % (FinScans). Inflation d'octobre plus forte que prévu pour le troisième mois de suite. Des taux plus hauts pèsent sur l'or."
+      "text": "Taux à 3,75–4 %. La hausse d'un quart de point du 9 décembre est donnée à 88 % par CME FedWatch (Reuters, 2 déc., 11,6 % pour un demi-point), 85–89 % selon FXEmpire et 90,9 % selon Mitrade ; le reste (9 à 15 %) va à un demi-point, relancé par les offres d'emploi JOLTS (7,739 millions, +214 000). Selon TMGM (CME FedWatch), un demi-point remonte à 11 % et une nouvelle hausse en janvier est donnée à 64 %. Les marchés voient jusqu'à trois hausses d'ici mars 2027, vers 4,5–4,75 % (FinScans). Inflation d'octobre plus forte que prévu pour le troisième mois de suite. Des taux plus hauts pèsent sur l'or. Après l'ADP, la hausse de décembre reste vue comme quasi acquise et une nouvelle hausse en janvier est donnée à 72 % (CME FedWatch via IUX24) ; selon StoneX, des chiffres plus faibles posent la question de la suite du cycle de hausses."
     },
     {
       "name": "Rendement américain à 10 ans",
       "impact": -1,
-      "text": "Le 10 ans reste au-dessus de 5 % : vers 5,06 % selon Trading Economics, clôture vers 5,05 % mardi (FXBrokerTrust) ; le 2 ans dépasse 4,83 %. Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or."
+      "text": "Le 10 ans reste au-dessus de 5 % : vers 5,06 % selon Trading Economics, clôture vers 5,05 % mardi (FXBrokerTrust) ; le 2 ans dépasse 4,83 %. Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or. Après l'ADP : 5,048 % (FXEmpire)."
     },
     {
       "name": "Banque d'Angleterre",
@@ -367,7 +367,7 @@
     {
       "name": "Dollar",
       "impact": -1,
-      "text": "L'indice du dollar reste au plus haut depuis mars 2025, vers 104,81 ce mercredi midi (Trading Economics), après 104,77 mardi (Yahoo Finance via FXBrokerTrust). Le dollar a pris 2,4 % en novembre. Un dollar fort freine le rebond de l'or."
+      "text": "L'indice du dollar reste au plus haut depuis mars 2025, vers 104,81 ce mercredi midi (Trading Economics), après 104,77 mardi (Yahoo Finance via FXBrokerTrust). Le dollar a pris 2,4 % en novembre. Un dollar fort freine le rebond de l'or. Après l'ADP : 104,747 contre 104,772 avant (FXEmpire), presque sans changement."
     },
     {
       "name": "Élections de mi-mandat",
@@ -382,7 +382,7 @@
     {
       "name": "Technique",
       "impact": -1,
-      "text": "Lundi, l'or a touché 3 703,70 puis a fini vers 3 626 (-0,74 %, Mitrade) : 3 700 a rejeté le prix. Mardi, il recule jusqu'à 3 600 et brièvement en dessous en Asie (Reuters via ANC, Gold Traders Association), puis remonte vers 3 646–3 655 (Swissquote via ANC, Trading Economics 3 663–3 665 vers 14h Paris). Beinsure : une tenue au-dessus de 3 700 améliorerait l'élan, support de référence au plus bas de novembre vers 3 425. L'or a perdu 6,4 % en novembre, troisième mois de baisse de suite. Mitrade : supports 3 583–3 600, 3 500–3 520 et 3 440–3 460 ; résistances 3 679–3 694, 3 760–3 785 et 3 860–3 890 ; RSI 1 h retombé de 78 à 42–43. IC Markets : pivot 3 590,75, résistance 3 704,69. Clôture de novembre des futures vers 3 666 : première résistance selon ANC. Moyennes 20, 100 et 200 jours au-dessus du prix : la tendance de fond reste baissière sous 3 700. Trading Central (FXStreet via Mitrade) : RSI journalier vers 37, moyenne 20 jours vers 3 815, support à la bande de Bollinger basse vers 3 410. Mardi après-midi : plus haut de séance 3 677,20, plus bas 3 587,20 (Kitco) ; Kitco place la résistance à 3 680 puis 3 690, le support à 3 584 puis 3 550. FinanceFeeds : base 3 606–3 700, 3 594 (23,6 %) en bas, 3 785 (50 %) en haut. Mardi soir : l'or revient vers 3 608 puis 3 617 vers 21h Paris (Trading Economics). TradingNews : supports 3 594 (23,6 %) et 3 600, résistances 3 668 (plus haut de séance), 3 700 (38,2 %) et 3 785 (50 %). RoboForex : vue « modérément baissière », supports 3 565 (4 h) et 3 495 (journalier), résistances 3 685 (4 h) et 3 920 ; une tenue au-dessus de 3 715 annulerait le scénario baissier. Mercredi matin : creux à 3 586,70 vers 3h49 Paris (Reuters), test de 3 596,72 (Mitrade), retour vers 3 600–3 607 (FXEmpire, TraderFactor). RSI 1 h vers 39–40 (Mitrade), RSI 2 h vers 45 qui se retourne vers le haut (FXEmpire). FXEmpire : support 3 571 puis 3 499, pivot 3 679 puis 3 754. TraderFactor : sous 3 600, 3 555–3 560 ; au-dessus de 3 658, 3 690–3 700. Mercredi vers 10h Paris : retour vers 3 623–3 625 (+0,43 à +0,48 %, Trading Economics), au-dessus de la clôture précédente 3 607,61. Vers 11h Paris : l'or tient vers 3 622–3 625 (+0,41 à +0,49 %, Trading Economics), sans franchir la première résistance 3 650. Mercredi après l'ADP : l'or passe 3 645 (Kitco, vers 14h20 Paris) puis vers 3 665–3 676 (NowPrice, GlobalEye24). Admirals : plus bas de séance 3 568,63, résistances 3 677–3 678 puis 3 704–3 706, supports 3 600, 3 587–3 590 et 3 569–3 571."
+      "text": "Lundi, l'or a touché 3 703,70 puis a fini vers 3 626 (-0,74 %, Mitrade) : 3 700 a rejeté le prix. Mardi, il recule jusqu'à 3 600 et brièvement en dessous en Asie (Reuters via ANC, Gold Traders Association), puis remonte vers 3 646–3 655 (Swissquote via ANC, Trading Economics 3 663–3 665 vers 14h Paris). Beinsure : une tenue au-dessus de 3 700 améliorerait l'élan, support de référence au plus bas de novembre vers 3 425. L'or a perdu 6,4 % en novembre, troisième mois de baisse de suite. Mitrade : supports 3 583–3 600, 3 500–3 520 et 3 440–3 460 ; résistances 3 679–3 694, 3 760–3 785 et 3 860–3 890 ; RSI 1 h retombé de 78 à 42–43. IC Markets : pivot 3 590,75, résistance 3 704,69. Clôture de novembre des futures vers 3 666 : première résistance selon ANC. Moyennes 20, 100 et 200 jours au-dessus du prix : la tendance de fond reste baissière sous 3 700. Trading Central (FXStreet via Mitrade) : RSI journalier vers 37, moyenne 20 jours vers 3 815, support à la bande de Bollinger basse vers 3 410. Mardi après-midi : plus haut de séance 3 677,20, plus bas 3 587,20 (Kitco) ; Kitco place la résistance à 3 680 puis 3 690, le support à 3 584 puis 3 550. FinanceFeeds : base 3 606–3 700, 3 594 (23,6 %) en bas, 3 785 (50 %) en haut. Mardi soir : l'or revient vers 3 608 puis 3 617 vers 21h Paris (Trading Economics). TradingNews : supports 3 594 (23,6 %) et 3 600, résistances 3 668 (plus haut de séance), 3 700 (38,2 %) et 3 785 (50 %). RoboForex : vue « modérément baissière », supports 3 565 (4 h) et 3 495 (journalier), résistances 3 685 (4 h) et 3 920 ; une tenue au-dessus de 3 715 annulerait le scénario baissier. Mercredi matin : creux à 3 586,70 vers 3h49 Paris (Reuters), test de 3 596,72 (Mitrade), retour vers 3 600–3 607 (FXEmpire, TraderFactor). RSI 1 h vers 39–40 (Mitrade), RSI 2 h vers 45 qui se retourne vers le haut (FXEmpire). FXEmpire : support 3 571 puis 3 499, pivot 3 679 puis 3 754. TraderFactor : sous 3 600, 3 555–3 560 ; au-dessus de 3 658, 3 690–3 700. Mercredi vers 10h Paris : retour vers 3 623–3 625 (+0,43 à +0,48 %, Trading Economics), au-dessus de la clôture précédente 3 607,61. Vers 11h Paris : l'or tient vers 3 622–3 625 (+0,41 à +0,49 %, Trading Economics), sans franchir la première résistance 3 650. Mercredi après l'ADP : l'or passe 3 645 (Kitco, vers 14h20 Paris) puis vers 3 665–3 676 (NowPrice, GlobalEye24). Admirals : plus bas de séance 3 568,63, résistances 3 677–3 678 puis 3 704–3 706, supports 3 600, 3 587–3 590 et 3 569–3 571. Vers 15h–16h Paris : 3 654–3 659 (IUX24, FXEmpire), 3 667 selon USAGOLD ; FXEmpire place la résistance R1 à 3 652,71, le pivot à 3 620,05 et le support S1 à 3 562,54."
     },
     {
       "name": "Achats des banques centrales",
@@ -474,7 +474,7 @@
       "at": "2026-12-04T13:30:00Z",
       "event": "Rapport sur l'emploi (NFP) de novembre",
       "importance": 3,
-      "why": "Dernier grand chiffre avant la Fed. Consensus 90 000 postes (165 000 en octobre), chômage 4,1 % (FactSet via FXEmpire, Mitrade). Emploi fort = hausse confortée = pression sur l'or ; emploi faible = rebond possible."
+      "why": "Dernier grand chiffre avant la Fed. Consensus 86 000 à 90 000 postes (FXEmpire, Mitrade) (165 000 en octobre), chômage 4,1 % (FactSet via FXEmpire, Mitrade). Emploi fort = hausse confortée = pression sur l'or ; emploi faible = rebond possible."
     },
     {
       "at": "2026-12-09T19:00:00Z",
@@ -523,6 +523,22 @@
     {
       "title": "Gold Edges Higher Ahead Of US ADP Employment Data (Panthere Group, 2 déc.)",
       "url": "https://www.pantheregroup.com/2026/12/02/gold-edges-higher-ahead-of-us-adp-employment-data/"
+    },
+    {
+      "title": "IUX24 : l'or prend 1,3 % à 3 654,29 $ après un ADP faible, hausse en janvier à 72 % (2 déc.)",
+      "url": "https://www.iux24.com/news/gold-rises-as-soft-us-jobs-data-eases-higher-interest-rate-concerns-20261202/"
+    },
+    {
+      "title": "FXEmpire : ADP à 76 000, or à 3 659,16 $ à 13h38 UTC, dollar 104,747, 10 ans 5,048 % (2 déc.)",
+      "url": "https://www.fxempire.com/forecasts/article/adp-jobs-report-private-payrolls-rise-76000-as-october-gain-revised-lower-1649197"
+    },
+    {
+      "title": "Kitco : l'or près de ses plus hauts de séance après l'ADP (2 déc.)",
+      "url": "https://www.kitco.com/news/article/2026-12-02/gold-prices-trading-near-session-highs-adp-says-76k-jobs-created-november"
+    },
+    {
+      "title": "USAGOLD : l'or monte à 3 667 $ avant la Fed (2 déc.)",
+      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-2-2026/"
     }
   ]
 }
