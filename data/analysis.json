@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T07:05:00Z",
+  "updatedAt": "2026-12-02T08:15:00Z",
   "price": 3600,
   "change": -0.14,
-  "priceTime": "2 déc. · 8h05 Paris (FXEmpire 3 599,79 $ à 7h18 Paris ; 3 586,70 $ à 3h49 selon Reuters)",
+  "priceTime": "2 déc. · 9h15 Paris (dernier cours daté : FXEmpire 3 599,79 $ à 7h18 Paris ; Mitrade affiche 3 578,76 $ (-0,79 %) sans heure, non confirmé ; creux de 3 586,70 $ à 3h49 selon Reuters)",
   "bias": "sell",
   "biasLabel": "Baissier (l'or reste sous 3 700)",
-  "summary": "L'or tourne autour de 3 600 $ ce mercredi matin, après un creux vers 3 587 $ dans la nuit (Reuters, -0,5 % à ce moment-là). Le dollar reste près de son plus haut de 21 mois et le taux américain à 10 ans au-dessus de 5,05 % (Mitrade) ; la hausse de la Fed du 9 décembre est donnée à 85–91 % (CME FedWatch via Reuters, FXEmpire, Mitrade). Le biais reste vendeur sous 3 700 et aucun plan n'est invalidé : pas de clôture 1 h confirmée sous 3 585. L'or est dans la zone d'achat 3 600–3 612 : l'achat reste à contre-sens, seulement après une bougie 1 h haussière clôturant au-dessus de 3 612, en taille réduite. Rendez-vous clé : l'emploi privé ADP à 14h15 Paris (vers 80 000 postes attendus, 86 000 avant), puis le NFP vendredi.",
+  "summary": "L'or reste collé à 3 600 $ ce mercredi matin, après un creux à 3 586,70 $ dans la nuit (Reuters) ; Mitrade affiche même 3 578,76 $, sans heure, chiffre non confirmé par une autre source. Le dollar reste près de son plus haut de 21 mois, le taux américain à 10 ans au-dessus de 5,05 % (Mitrade), et la hausse de la Fed du 9 décembre est donnée à 88 % (CME FedWatch via Reuters). Le biais reste vendeur sous 3 700 et aucun plan n'est invalidé faute de clôture 1 h confirmée sous 3 585. Par prudence, l'achat 3 600–3 612 passe en surveillance : le prix teste le seuil d'annulation 3 585. Rendez-vous clé : l'emploi privé ADP à 14h15 Paris (vers 80 000 postes attendus, 86 000 avant), puis le NFP vendredi.",
   "setups": [
     {
       "side": "sell",
@@ -61,7 +61,7 @@
     {
       "side": "buy",
       "name": "Achat sur retour vers 3 605",
-      "status": "active",
+      "status": "watch",
       "zone": [
         3600,
         3612
@@ -73,7 +73,7 @@
         3690
       ],
       "invalidBelow": 3585,
-      "note": "Plan gardé : l'or est vers 3 600, dans la zone, après un creux vers 3 587 dans la nuit (Reuters) ; pas de clôture 1 h confirmée sous 3 585. Entrer seulement si une bougie 1 h haussière clôture au-dessus de 3 612 ; ne pas courir après le prix et éviter d'entrer juste avant l'ADP de 14h15 Paris. Stop sous le support 3 584 (Kitco), à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690 (résistance 3 679–3 694 selon Mitrade, 3 690–3 700 selon TraderFactor). Une clôture 1 h sous 3 585 annule le plan ; supports suivants 3 571 (FXEmpire), 3 555–3 560 (TraderFactor) puis 3 500–3 520 (Mitrade)."
+      "note": "Plan gardé mais en surveillance : l'or est vers 3 590–3 600, dans la zone, et teste le seuil d'annulation 3 585 (creux 3 586,70 selon Reuters, 3 578,76 affiché sans heure par Mitrade). Entrer seulement si une bougie 1 h haussière clôture au-dessus de 3 612 ; ne pas courir après le prix et éviter d'entrer juste avant l'ADP de 14h15 Paris. Stop sous le support 3 584 (Kitco), à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690 (résistance 3 679–3 694 selon Mitrade, 3 690–3 700 selon TraderFactor). Une clôture 1 h sous 3 585 annule le plan ; supports suivants 3 571 (FXEmpire), 3 555–3 560 (TraderFactor) puis 3 500–3 520 (Mitrade)."
     }
   ],
   "levels": [
@@ -406,7 +406,7 @@
     }
   ],
   "noTrade": [
-    "Ne pas acheter sans bougie 1 h haussière clôturant au-dessus de 3 612 : une clôture 1 h sous 3 585 annule l'achat ; éviter d'entrer juste avant l'ADP (14h15 Paris).",
+    "Ne pas acheter sans bougie 1 h haussière clôturant au-dessus de 3 612 : le prix teste 3 585, une clôture 1 h en dessous annule l'achat ; éviter d'entrer juste avant l'ADP (14h15 Paris).",
     "Ne pas vendre l'or vers 3 600 en pleine zone de support : attendre un rebond vers 3 700–3 730 avec un rejet.",
     "Ne pas vendre avant un signal de rejet dans 3 700–3 730 : une clôture 1 h au-dessus de 3 766 annule cette idée de vente.",
     "Semaine de l'emploi américain : taille réduite jusqu'au NFP de vendredi.",
