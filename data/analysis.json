@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T17:08:00Z",
+  "updatedAt": "2026-12-02T18:08:00Z",
   "price": 3652,
   "change": 1.3,
-  "priceTime": "2 déc. · 18h00 Paris (3 652,43 $, +1,3 % selon ad-hoc-news/Bloomberg ; 3 645 $, +1,09 % selon Kitco à 11h20 heure de New York ; plus haut du jour 3 680,80, plus bas 3 569,90)",
+  "priceTime": "2 déc. · 19h00 Paris (dernier relevé 3 652,43 $, +1,3 % selon ad-hoc-news/Bloomberg ; USAGold titre sur l'or à 3 667 $ ; 3 645 $, +1,09 % selon Kitco à 11h20 heure de New York ; plus haut du jour 3 680,80, plus bas 3 569,90)",
   "bias": "sell",
   "biasLabel": "Baissier (l'or reste sous 3 700)",
-  "summary": "L'or tient vers 3 645–3 652 $ en fin d'après-midi (+1,1 à +1,3 %, Kitco, ad-hoc-news), après un pic à 3 680,80 $ suivi de l'emploi privé ADP un peu faible (76 000 postes contre 80 000 attendus, octobre révisé à 67 000). Il reste sous la résistance 3 679 sans approcher 3 700. Le dollar est au plus haut depuis 20 mois et le taux à 10 ans tourne vers 5,05–5,1 % ; la hausse de la Fed du 9 décembre est vue comme acquise, et une autre en janvier à 72 % (ADMIS). Le biais reste vendeur sous 3 700 : la vente attend un rejet dans 3 700–3 730, l'achat n'est à prendre que sur un repli vers 3 600–3 612. Prudence avant l'ISM des services jeudi et le NFP de vendredi (90 000 postes attendus selon Reuters).",
+  "summary": "L'or reste vers 3 645–3 667 $ en début de soirée (+1,1 à +1,3 %, Kitco, ad-hoc-news, USAGold), après un pic à 3 680,80 $ suivi de l'emploi privé ADP un peu faible (76 000 postes contre 80 000 attendus). Il reste sous la résistance 3 679 sans approcher 3 700. Le dollar est près de son plus haut depuis 21 mois et le taux à 10 ans tourne vers 5,05–5,1 % ; le marché voit 89 % de chances d'une hausse d'un quart de point de la Fed la semaine prochaine et 11 % d'un demi-point (Reuters via MarketScreener). Le biais reste vendeur sous 3 700 : la vente attend un rejet dans 3 700–3 730, l'achat n'est à prendre que sur un repli vers 3 600–3 612. Prudence avant l'ISM des services jeudi et le NFP de vendredi.",
   "setups": [
     {
       "side": "sell",
@@ -22,7 +22,7 @@
         3600
       ],
       "invalidAbove": 3766,
-      "note": "Plan gardé : l'or a touché 3 680,80 puis se tient vers 3 645–3 652 (Kitco, ad-hoc-news), sans entrer dans la zone. Lundi, 3 700 a rejeté le prix (plus haut 3 703,70) ; résistances 3 679 (Kitco), 3 677–3 678 (plus haut de mardi) puis 3 704–3 706 (Admirals), R1 3 704,69 (IC Markets), 3 720 (InvestingCube). Attendre une montée dans 3 700–3 730 et une bougie 1 h de rejet. Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan."
+      "note": "Plan gardé : l'or a touché 3 680,80 puis se tient vers 3 645–3 667 (Kitco, ad-hoc-news, USAGold), sans entrer dans la zone. Lundi, 3 700 a rejeté le prix (plus haut 3 703,70) ; résistances 3 679 (Kitco), 3 677–3 678 (plus haut de mardi) puis 3 704–3 706 (Admirals), R1 3 704,69 (IC Markets), 3 720 (InvestingCube). Attendre une montée dans 3 700–3 730 et une bougie 1 h de rejet. Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan."
     },
     {
       "side": "sell",
@@ -73,7 +73,7 @@
         3690
       ],
       "invalidBelow": 3585,
-      "note": "Plan gardé, toujours en attente : après un pic à 3 680,80, l'or se tient vers 3 645–3 652 (Kitco, ad-hoc-news) mais n'est pas revenu dans la zone, donc pas d'entrée. Le plus bas de la journée (3 569,90 selon Kitco, 3 586,70 selon Reuters) n'a pas clôturé en 1 h sous 3 585. Entrer seulement sur un repli dans 3 600–3 612 et une bougie 1 h haussière clôturée au-dessus de 3 612 ; ne pas acheter au prix actuel. Stop sous le support 3 584 (Kitco), à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690 (résistance 3 679–3 694). Une clôture 1 h sous 3 585 annule le plan ; supports suivants 3 571 (Kitco, FXEmpire) puis 3 555–3 558."
+      "note": "Plan gardé, toujours en attente : après un pic à 3 680,80, l'or se tient vers 3 645–3 667 (Kitco, ad-hoc-news, USAGold) mais n'est pas revenu dans la zone, donc pas d'entrée. Le plus bas de la journée (3 569,90 selon Kitco, 3 586,70 selon Reuters) n'a pas clôturé en 1 h sous 3 585. Entrer seulement sur un repli dans 3 600–3 612 et une bougie 1 h haussière clôturée au-dessus de 3 612 ; ne pas acheter au prix actuel. Stop sous le support 3 584 (Kitco), à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690 (résistance 3 679–3 694). Une clôture 1 h sous 3 585 annule le plan ; supports suivants 3 571 (Kitco, FXEmpire) puis 3 555–3 558."
     }
   ],
   "levels": [
@@ -484,6 +484,14 @@
     }
   ],
   "sources": [
+    {
+      "title": "USAGold : l'argent bondit de 3,1 %, l'or monte à 3 667 $ avant la Fed (2 déc.)",
+      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-2-2026/"
+    },
+    {
+      "title": "Reuters via MarketScreener : l'or se reprend, Fed à 89 % pour un quart de point, 11 % pour un demi-point (2 déc.)",
+      "url": "https://www.marketscreener.com/news/gold-firms-with-us-payrolls-in-focus-strong-dollar-limits-gains-ce7851dcdb80f52c"
+    },
     {
       "title": "Kitco : or spot à 3 645 $ (+1,09 %) à 11h20 heure de New York, plage 3 569,90–3 680,80 (2 déc.)",
       "url": "https://www.kitco.com/charts/gold"
