@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T18:05:00Z",
-  "price": 3751,
-  "change": 2.47,
-  "priceTime": "3 déc. · 19h05 Paris (Trading Economics : 3 751 $, +2,47 %)",
+  "updatedAt": "2026-12-03T19:10:00Z",
+  "price": 3756,
+  "change": 2.6,
+  "priceTime": "3 déc. · 20h10 Paris (Trading Economics : 3 755,78 $, +2,60 %)",
   "bias": "sell",
-  "biasLabel": "Baissier, mais très fragile (l'or reste vers 3 750, sous la résistance 3 766)",
-  "summary": "L'or reste en forte hausse ce jeudi soir, vers 3 751 $ (+2,5 %, Trading Economics ; 3 753 $ selon BigGo), après un plus haut vers 3 766–3 768 $ en début d'après-midi. Il oscille sous la résistance 3 754–3 766 sans la franchir : selon Phil Flynn (Price Futures Group), les acheteurs doivent tenir au-dessus de 3 754 pour un scénario haussier à court terme. Le dollar reste vers 105 et le taux à 10 ans vers 5,1 % (Trading Economics), avec une hausse de la Fed le 9 décembre donnée à 91,5 % (CME FedWatch via BigGo) : ce contexte freine l'or. Aucun plan n'a été déclenché ni annulé : la vente attend toujours un rejet confirmé dans 3 766–3 790, annulée au-dessus de 3 805. Rapport sur l'emploi (NFP) demain à 14h30 Paris : taille réduite, et attendre un vrai signal avant d'entrer.",
+  "biasLabel": "Baissier, mais très fragile (l'or reste vers 3 756, sous la résistance 3 766)",
+  "summary": "L'or reste en forte hausse ce jeudi soir, vers 3 756 $ (+2,6 %, Trading Economics), après un plus haut vers 3 765 $ en début d'après-midi (Kitco). Il reste coincé sous la résistance 3 766 sans la franchir : selon Phil Flynn (Price Futures Group), les acheteurs doivent tenir au-dessus de 3 754 pour un scénario haussier à court terme. Le dollar reste vers 105 et le taux à 10 ans vers 5,07 % (Trading Economics), avec une hausse de la Fed le 9 décembre donnée à 91 % (CME FedWatch via Trading Economics) : ce contexte freine l'or. Aucun plan n'a été déclenché ni annulé : la vente attend toujours un rejet confirmé dans 3 766–3 790, annulée au-dessus de 3 805. Rapport sur l'emploi (NFP) demain à 14h30 Paris : taille réduite, et attendre un vrai signal avant d'entrer.",
   "setups": [
     {
       "side": "sell",
@@ -362,12 +362,12 @@
     {
       "name": "Fed et taux directeurs",
       "impact": -1,
-      "text": "Taux à 3,75–4 %. La hausse d'un quart de point du 9 décembre est donnée à 88 % par CME FedWatch (Reuters, 2 déc., 11,6 % pour un demi-point), 85–89 % selon FXEmpire et 90,9 % selon Mitrade ; le reste (9 à 15 %) va à un demi-point, relancé par les offres d'emploi JOLTS (7,739 millions, +214 000). Selon TMGM (CME FedWatch), un demi-point remonte à 11 % et une nouvelle hausse en janvier est donnée à 64 %. Les marchés voient jusqu'à trois hausses d'ici mars 2027, vers 4,5–4,75 % (FinScans). Inflation d'octobre plus forte que prévu pour le troisième mois de suite. Des taux plus hauts pèsent sur l'or. Après l'ADP, la hausse de décembre reste vue comme quasi acquise et une nouvelle hausse en janvier est donnée à 72 % (CME FedWatch via IUX24) ; selon StoneX, des chiffres plus faibles posent la question de la suite du cycle de hausses. Jeudi matin : 91 % pour un quart de point, 9 % pour un demi-point, nouvelle hausse en janvier au-dessus de 70 % (CME FedWatch via Trading Economics). Jeudi 9h Paris : 91,5 % pour un quart de point les 8–9 décembre, et 40 % de chances d'au moins quatre hausses d'ici novembre 2027 (CME FedWatch via Mitrade). Jeudi 10h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics) ; les marchés voient deux à trois hausses de plus d'ici mi-2027 (Tradingpedia). Jeudi 11h Paris : toujours 91 % pour un quart de point (CME FedWatch via Trading Economics) ; un sondage Reuters voit une hausse le 9 décembre puis une autre au premier trimestre 2027 (ANC). Jeudi midi : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics, Reuters) ; près de 60 % des économistes du sondage Reuters attendent une autre hausse d'ici mars (PiQ Markets). Jeudi 14h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics). Jeudi 15h Paris : toujours 91 % pour un quart de point (CME FedWatch via Trading Economics) ; Longbridge cite près de 97 % après le chiffre du chômage. La Fed est entrée en période de silence avant la réunion (FXBrokerTrust). Jeudi 16h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics). Jeudi 17h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics). Jeudi 19h Paris : 91,5 % pour un quart de point et 8,5 % pour un demi-point (CME FedWatch via BigGo) ; plus de 65 % pour une nouvelle hausse en janvier (Price Futures Group)."
+      "text": "Taux à 3,75–4 %. La hausse d'un quart de point du 9 décembre est donnée à 88 % par CME FedWatch (Reuters, 2 déc., 11,6 % pour un demi-point), 85–89 % selon FXEmpire et 90,9 % selon Mitrade ; le reste (9 à 15 %) va à un demi-point, relancé par les offres d'emploi JOLTS (7,739 millions, +214 000). Selon TMGM (CME FedWatch), un demi-point remonte à 11 % et une nouvelle hausse en janvier est donnée à 64 %. Les marchés voient jusqu'à trois hausses d'ici mars 2027, vers 4,5–4,75 % (FinScans). Inflation d'octobre plus forte que prévu pour le troisième mois de suite. Des taux plus hauts pèsent sur l'or. Après l'ADP, la hausse de décembre reste vue comme quasi acquise et une nouvelle hausse en janvier est donnée à 72 % (CME FedWatch via IUX24) ; selon StoneX, des chiffres plus faibles posent la question de la suite du cycle de hausses. Jeudi matin : 91 % pour un quart de point, 9 % pour un demi-point, nouvelle hausse en janvier au-dessus de 70 % (CME FedWatch via Trading Economics). Jeudi 9h Paris : 91,5 % pour un quart de point les 8–9 décembre, et 40 % de chances d'au moins quatre hausses d'ici novembre 2027 (CME FedWatch via Mitrade). Jeudi 10h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics) ; les marchés voient deux à trois hausses de plus d'ici mi-2027 (Tradingpedia). Jeudi 11h Paris : toujours 91 % pour un quart de point (CME FedWatch via Trading Economics) ; un sondage Reuters voit une hausse le 9 décembre puis une autre au premier trimestre 2027 (ANC). Jeudi midi : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics, Reuters) ; près de 60 % des économistes du sondage Reuters attendent une autre hausse d'ici mars (PiQ Markets). Jeudi 14h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics). Jeudi 15h Paris : toujours 91 % pour un quart de point (CME FedWatch via Trading Economics) ; Longbridge cite près de 97 % après le chiffre du chômage. La Fed est entrée en période de silence avant la réunion (FXBrokerTrust). Jeudi 16h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics). Jeudi 17h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics). Jeudi 19h Paris : 91,5 % pour un quart de point et 8,5 % pour un demi-point (CME FedWatch via BigGo) ; plus de 65 % pour une nouvelle hausse en janvier (Price Futures Group). Jeudi 20h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics)."
     },
     {
       "name": "Rendement américain à 10 ans",
       "impact": -1,
-      "text": "Le 10 ans reste au-dessus de 5 % : vers 5,06 % selon Trading Economics, clôture vers 5,05 % mardi (FXBrokerTrust) ; le 2 ans dépasse 4,83 %. Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or. Après l'ADP : 5,048 % (FXEmpire). Kitco le place « vers 5,1 % » mercredi ; 5,0764 % en Asie (Reuters via The Library). En soirée : vers 5,08 % (Trading Economics). Jeudi matin : 5,081 % (Trading Economics), plus haut de séance vers 5,091 % (Mitrade). Vers 9h Paris : 5,06 % (Mitrade), 5,08 % (Trading Economics). Vers 10h Paris : 5,063 % (Trading Economics). Vers 11h Paris : 5,048 % (Trading Economics). Vers midi Paris : vers 5,04 % (Trading Economics). Vers 14h Paris : vers 5,02 % (Trading Economics). Vers 15h Paris : vers 5,04 % (Trading Economics). Vers 16h Paris : vers 5,07 % (Trading Economics), « vers 5,1 % » selon Kitco. Vers 17h Paris : vers 5,08 % (Trading Economics). Vers 18h Paris : vers 5,10 % (Trading Economics). Jeudi 19h Paris : vers 5,10 % (Trading Economics)."
+      "text": "Le 10 ans reste au-dessus de 5 % : vers 5,06 % selon Trading Economics, clôture vers 5,05 % mardi (FXBrokerTrust) ; le 2 ans dépasse 4,83 %. Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or. Après l'ADP : 5,048 % (FXEmpire). Kitco le place « vers 5,1 % » mercredi ; 5,0764 % en Asie (Reuters via The Library). En soirée : vers 5,08 % (Trading Economics). Jeudi matin : 5,081 % (Trading Economics), plus haut de séance vers 5,091 % (Mitrade). Vers 9h Paris : 5,06 % (Mitrade), 5,08 % (Trading Economics). Vers 10h Paris : 5,063 % (Trading Economics). Vers 11h Paris : 5,048 % (Trading Economics). Vers midi Paris : vers 5,04 % (Trading Economics). Vers 14h Paris : vers 5,02 % (Trading Economics). Vers 15h Paris : vers 5,04 % (Trading Economics). Vers 16h Paris : vers 5,07 % (Trading Economics), « vers 5,1 % » selon Kitco. Vers 17h Paris : vers 5,08 % (Trading Economics). Vers 18h Paris : vers 5,10 % (Trading Economics). Jeudi 19h Paris : vers 5,10 % (Trading Economics). Jeudi 20h Paris : vers 5,07 % (Trading Economics)."
     },
     {
       "name": "Banque d'Angleterre",
@@ -431,7 +431,7 @@
     }
   ],
   "noTrade": [
-    "Ne pas acheter l'or vers 3 750 après une hausse de près de 2,5 % : attendre un repli dans 3 600–3 612 et une clôture 1 h au-dessus de 3 612.",
+    "Ne pas acheter l'or vers 3 756 après une hausse de plus de 2,5 % : attendre un repli dans 3 600–3 612 et une clôture 1 h au-dessus de 3 612.",
     "Ne pas vendre en pleine hausse : attendre une bougie 1 h de rejet dans 3 766–3 790 puis une clôture sous 3 754 ; une clôture 1 h au-dessus de 3 805 annule cette vente.",
     "NFP demain 14h30 Paris : taille réduite, plans en attente pendant l'annonce.",
     "Risque maximum de 1 % du capital par trade, stop toujours posé dès l'entrée."
@@ -513,8 +513,12 @@
   ],
   "sources": [
     {
-      "title": "Trading Economics : l'or vers 3 751 $ (+2,47 %), dollar 105,07 (3 déc. soir)",
+      "title": "Trading Economics : l'or vers 3 755,78 $ (+2,60 %), dollar 105,03, 10 ans 5,07 % (3 déc. soir)",
       "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "Kitco : l'or monte à 3 765 $ après l'ISM des services à 55,8 (3 déc.)",
+      "url": "https://www.kitco.com/news/article/2026-12-03/gold-rises-3765oz-after-ism-services-pmi-improves-558-november"
     },
     {
       "title": "BigGo Finance : l'or au comptant à 3 753 $ (+2,54 %), Fed à 91,5 % pour un quart de point (3 déc.)",
