@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T11:10:00Z",
-  "price": 3740,
-  "change": 2.2,
-  "priceTime": "3 déc. · 12h10 Paris (Trading Economics : 3 739,7 $, +2,16 % ; passage au-dessus de 3 700 à 10h59 Paris, PANews)",
+  "updatedAt": "2026-12-03T12:05:00Z",
+  "price": 3737,
+  "change": 2.1,
+  "priceTime": "3 déc. · 13h05 Paris (Trading Economics : 3 736,8 $, +2,08 % ; USA Today/AOL : 3 737,97 $ à 12h Paris, +2,60 %)",
   "bias": "sell",
   "biasLabel": "Baissier, mais sous pression (l'or est passé au-dessus de 3 700)",
-  "summary": "L'or accélère ce jeudi midi : il a franchi 3 700 $ vers 11h Paris (3 700,11 $, +1,07 %, PANews) et Trading Economics l'affiche vers 3 740 $ (+2,16 %). Il est donc dans la zone de vente 3 700–3 730, et même un peu au-dessus, sans avoir encore donné de signal de rejet ; la Société Générale vise 3 840 si 3 690–3 700 est franchi (FinScans). Le dollar reste fort vers 104,90 et le taux à 10 ans vers 5,04 % ; la hausse de la Fed le 9 décembre est toujours donnée à 91 % (CME FedWatch), et les moyennes 50 et 200 jours restent loin au-dessus (3 893 et 4 181). Le biais reste vendeur mais fragile : la vente attend une bougie 1 h de rejet et une clôture sous 3 700 ; une clôture 1 h au-dessus de 3 766 annule cette vente et rendrait le biais neutre. Prudence : inscriptions au chômage à 14h30 Paris, ISM des services à 16h, NFP vendredi 14h30.",
+  "summary": "L'or tient ses gains ce jeudi : vers 3 737 $ (+2,1 %, Trading Economics ; 3 737,97 $ à 12h Paris selon USA Today), juste sous la résistance 3 760–3 785 (Mitrade) et sous l'invalidation de la vente à 3 766. Il reste dans le haut de la zone de vente 3 700–3 730 sans signal de rejet net ; le RSI 1 h est retombé de 68 vers 52–54 (Mitrade), signe que l'élan ralentit. Le dollar reste fort (DXY 104,91), le taux à 10 ans vers 5,03 % et la hausse de la Fed du 9 décembre est donnée à 91 % (CME FedWatch) ; les tensions dans le détroit d'Ormuz soutiennent l'or comme valeur refuge. Le biais reste vendeur mais fragile : vendre seulement après une bougie 1 h de rejet et une clôture sous 3 700 ; une clôture 1 h au-dessus de 3 766 annule cette vente. Prudence : inscriptions au chômage à 14h30 Paris, ISM des services à 16h, NFP vendredi 14h30.",
   "setups": [
     {
       "side": "sell",
@@ -22,7 +22,7 @@
         3600
       ],
       "invalidAbove": 3766,
-      "note": "Plan gardé et en jeu : l'or a passé 3 700 vers 11h Paris (PANews) et cote vers 3 740 (Trading Economics), dans le haut de la zone, sous l'invalidation 3 766. Pas encore de rejet : attendre une bougie 1 h à longue mèche haute ou une clôture baissière sous 3 700 avant de vendre. Résistances 3 746–3 766 (Mitrade), 3 748 (TraderFactor), puis 3 760–3 785 (Mitrade). Stop à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan."
+      "note": "Plan gardé : l'or cote vers 3 737 (Trading Economics, USA Today), dans le haut de la zone et sous l'invalidation 3 766. Le RSI 1 h retombe vers 52–54 (Mitrade) mais pas encore de rejet : attendre une bougie 1 h à longue mèche haute ou une clôture baissière sous 3 700 avant de vendre. Résistances 3 746–3 766 puis 3 760–3 785 (Mitrade). Stop à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan."
     },
     {
       "side": "sell",
@@ -505,6 +505,10 @@
     }
   ],
   "sources": [
+    {
+      "title": "Gold Price Today: Gold Rises 2.60% on December 03, 2026 (USA Today via AOL)",
+      "url": "https://www.aol.com/articles/gold-price-today-gold-rises-110924000.html"
+    },
     {
       "title": "Trading Economics : or vers 3 739,7 $ (+2,16 %), dollar 104,90, Fed 91 % (3 déc., midi)",
       "url": "https://tradingeconomics.com/commodity/gold"
