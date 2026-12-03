@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T10:12:00Z",
-  "price": 3687,
-  "change": 0.7,
-  "priceTime": "3 déc. · 11h10 Paris (Trading Economics : 3 685,6–3 688,8 $, +0,7 à +0,8 % ; CoinCodex 3 669 $ à 8h20 Paris)",
+  "updatedAt": "2026-12-03T11:10:00Z",
+  "price": 3740,
+  "change": 2.2,
+  "priceTime": "3 déc. · 12h10 Paris (Trading Economics : 3 739,7 $, +2,16 % ; passage au-dessus de 3 700 à 10h59 Paris, PANews)",
   "bias": "sell",
-  "biasLabel": "Baissier (l'or remonte mais reste sous 3 700)",
-  "summary": "L'or remonte ce jeudi en fin de matinée, vers 3 686–3 689 $ (+0,7 à +0,8 %, Trading Economics), et se rapproche de nouveau de 3 700 avant les chiffres de l'emploi. Le dollar reste fort, vers 104,95 après un plus haut à 105,09 (Trading Economics, Yahoo Finance via ANC), et le taux à 10 ans tient vers 5,05 % ; la hausse d'un quart de point de la Fed le 9 décembre est toujours donnée à 91 % (CME FedWatch). Les moyennes 50 et 200 jours restent loin au-dessus (3 893 et 4 181, Blockchain.News) : la tendance de fond reste baissière tant que l'or ne clôture pas au-dessus de 3 700–3 707 (TraderFactor, Mitrade). Le biais reste vendeur : la vente attend une montée dans 3 700–3 730 puis un rejet, l'achat n'est à prendre que sur un repli vers 3 600–3 612. Prudence : inscriptions au chômage à 14h30 Paris, ISM des services à 16h, puis NFP vendredi 14h30.",
+  "biasLabel": "Baissier, mais sous pression (l'or est passé au-dessus de 3 700)",
+  "summary": "L'or accélère ce jeudi midi : il a franchi 3 700 $ vers 11h Paris (3 700,11 $, +1,07 %, PANews) et Trading Economics l'affiche vers 3 740 $ (+2,16 %). Il est donc dans la zone de vente 3 700–3 730, et même un peu au-dessus, sans avoir encore donné de signal de rejet ; la Société Générale vise 3 840 si 3 690–3 700 est franchi (FinScans). Le dollar reste fort vers 104,90 et le taux à 10 ans vers 5,04 % ; la hausse de la Fed le 9 décembre est toujours donnée à 91 % (CME FedWatch), et les moyennes 50 et 200 jours restent loin au-dessus (3 893 et 4 181). Le biais reste vendeur mais fragile : la vente attend une bougie 1 h de rejet et une clôture sous 3 700 ; une clôture 1 h au-dessus de 3 766 annule cette vente et rendrait le biais neutre. Prudence : inscriptions au chômage à 14h30 Paris, ISM des services à 16h, NFP vendredi 14h30.",
   "setups": [
     {
       "side": "sell",
@@ -22,7 +22,7 @@
         3600
       ],
       "invalidAbove": 3766,
-      "note": "Plan gardé : l'or remonte vers 3 686–3 689 (Trading Economics), juste sous la zone, sans y être entré (plus haut récent vers 3 697, Blockchain.News). Résistances 3 707 puis 3 748 (TraderFactor), 3 679–3 694 (Mitrade), 3 715–3 720 (Tradingpedia). Attendre une montée dans 3 700–3 730 et une bougie 1 h de rejet ; ne pas vendre au prix actuel. Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan."
+      "note": "Plan gardé et en jeu : l'or a passé 3 700 vers 11h Paris (PANews) et cote vers 3 740 (Trading Economics), dans le haut de la zone, sous l'invalidation 3 766. Pas encore de rejet : attendre une bougie 1 h à longue mèche haute ou une clôture baissière sous 3 700 avant de vendre. Résistances 3 746–3 766 (Mitrade), 3 748 (TraderFactor), puis 3 760–3 785 (Mitrade). Stop à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan."
     },
     {
       "side": "sell",
@@ -39,7 +39,7 @@
         3760
       ],
       "invalidAbove": 3862,
-      "note": "Plan gardé : l'or est vers 3 687, environ 145 $ sous la zone ; le plan attend un fort rebond. Au-dessus de 3 697, FXEmpire vise 3 784 et Mitrade 3 760–3 785, puis 3 860–3 890. Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan. Moyenne 20 jours vers 3 834 et résistance majeure 3 837–3 870 (InvestingCube) confortent la zone."
+      "note": "Plan gardé : l'or est vers 3 740, environ 90 $ sous la zone. Si 3 766 cède, la Société Générale vise 3 840 (FinScans), Mitrade 3 760–3 785 puis 3 860–3 890 : la zone pourrait être testée. Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan."
     },
     {
       "side": "sell",
@@ -56,7 +56,7 @@
         3905
       ],
       "invalidAbove": 4020,
-      "note": "Plan gardé : l'or est vers 3 687, environ 310 $ sous la zone, peu probable à court terme. Ancien plancher 4 000 devenu résistance, moyenne 50 jours vers 4 018 (FXEmpire). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Objectif 1 vers 3 945, objectif 2 avant 3 905. Une clôture 1 h au-dessus de 4 020 annule le plan."
+      "note": "Plan gardé : l'or est vers 3 740, environ 255 $ sous la zone, peu probable à court terme. Ancien plancher 4 000 devenu résistance, moyenne 50 jours vers 4 018 (FXEmpire). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Objectif 1 vers 3 945, objectif 2 avant 3 905. Une clôture 1 h au-dessus de 4 020 annule le plan."
     },
     {
       "side": "buy",
@@ -73,7 +73,7 @@
         3690
       ],
       "invalidBelow": 3585,
-      "note": "Plan gardé, toujours en attente : l'or est vers 3 686–3 689, bien au-dessus de la zone : pas d'entrée. Supports 3 639 (pivot) puis 3 598 (TraderFactor), 3 583–3 600 (Mitrade), 3 600 puis 3 500 (DHF Capital via ANC). Entrer seulement sur un repli dans 3 600–3 612 et une bougie 1 h haussière clôturée au-dessus de 3 612 ; ne pas acheter au prix actuel. Stop sous le support 3 584 (Kitco), à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690 (résistance 3 679–3 694). Une clôture 1 h sous 3 585 annule le plan ; supports suivants 3 571 puis 3 555–3 558."
+      "note": "Plan gardé, toujours en attente : l'or est vers 3 740, bien au-dessus de la zone : pas d'entrée. Supports 3 639 (pivot) puis 3 598 (TraderFactor), 3 583–3 600 (Mitrade), 3 589 (FXEmpire), 3 570 (Société Générale). Entrer seulement sur un repli dans 3 600–3 612 et une bougie 1 h haussière clôturée au-dessus de 3 612 ; ne pas acheter au prix actuel. Stop sous le support 3 584, à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan."
     }
   ],
   "levels": [
@@ -228,6 +228,11 @@
       "label": "Ancienne zone 3 737–3 747 cassée (LiteFinance), clôture précédente 3 742 (Rio Times), bas de la ligne de tendance 4 h 3 730 (FXEmpire)"
     },
     {
+      "p": 3740,
+      "kind": "res",
+      "label": "Prix vers 3 739,7 (Trading Economics, 3 déc. midi) ; résistance 3 746–3 766 (Mitrade), 3 748 (TraderFactor), 3 757 (FXEmpire) ; objectif 3 840 de la Société Générale au-dessus de 3 700 (FinScans)"
+    },
+    {
       "p": 3718,
       "kind": "res",
       "label": "Résistance 3 715–3 720 : moyenne 100 périodes 4 h et retracement 23,6 % (Tradingpedia) ; 3 733 (Blockchain.News)"
@@ -235,7 +240,7 @@
     {
       "p": 3700,
       "kind": "res",
-      "label": "Seuil 3 700, R1 3 704,69 (IC Markets), résistance 3 685–3 700 (Mitrade), 3 700–3 730 (Goodreturns), 3 729,82 (LiteFinance) : zone de vente 3 700–3 730 ; plus haut de lundi 3 703,70 (Mitrade, Kitco) ; résistance 3 707 puis 3 748, pivot 3 639, supports 3 598 et 3 530 (TraderFactor, 3 déc.)"
+      "label": "Seuil 3 700 franchi vers 11h Paris le 3 déc. (3 700,11, PANews) : zone de vente 3 700–3 730 en jeu ; R1 3 703 (FXEmpire), 3 704,69 (IC Markets), résistance 3 707 puis 3 748 (TraderFactor) ; une clôture sous 3 700 serait un signal de rejet"
     },
     {
       "p": 3697,
@@ -352,12 +357,12 @@
     {
       "name": "Fed et taux directeurs",
       "impact": -1,
-      "text": "Taux à 3,75–4 %. La hausse d'un quart de point du 9 décembre est donnée à 88 % par CME FedWatch (Reuters, 2 déc., 11,6 % pour un demi-point), 85–89 % selon FXEmpire et 90,9 % selon Mitrade ; le reste (9 à 15 %) va à un demi-point, relancé par les offres d'emploi JOLTS (7,739 millions, +214 000). Selon TMGM (CME FedWatch), un demi-point remonte à 11 % et une nouvelle hausse en janvier est donnée à 64 %. Les marchés voient jusqu'à trois hausses d'ici mars 2027, vers 4,5–4,75 % (FinScans). Inflation d'octobre plus forte que prévu pour le troisième mois de suite. Des taux plus hauts pèsent sur l'or. Après l'ADP, la hausse de décembre reste vue comme quasi acquise et une nouvelle hausse en janvier est donnée à 72 % (CME FedWatch via IUX24) ; selon StoneX, des chiffres plus faibles posent la question de la suite du cycle de hausses. Jeudi matin : 91 % pour un quart de point, 9 % pour un demi-point, nouvelle hausse en janvier au-dessus de 70 % (CME FedWatch via Trading Economics). Jeudi 9h Paris : 91,5 % pour un quart de point les 8–9 décembre, et 40 % de chances d'au moins quatre hausses d'ici novembre 2027 (CME FedWatch via Mitrade). Jeudi 10h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics) ; les marchés voient deux à trois hausses de plus d'ici mi-2027 (Tradingpedia). Jeudi 11h Paris : toujours 91 % pour un quart de point (CME FedWatch via Trading Economics) ; un sondage Reuters voit une hausse le 9 décembre puis une autre au premier trimestre 2027 (ANC)."
+      "text": "Taux à 3,75–4 %. La hausse d'un quart de point du 9 décembre est donnée à 88 % par CME FedWatch (Reuters, 2 déc., 11,6 % pour un demi-point), 85–89 % selon FXEmpire et 90,9 % selon Mitrade ; le reste (9 à 15 %) va à un demi-point, relancé par les offres d'emploi JOLTS (7,739 millions, +214 000). Selon TMGM (CME FedWatch), un demi-point remonte à 11 % et une nouvelle hausse en janvier est donnée à 64 %. Les marchés voient jusqu'à trois hausses d'ici mars 2027, vers 4,5–4,75 % (FinScans). Inflation d'octobre plus forte que prévu pour le troisième mois de suite. Des taux plus hauts pèsent sur l'or. Après l'ADP, la hausse de décembre reste vue comme quasi acquise et une nouvelle hausse en janvier est donnée à 72 % (CME FedWatch via IUX24) ; selon StoneX, des chiffres plus faibles posent la question de la suite du cycle de hausses. Jeudi matin : 91 % pour un quart de point, 9 % pour un demi-point, nouvelle hausse en janvier au-dessus de 70 % (CME FedWatch via Trading Economics). Jeudi 9h Paris : 91,5 % pour un quart de point les 8–9 décembre, et 40 % de chances d'au moins quatre hausses d'ici novembre 2027 (CME FedWatch via Mitrade). Jeudi 10h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics) ; les marchés voient deux à trois hausses de plus d'ici mi-2027 (Tradingpedia). Jeudi 11h Paris : toujours 91 % pour un quart de point (CME FedWatch via Trading Economics) ; un sondage Reuters voit une hausse le 9 décembre puis une autre au premier trimestre 2027 (ANC). Jeudi midi : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics, Reuters) ; près de 60 % des économistes du sondage Reuters attendent une autre hausse d'ici mars (PiQ Markets)."
     },
     {
       "name": "Rendement américain à 10 ans",
       "impact": -1,
-      "text": "Le 10 ans reste au-dessus de 5 % : vers 5,06 % selon Trading Economics, clôture vers 5,05 % mardi (FXBrokerTrust) ; le 2 ans dépasse 4,83 %. Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or. Après l'ADP : 5,048 % (FXEmpire). Kitco le place « vers 5,1 % » mercredi ; 5,0764 % en Asie (Reuters via The Library). En soirée : vers 5,08 % (Trading Economics). Jeudi matin : 5,081 % (Trading Economics), plus haut de séance vers 5,091 % (Mitrade). Vers 9h Paris : 5,06 % (Mitrade), 5,08 % (Trading Economics). Vers 10h Paris : 5,063 % (Trading Economics). Vers 11h Paris : 5,048 % (Trading Economics)."
+      "text": "Le 10 ans reste au-dessus de 5 % : vers 5,06 % selon Trading Economics, clôture vers 5,05 % mardi (FXBrokerTrust) ; le 2 ans dépasse 4,83 %. Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or. Après l'ADP : 5,048 % (FXEmpire). Kitco le place « vers 5,1 % » mercredi ; 5,0764 % en Asie (Reuters via The Library). En soirée : vers 5,08 % (Trading Economics). Jeudi matin : 5,081 % (Trading Economics), plus haut de séance vers 5,091 % (Mitrade). Vers 9h Paris : 5,06 % (Mitrade), 5,08 % (Trading Economics). Vers 10h Paris : 5,063 % (Trading Economics). Vers 11h Paris : 5,048 % (Trading Economics). Vers midi Paris : vers 5,04 % (Trading Economics)."
     },
     {
       "name": "Banque d'Angleterre",
@@ -377,7 +382,7 @@
     {
       "name": "Dollar",
       "impact": -1,
-      "text": "L'indice du dollar reste au plus haut depuis mars 2025, vers 104,81 ce mercredi midi (Trading Economics), après 104,77 mardi (Yahoo Finance via FXBrokerTrust). Le dollar a pris 2,4 % en novembre. Un dollar fort freine le rebond de l'or. Après l'ADP : 104,747 contre 104,772 avant (FXEmpire), presque sans changement. En soirée : 104,84 (+0,11 %, Trading Economics). Jeudi 9h Paris : 105,07 (+0,23 %, Trading Economics). Vers 10h Paris : 104,99 (+0,15 %, Trading Economics). Plus haut à 105,09 tôt jeudi (Yahoo Finance via ANC), puis vers 104,95 vers 11h Paris (Trading Economics)."
+      "text": "L'indice du dollar reste au plus haut depuis mars 2025, vers 104,81 ce mercredi midi (Trading Economics), après 104,77 mardi (Yahoo Finance via FXBrokerTrust). Le dollar a pris 2,4 % en novembre. Un dollar fort freine le rebond de l'or. Après l'ADP : 104,747 contre 104,772 avant (FXEmpire), presque sans changement. En soirée : 104,84 (+0,11 %, Trading Economics). Jeudi 9h Paris : 105,07 (+0,23 %, Trading Economics). Vers 10h Paris : 104,99 (+0,15 %, Trading Economics). Plus haut à 105,09 tôt jeudi (Yahoo Finance via ANC), puis vers 104,95 vers 11h Paris (Trading Economics). Vers midi Paris : 104,90 (+0,06 %, Trading Economics) : le dollar ne freine plus la hausse de l'or ce jeudi."
     },
     {
       "name": "Élections de mi-mandat",
@@ -387,12 +392,12 @@
     {
       "name": "Pétrole et Golfe",
       "impact": 1,
-      "text": "Le pétrole remonte fort ce mardi : brut vers 86 $ (+4,4 %, Trading Economics), après une perte de 19 à 21 % en novembre. 17 pétroliers attaqués dans le détroit d'Ormuz en novembre, attaque des Houthis sur le port de Djeddah, blocus américain des ports iraniens (Mitrade, FXBrokerTrust). Pour l'instant, ce risque ne soutient que peu l'or, mais une hausse soudaine reste possible. Mercredi : Brent vers 96 $ et WTI vers 87,5 $ (Kitco, Reuters), avec de nouveaux incidents sur des pétroliers près d'Ormuz. Jeudi : Trump dit ne plus chercher d'accord avec l'Iran, l'Iran conteste le blocus naval américain et les heurts s'intensifient près d'Ormuz (Tradingpedia). Jeudi : l'Iran dit qu'un autre pétrolier a heurté une mine dans le détroit d'Ormuz, après trois mardi, et les Houthis ont visé des installations énergétiques saoudiennes ; Brent vers 95,33 $, WTI vers 86,99 $ (Mitrade)."
+      "text": "Le pétrole remonte fort ce mardi : brut vers 86 $ (+4,4 %, Trading Economics), après une perte de 19 à 21 % en novembre. 17 pétroliers attaqués dans le détroit d'Ormuz en novembre, attaque des Houthis sur le port de Djeddah, blocus américain des ports iraniens (Mitrade, FXBrokerTrust). Pour l'instant, ce risque ne soutient que peu l'or, mais une hausse soudaine reste possible. Mercredi : Brent vers 96 $ et WTI vers 87,5 $ (Kitco, Reuters), avec de nouveaux incidents sur des pétroliers près d'Ormuz. Jeudi : Trump dit ne plus chercher d'accord avec l'Iran, l'Iran conteste le blocus naval américain et les heurts s'intensifient près d'Ormuz (Tradingpedia). Jeudi : l'Iran dit qu'un autre pétrolier a heurté une mine dans le détroit d'Ormuz, après trois mardi, et les Houthis ont visé des installations énergétiques saoudiennes ; Brent vers 95,33 $, WTI vers 86,99 $ (Mitrade). Vers midi Paris : Brent vers 94 $ (-1,4 %), WTI vers 85,8 $ (Trading Economics) ; nouveau pétrolier touché par une mine près d'Ormuz (PiQ Markets)."
     },
     {
       "name": "Technique",
-      "impact": -1,
-      "text": "Lundi, l'or a touché 3 703,70 puis a fini vers 3 626 (-0,74 %, Mitrade) : 3 700 a rejeté le prix. Mardi, il recule jusqu'à 3 600 et brièvement en dessous en Asie (Reuters via ANC, Gold Traders Association), puis remonte vers 3 646–3 655 (Swissquote via ANC, Trading Economics 3 663–3 665 vers 14h Paris). Beinsure : une tenue au-dessus de 3 700 améliorerait l'élan, support de référence au plus bas de novembre vers 3 425. L'or a perdu 6,4 % en novembre, troisième mois de baisse de suite. Mitrade : supports 3 583–3 600, 3 500–3 520 et 3 440–3 460 ; résistances 3 679–3 694, 3 760–3 785 et 3 860–3 890 ; RSI 1 h retombé de 78 à 42–43. IC Markets : pivot 3 590,75, résistance 3 704,69. Clôture de novembre des futures vers 3 666 : première résistance selon ANC. Moyennes 20, 100 et 200 jours au-dessus du prix : la tendance de fond reste baissière sous 3 700. Trading Central (FXStreet via Mitrade) : RSI journalier vers 37, moyenne 20 jours vers 3 815, support à la bande de Bollinger basse vers 3 410. Mardi après-midi : plus haut de séance 3 677,20, plus bas 3 587,20 (Kitco) ; Kitco place la résistance à 3 680 puis 3 690, le support à 3 584 puis 3 550. FinanceFeeds : base 3 606–3 700, 3 594 (23,6 %) en bas, 3 785 (50 %) en haut. Mardi soir : l'or revient vers 3 608 puis 3 617 vers 21h Paris (Trading Economics). TradingNews : supports 3 594 (23,6 %) et 3 600, résistances 3 668 (plus haut de séance), 3 700 (38,2 %) et 3 785 (50 %). RoboForex : vue « modérément baissière », supports 3 565 (4 h) et 3 495 (journalier), résistances 3 685 (4 h) et 3 920 ; une tenue au-dessus de 3 715 annulerait le scénario baissier. Mercredi matin : creux à 3 586,70 vers 3h49 Paris (Reuters), test de 3 596,72 (Mitrade), retour vers 3 600–3 607 (FXEmpire, TraderFactor). RSI 1 h vers 39–40 (Mitrade), RSI 2 h vers 45 qui se retourne vers le haut (FXEmpire). FXEmpire : support 3 571 puis 3 499, pivot 3 679 puis 3 754. TraderFactor : sous 3 600, 3 555–3 560 ; au-dessus de 3 658, 3 690–3 700. Mercredi vers 10h Paris : retour vers 3 623–3 625 (+0,43 à +0,48 %, Trading Economics), au-dessus de la clôture précédente 3 607,61. Vers 11h Paris : l'or tient vers 3 622–3 625 (+0,41 à +0,49 %, Trading Economics), sans franchir la première résistance 3 650. Mercredi après l'ADP : l'or passe 3 645 (Kitco, vers 14h20 Paris) puis vers 3 665–3 676 (NowPrice, GlobalEye24). Admirals : plus bas de séance 3 568,63, résistances 3 677–3 678 puis 3 704–3 706, supports 3 600, 3 587–3 590 et 3 569–3 571. Vers 15h–16h Paris : 3 654–3 659 (IUX24, FXEmpire), 3 667 selon USAGOLD ; FXEmpire place la résistance R1 à 3 652,71, le pivot à 3 620,05 et le support S1 à 3 562,54. Kitco (2 déc.) : l'or monte jusqu'à 3 674,10 à 9h05 heure de New York (+1,9 %), plus haut du jour 3 680,80, puis revient à 3 639,50 à 10h28 (+0,94 %) ; résistances 3 679 puis 3 754, supports 3 571 puis 3 499. Jeudi matin : plage 3 625–3 697, RSI journalier 42,9, moyennes 20, 50 et 200 jours à 3 672, 3 893 et 4 181 (Blockchain.News) ; RSI 4 h 57,6, résistance 3 715–3 720 (Tradingpedia). Jeudi vers 11h Paris : l'or remonte vers 3 686–3 689 (+0,7 à +0,8 %, Trading Economics) ; TraderFactor place le pivot à 3 639, les supports à 3 598 et 3 530, les résistances à 3 707 et 3 748 ; Mitrade suggère un stop au-dessus de 3 705 pour les ventes."
+      "impact": 0,
+      "text": "Lundi, l'or a touché 3 703,70 puis a fini vers 3 626 (-0,74 %, Mitrade) : 3 700 a rejeté le prix. Mardi, il recule jusqu'à 3 600 et brièvement en dessous en Asie (Reuters via ANC, Gold Traders Association), puis remonte vers 3 646–3 655 (Swissquote via ANC, Trading Economics 3 663–3 665 vers 14h Paris). Beinsure : une tenue au-dessus de 3 700 améliorerait l'élan, support de référence au plus bas de novembre vers 3 425. L'or a perdu 6,4 % en novembre, troisième mois de baisse de suite. Mitrade : supports 3 583–3 600, 3 500–3 520 et 3 440–3 460 ; résistances 3 679–3 694, 3 760–3 785 et 3 860–3 890 ; RSI 1 h retombé de 78 à 42–43. IC Markets : pivot 3 590,75, résistance 3 704,69. Clôture de novembre des futures vers 3 666 : première résistance selon ANC. Moyennes 20, 100 et 200 jours au-dessus du prix : la tendance de fond reste baissière sous 3 700. Trading Central (FXStreet via Mitrade) : RSI journalier vers 37, moyenne 20 jours vers 3 815, support à la bande de Bollinger basse vers 3 410. Mardi après-midi : plus haut de séance 3 677,20, plus bas 3 587,20 (Kitco) ; Kitco place la résistance à 3 680 puis 3 690, le support à 3 584 puis 3 550. FinanceFeeds : base 3 606–3 700, 3 594 (23,6 %) en bas, 3 785 (50 %) en haut. Mardi soir : l'or revient vers 3 608 puis 3 617 vers 21h Paris (Trading Economics). TradingNews : supports 3 594 (23,6 %) et 3 600, résistances 3 668 (plus haut de séance), 3 700 (38,2 %) et 3 785 (50 %). RoboForex : vue « modérément baissière », supports 3 565 (4 h) et 3 495 (journalier), résistances 3 685 (4 h) et 3 920 ; une tenue au-dessus de 3 715 annulerait le scénario baissier. Mercredi matin : creux à 3 586,70 vers 3h49 Paris (Reuters), test de 3 596,72 (Mitrade), retour vers 3 600–3 607 (FXEmpire, TraderFactor). RSI 1 h vers 39–40 (Mitrade), RSI 2 h vers 45 qui se retourne vers le haut (FXEmpire). FXEmpire : support 3 571 puis 3 499, pivot 3 679 puis 3 754. TraderFactor : sous 3 600, 3 555–3 560 ; au-dessus de 3 658, 3 690–3 700. Mercredi vers 10h Paris : retour vers 3 623–3 625 (+0,43 à +0,48 %, Trading Economics), au-dessus de la clôture précédente 3 607,61. Vers 11h Paris : l'or tient vers 3 622–3 625 (+0,41 à +0,49 %, Trading Economics), sans franchir la première résistance 3 650. Mercredi après l'ADP : l'or passe 3 645 (Kitco, vers 14h20 Paris) puis vers 3 665–3 676 (NowPrice, GlobalEye24). Admirals : plus bas de séance 3 568,63, résistances 3 677–3 678 puis 3 704–3 706, supports 3 600, 3 587–3 590 et 3 569–3 571. Vers 15h–16h Paris : 3 654–3 659 (IUX24, FXEmpire), 3 667 selon USAGOLD ; FXEmpire place la résistance R1 à 3 652,71, le pivot à 3 620,05 et le support S1 à 3 562,54. Kitco (2 déc.) : l'or monte jusqu'à 3 674,10 à 9h05 heure de New York (+1,9 %), plus haut du jour 3 680,80, puis revient à 3 639,50 à 10h28 (+0,94 %) ; résistances 3 679 puis 3 754, supports 3 571 puis 3 499. Jeudi matin : plage 3 625–3 697, RSI journalier 42,9, moyennes 20, 50 et 200 jours à 3 672, 3 893 et 4 181 (Blockchain.News) ; RSI 4 h 57,6, résistance 3 715–3 720 (Tradingpedia). Jeudi vers 11h Paris : l'or remonte vers 3 686–3 689 (+0,7 à +0,8 %, Trading Economics) ; TraderFactor place le pivot à 3 639, les supports à 3 598 et 3 530, les résistances à 3 707 et 3 748 ; Mitrade suggère un stop au-dessus de 3 705 pour les ventes. Jeudi midi : l'or passe 3 700 vers 11h Paris (3 700,11, +1,07 %, PANews) puis vers 3 740 (+2,16 %, Trading Economics). FXEmpire : pivot 3 635, résistance 3 703 puis 3 757, support 3 589, RSI 1 h vers 54. Société Générale : une base se forme après le creux de 3 426 ; au-dessus de 3 690–3 700, objectif 3 840 ; support 3 570 (FinScans). La moyenne 50 jours reste vers 3 893 : la tendance de fond reste baissière, mais le rebond prend de l'ampleur."
     },
     {
       "name": "Achats des banques centrales",
@@ -402,7 +407,7 @@
     {
       "name": "ETF sur l'or",
       "impact": 1,
-      "text": "Record de 4 256 tonnes détenues fin septembre (World Gold Council), plus de 50 t entrées en septembre selon ANZ : les investisseurs de long terme n'ont pas vendu. Le World Gold Council a toutefois abaissé sa prévision de demande d'investissement pour 2026 à 200 t (contre 400 t), à cause de ventes de lingots et pièces plus faibles. ANZ prévient que ces avoirs ETF élevés laissent de la place à des ventes si la Fed durcit encore (Reuters via Rallies). Le fonds GLD a perdu 1,37 milliard de dollars de sorties sur 30 jours (TradingNews). Environ 20 t de sorties des ETF mondiaux la semaine dernière, menées par GLD (TradingNews)."
+      "text": "Record de 4 256 tonnes détenues fin septembre (World Gold Council), plus de 50 t entrées en septembre selon ANZ : les investisseurs de long terme n'ont pas vendu. Le World Gold Council a toutefois abaissé sa prévision de demande d'investissement pour 2026 à 200 t (contre 400 t), à cause de ventes de lingots et pièces plus faibles. ANZ prévient que ces avoirs ETF élevés laissent de la place à des ventes si la Fed durcit encore (Reuters via Rallies). Le fonds GLD a perdu 1,37 milliard de dollars de sorties sur 30 jours (TradingNews). Environ 20 t de sorties des ETF mondiaux la semaine dernière, menées par GLD (TradingNews). ANZ s'attend à de nouvelles ventes d'ETF et voit un risque vers 3 000–3 250 $ (Investing.com via urgent.news). Les fonds n'ont réduit leurs positions acheteuses que de 4 % sur la semaine au 24 nov. malgré une baisse de près de 8 % (CFTC via FXEmpire) : Saxo y voit un possible essoufflement des ventes."
     },
     {
       "name": "Chute des actions",
@@ -412,7 +417,7 @@
     {
       "name": "Sentiment",
       "impact": 0,
-      "text": "Standard Chartered abaisse l'or à « neutre » (5 % du portefeuille), avec 3 300 $ en scénario central et un retour possible vers 4 000 $ si l'or tient au-dessus de 3 650 $ (Mitrade). Goldman Sachs vise 4 150 $ fin 2026 ; JPMorgan 4 600 $ fin 2027. Sondage Kitco : Wall Street 40 % haussier, particuliers 43 % baissiers. Pepperstone voit des acheteurs sous 3 550 (Gulf News). UBS abaisse son objectif de fin 2026 à 4 250 $ (contre 4 500 $) et sa moyenne 2027 à 4 600 $, en gardant 5 000 $ fin 2027 (Reuters via FXBrokerTrust, 2 déc.). Demande physique : Heraeus note une reprise des achats de lingots en novembre, Commerzbank voit des achats en Inde et en Chine (ad-hoc-news, 2 déc.)."
+      "text": "Standard Chartered abaisse l'or à « neutre » (5 % du portefeuille), avec 3 300 $ en scénario central et un retour possible vers 4 000 $ si l'or tient au-dessus de 3 650 $ (Mitrade). Goldman Sachs vise 4 150 $ fin 2026 ; JPMorgan 4 600 $ fin 2027. Sondage Kitco : Wall Street 40 % haussier, particuliers 43 % baissiers. Pepperstone voit des acheteurs sous 3 550 (Gulf News). UBS abaisse son objectif de fin 2026 à 4 250 $ (contre 4 500 $) et sa moyenne 2027 à 4 600 $, en gardant 5 000 $ fin 2027 (Reuters via FXBrokerTrust, 2 déc.). Demande physique : Heraeus note une reprise des achats de lingots en novembre, Commerzbank voit des achats en Inde et en Chine (ad-hoc-news, 2 déc.). ActivTrades : un NFP faible pourrait pousser l'or vers 3 700, un NFP fort le ramener vers 3 500 (urgent.news)."
     },
     {
       "name": "Droits de douane",
@@ -421,8 +426,8 @@
     }
   ],
   "noTrade": [
-    "Ne pas acheter l'or vers 3 680–3 700, juste sous la résistance 3 679–3 707 : attendre un repli dans 3 600–3 612 et une clôture 1 h au-dessus de 3 612.",
-    "Ne pas vendre avant un signal de rejet dans 3 700–3 730 : une clôture 1 h au-dessus de 3 766 annule cette idée de vente.",
+    "Ne pas acheter l'or vers 3 700–3 750 après la hausse de 2 % : attendre un repli dans 3 600–3 612 et une clôture 1 h au-dessus de 3 612.",
+    "Ne pas vendre juste parce que l'or est dans 3 700–3 730 : attendre une bougie 1 h de rejet ou une clôture sous 3 700 ; une clôture 1 h au-dessus de 3 766 annule cette vente.",
     "Journée chargée : chômage (14h30 Paris) et ISM des services (16h) aujourd'hui, NFP vendredi 14h30 : taille réduite, plans en attente pendant les annonces.",
     "Risque maximum de 1 % du capital par trade, stop toujours posé dès l'entrée."
   ],
@@ -501,8 +506,32 @@
   ],
   "sources": [
     {
-      "title": "Trading Economics : or vers 3 685,6–3 688,8 $ (+0,7 à +0,8 %), monte vers 3 700 avant le NFP, Fed 91 % (3 déc., vers 11h Paris)",
+      "title": "Trading Economics : or vers 3 739,7 $ (+2,16 %), dollar 104,90, Fed 91 % (3 déc., midi)",
       "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "PANews : l'or au comptant passe 3 700 $ (3 700,11 $, +1,07 %, 3 déc. 9h59 UTC)",
+      "url": "https://panews.io/articles/01a23b57-d0ce-719a-be9c-3e3fb1f423f2"
+    },
+    {
+      "title": "FinScans : la Société Générale vise 3 840 $ au-dessus de 3 690–3 700, support 3 570 (3 déc.)",
+      "url": "https://finscans.com/news/2026/12/03/gold-eyes-3840-target-following-break-above-3700-resistance"
+    },
+    {
+      "title": "PiQ Markets : l'or à 3 680,22 $ à 9h50 GMT avant le NFP, mine près d'Ormuz (3 déc.)",
+      "url": "https://piqmarkets.com/story/gold-edges-higher-to-3-680-an-ounce-ahead-of-us-payrolls"
+    },
+    {
+      "title": "FXEmpire : l'or tient vers 3 650 $, pivot 3 635, résistance 3 703 puis 3 757, fonds peu vendeurs (3 déc.)",
+      "url": "https://www.fxempire.com/forecasts/article/gold-holds-near-3650-as-funds-barely-cut-longs-through-novembers-slide-1649412"
+    },
+    {
+      "title": "Business Recorder (Reuters) : l'or recule à 3 645 $ en Asie avant le NFP, Fed 91 % (3 déc.)",
+      "url": "https://www.brecorder.com/news/40451876/gold-eases-after-rally-as-focus-shifts-to-us-payrolls-report"
+    },
+    {
+      "title": "urgent.news (Investing.com) : l'or monte avant le NFP, ANZ prévoit des ventes d'ETF (3 déc.)",
+      "url": "https://urgent.news/2026/12/03/gold-extends-gains-as-markets-brace-for-key-us-jobs-report"
     },
     {
       "title": "CoinCodex : or à 3 669 $ à 7h20 GMT (+0,26 %), plus haut du cycle 3 704,49 (3 déc.)",
@@ -527,22 +556,6 @@
     {
       "title": "Blockchain.News : l'or tient 3 659 $, résistance 3 696 testée (3 déc., 8h49 UTC)",
       "url": "https://blockchain.news/news/20261203-price-prediction-xau-gold-holds-3659-as-buyers-test"
-    },
-    {
-      "title": "IC Markets : perspectives techniques du 3 déc., pivot or 3 581, R1 3 693,65, S1 3 426,68",
-      "url": "https://www.icmarkets.com.au/blog/technical-outlook-and-review-3rd-december-2026-ic-markets/"
-    },
-    {
-      "title": "Mitrade : l'or résiste aux taux à 5 % après l'ADP, 3 650 $, plus haut 3 679, pivots 3 627 / 3 662 (3 déc.)",
-      "url": "https://www.mitrade.com/au/insights/news/live-news/article-2-2291390-20261203"
-    },
-    {
-      "title": "Mitrade : l'or rebondit de 1,43 % à 3 658,30 $, résistance 3 680–3 700, support 3 600 (3 déc.)",
-      "url": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-03"
-    },
-    {
-      "title": "FinScans : dollar au plus haut depuis 21 mois, l'or plafonné sous 3 720 $ (3 déc.)",
-      "url": "https://finscans.com/news/2026/12/03/usd-hits-21-month-high-as-fed-hike-bets-pressure-gold-below"
     }
   ]
 }
