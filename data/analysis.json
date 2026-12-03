@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T20:10:00Z",
-  "price": 3665,
-  "change": 1.6,
-  "priceTime": "2 déc. · 21h10 Paris (Trading Economics : 3 664,84 $, +1,59 % ; Kitco 3 645 $ à 17h20 Paris ; plus haut du jour 3 680,80, plus bas 3 569,90)",
+  "updatedAt": "2026-12-03T07:10:00Z",
+  "price": 3685,
+  "change": 0.7,
+  "priceTime": "3 déc. · 8h10 Paris (Trading Economics : 3 682–3 689 $, +0,6 à +0,8 % ; clôture précédente 3 660,69 ; Mitrade 3 658,30 $ à la clôture de mercredi)",
   "bias": "sell",
   "biasLabel": "Baissier (l'or reste sous 3 700)",
-  "summary": "Pas de nouvelle majeure depuis 20h : l'or se tient vers 3 665 $ (+1,6 %, Trading Economics), après un pic à 3 680,80 $ porté par l'emploi privé ADP un peu faible (76 000 postes contre 80 000 attendus, Kitco). Il reste sous la résistance 3 679 (Kitco) sans approcher 3 700. Le dollar reste près de son plus haut depuis 21 mois (104,84) et le taux à 10 ans tourne vers 5,08 % ; le marché voit environ 88 % de chances d'une hausse d'un quart de point de la Fed le 9 décembre (CME FedWatch, Trading Economics). Le biais reste vendeur sous 3 700 : la vente attend un rejet dans 3 700–3 730, l'achat n'est à prendre que sur un repli vers 3 600–3 612. Prudence avant l'ISM des services jeudi et le NFP de vendredi.",
+  "summary": "L'or monte encore un peu ce jeudi matin, vers 3 682–3 689 $ (+0,7 %, Trading Economics), après le rebond de mercredi lié à l'emploi privé ADP un peu faible (76 000 postes contre 80 000 attendus). Il approche la résistance 3 680–3 700 (Mitrade) et R1 3 693,65 (IC Markets), sans la franchir. Le dollar reste fort (105,01, Trading Economics) et le taux à 10 ans tourne vers 5,08 % ; la hausse d'un quart de point de la Fed le 9 décembre est donnée à 91 % (CME FedWatch). Le biais reste vendeur sous 3 700 : la vente attend un rejet dans 3 700–3 730, l'achat n'est à prendre que sur un repli vers 3 600–3 612. Prudence : inscriptions au chômage à 14h30 Paris, ISM des services à 16h, puis NFP vendredi.",
   "setups": [
     {
       "side": "sell",
@@ -22,7 +22,7 @@
         3600
       ],
       "invalidAbove": 3766,
-      "note": "Plan gardé : l'or a touché 3 680,80 puis se tient vers 3 645–3 665 (Kitco, Trading Economics), sans entrer dans la zone. Lundi, 3 700 a rejeté le prix (plus haut 3 703,70) ; résistances 3 679 (Kitco), 3 677–3 678 (plus haut de mardi) puis 3 704–3 706 (Admirals), R1 3 704,69 (IC Markets), 3 720 (InvestingCube). Attendre une montée dans 3 700–3 730 et une bougie 1 h de rejet. Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan."
+      "note": "Plan gardé : l'or monte vers 3 682–3 689 ce matin (Trading Economics), juste sous la zone, sans y entrer. Résistances 3 680–3 700 (Mitrade), R1 3 693,65 (IC Markets), plus haut de la semaine passée 3 704 (Mitrade), puis 3 715–3 720 (FinScans). Attendre une montée dans 3 700–3 730 et une bougie 1 h de rejet. Stop au-dessus de la résistance 3 746–3 766, à 3 770. Objectif 1 vers 3 650, objectif 2 sur 3 600. Une clôture 1 h au-dessus de 3 766 annule le plan."
     },
     {
       "side": "sell",
@@ -342,12 +342,12 @@
     {
       "name": "Fed et taux directeurs",
       "impact": -1,
-      "text": "Taux à 3,75–4 %. La hausse d'un quart de point du 9 décembre est donnée à 88 % par CME FedWatch (Reuters, 2 déc., 11,6 % pour un demi-point), 85–89 % selon FXEmpire et 90,9 % selon Mitrade ; le reste (9 à 15 %) va à un demi-point, relancé par les offres d'emploi JOLTS (7,739 millions, +214 000). Selon TMGM (CME FedWatch), un demi-point remonte à 11 % et une nouvelle hausse en janvier est donnée à 64 %. Les marchés voient jusqu'à trois hausses d'ici mars 2027, vers 4,5–4,75 % (FinScans). Inflation d'octobre plus forte que prévu pour le troisième mois de suite. Des taux plus hauts pèsent sur l'or. Après l'ADP, la hausse de décembre reste vue comme quasi acquise et une nouvelle hausse en janvier est donnée à 72 % (CME FedWatch via IUX24) ; selon StoneX, des chiffres plus faibles posent la question de la suite du cycle de hausses."
+      "text": "Taux à 3,75–4 %. La hausse d'un quart de point du 9 décembre est donnée à 88 % par CME FedWatch (Reuters, 2 déc., 11,6 % pour un demi-point), 85–89 % selon FXEmpire et 90,9 % selon Mitrade ; le reste (9 à 15 %) va à un demi-point, relancé par les offres d'emploi JOLTS (7,739 millions, +214 000). Selon TMGM (CME FedWatch), un demi-point remonte à 11 % et une nouvelle hausse en janvier est donnée à 64 %. Les marchés voient jusqu'à trois hausses d'ici mars 2027, vers 4,5–4,75 % (FinScans). Inflation d'octobre plus forte que prévu pour le troisième mois de suite. Des taux plus hauts pèsent sur l'or. Après l'ADP, la hausse de décembre reste vue comme quasi acquise et une nouvelle hausse en janvier est donnée à 72 % (CME FedWatch via IUX24) ; selon StoneX, des chiffres plus faibles posent la question de la suite du cycle de hausses. Jeudi matin : 91 % pour un quart de point, 9 % pour un demi-point, nouvelle hausse en janvier au-dessus de 70 % (CME FedWatch via Trading Economics)."
     },
     {
       "name": "Rendement américain à 10 ans",
       "impact": -1,
-      "text": "Le 10 ans reste au-dessus de 5 % : vers 5,06 % selon Trading Economics, clôture vers 5,05 % mardi (FXBrokerTrust) ; le 2 ans dépasse 4,83 %. Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or. Après l'ADP : 5,048 % (FXEmpire). Kitco le place « vers 5,1 % » mercredi ; 5,0764 % en Asie (Reuters via The Library). En soirée : vers 5,08 % (Trading Economics)."
+      "text": "Le 10 ans reste au-dessus de 5 % : vers 5,06 % selon Trading Economics, clôture vers 5,05 % mardi (FXBrokerTrust) ; le 2 ans dépasse 4,83 %. Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or. Après l'ADP : 5,048 % (FXEmpire). Kitco le place « vers 5,1 % » mercredi ; 5,0764 % en Asie (Reuters via The Library). En soirée : vers 5,08 % (Trading Economics). Jeudi matin : 5,081 % (Trading Economics), plus haut de séance vers 5,091 % (Mitrade)."
     },
     {
       "name": "Banque d'Angleterre",
@@ -411,9 +411,9 @@
     }
   ],
   "noTrade": [
-    "Ne pas acheter l'or vers 3 645–3 680 après le pic de l'ADP : attendre un repli dans 3 600–3 612 et une clôture 1 h au-dessus de 3 612.",
+    "Ne pas acheter l'or vers 3 680–3 700, juste sous la résistance : attendre un repli dans 3 600–3 612 et une clôture 1 h au-dessus de 3 612.",
     "Ne pas vendre avant un signal de rejet dans 3 700–3 730 : une clôture 1 h au-dessus de 3 766 annule cette idée de vente.",
-    "Semaine de l'emploi américain : taille réduite jusqu'au NFP de vendredi (14h30 Paris).",
+    "Journée chargée : chômage (14h30 Paris) et ISM des services (16h) aujourd'hui, NFP vendredi 14h30 : taille réduite, plans en attente pendant les annonces.",
     "Risque maximum de 1 % du capital par trade, stop toujours posé dès l'entrée."
   ],
   "calendar": [
@@ -465,10 +465,16 @@
       "result": "76 000 postes (80 000 attendus), octobre révisé à 67 000 (Kitco) : un peu plus faible que prévu, l'or monte vers 3 645 puis 3 665–3 676"
     },
     {
+      "at": "2026-12-03T13:30:00Z",
+      "event": "Inscriptions hebdomadaires au chômage et licenciements Challenger",
+      "importance": 2,
+      "why": "À 14h30 Paris (Mitrade). Dernier indice sur l'emploi avant le NFP : chiffre bas = Fed confortée = pression sur l'or."
+    },
+    {
       "at": "2026-12-03T15:00:00Z",
       "event": "Indice ISM des services de novembre",
       "importance": 2,
-      "why": "Attendu à 54,6 (FinanceFeeds), le même jour que les inscriptions au chômage. Services solides et prix élevés = pression sur l'or."
+      "why": "À 16h Paris. Attendu à 54,6 (FinanceFeeds). Services solides et prix élevés = pression sur l'or."
     },
     {
       "at": "2026-12-04T13:30:00Z",
@@ -484,6 +490,26 @@
     }
   ],
   "sources": [
+    {
+      "title": "Trading Economics : or vers 3 682–3 689 $ (+0,6 à +0,8 %), dollar 105,01, 10 ans 5,081 %, Fed 91 % (3 déc.)",
+      "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "IC Markets : perspectives techniques du 3 déc., pivot or 3 581, R1 3 693,65, S1 3 426,68",
+      "url": "https://www.icmarkets.com.au/blog/technical-outlook-and-review-3rd-december-2026-ic-markets/"
+    },
+    {
+      "title": "Mitrade : l'or résiste aux taux à 5 % après l'ADP, 3 650 $, plus haut 3 679, pivots 3 627 / 3 662 (3 déc.)",
+      "url": "https://www.mitrade.com/au/insights/news/live-news/article-2-2291390-20261203"
+    },
+    {
+      "title": "Mitrade : l'or rebondit de 1,43 % à 3 658,30 $, résistance 3 680–3 700, support 3 600 (3 déc.)",
+      "url": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-03"
+    },
+    {
+      "title": "FinScans : dollar au plus haut depuis 21 mois, l'or plafonné sous 3 720 $ (3 déc.)",
+      "url": "https://finscans.com/news/2026/12/03/usd-hits-21-month-high-as-fed-hike-bets-pressure-gold-below"
+    },
     {
       "title": "Trading Economics : or vers 3 665 $ (+1,59 %), dollar 104,84, hausse de janvier à plus de 70 % (2 déc.)",
       "url": "https://tradingeconomics.com/commodity/gold"
@@ -507,42 +533,6 @@
     {
       "title": "ad-hoc-news : l'or gagne 1,3 % à 3 652,43 $ après l'ADP, NFP attendu à 90 000 (2 déc.)",
       "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/gold-jumps-1-3-prozent-as-soft-adp-hiring-cools-rate-bets-ahead-of-friday-s-payrolls/70584090"
-    },
-    {
-      "title": "ADMIS : l'or rebondit sur l'ADP, dollar au plus haut depuis 20 mois, hausse de janvier à 72 % (2 déc.)",
-      "url": "https://www.admisi.com/gold-rebounds-on-adp-data/"
-    },
-    {
-      "title": "Kitco : l'or près des plus hauts de séance, ADP à 76 000 (2 déc.)",
-      "url": "https://www.kitco.com/news/article/2026-12-02/gold-prices-trading-near-session-highs-adp-says-76k-jobs-created-november"
-    },
-    {
-      "title": "Kitco : or à 3 639,50 $ (+0,94 %) à 10h28 heure de New York, plus haut 3 680,80 (2 déc.)",
-      "url": "https://www.kitco.com/charts/gold"
-    },
-    {
-      "title": "Kitco AM Report : l'or monte vers 3 700 $, ADP à 76 000, résistances 3 679 / 3 754 (2 déc.)",
-      "url": "https://www.kitco.com/news/article/2026-12-02/gold-rallies-toward-3700-silver-surges-us-private-hiring-remains-subdued"
-    },
-    {
-      "title": "The Library : synthèse Kitco / Reuters, dollar 104,74, 10 ans 5,0764 %, Fed 88 % pour un quart de point (2 déc.)",
-      "url": "https://thelibraryestate.com/precious-metals-daily-briefing-gold-rallies-toward-3700-as-silver-surges-on-subdued-private-hiring-dec-2-2026/"
-    },
-    {
-      "title": "GlobalEye24 : l'ADP manque à 76 000 et l'or bondit vers 3 676 $ (2 déc.)",
-      "url": "https://globaleye24.com/news/adp-payrolls-miss-at-76-000-and-gold-jumps-4106"
-    },
-    {
-      "title": "Admirals : XAU/USD le 2 déc., niveaux clés et scénarios NFP",
-      "url": "https://admiralmarkets.com/analytics/traders-blog/xauusd-today-2-december-2026"
-    },
-    {
-      "title": "NowPrice : or spot vers 3 665 $",
-      "url": "https://nowprice.io/gold/spot"
-    },
-    {
-      "title": "Rallies : l'or efface ses pertes, Fed à 89 % pour un quart de point, UBS à 4 250 $",
-      "url": "https://rallies.ai/news/gold-recoups-earlier-losses-with-us-payrolls-in-focus-86461474d1cffcd9"
     }
   ]
 }
