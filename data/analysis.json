@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T11:05:00Z",
-  "price": 3645,
-  "change": -2.4,
-  "priceTime": "4 déc. · 12h05 Paris (Trading Economics : 3 646 $, -2,36 % ; FXBrokerTrust : 3 641,82 $)",
+  "updatedAt": "2026-12-04T12:05:00Z",
+  "price": 3656,
+  "change": -2.1,
+  "priceTime": "4 déc. · 13h05 Paris (Trading Economics : 3 656 $, -2,08 %)",
   "bias": "sell",
-  "biasLabel": "Baissier (l'or reste vers 3 645 avant le NFP, sous 3 690)",
-  "summary": "L'or reste bas vers 3 642–3 646 $ ce vendredi à midi Paris (-2,4 %, Trading Economics, FXBrokerTrust), après un plus bas de séance à 3 630,55 et un plus haut de nuit à 3 768. La vente des valeurs technologiques liée à OpenAI et un dollar au plus haut depuis 21 mois pèsent toujours, et la hausse de la Fed le 9 décembre reste largement attendue : le contexte reste défavorable à l'or. Aucun plan n'est remplacé : l'achat de 3 600–3 612 attend un repli (support 3 600 cité par Mitrade) et une bougie 1 h haussière, la vente attend un rebond rejeté vers 3 690–3 710 (zone de reprise 3 680–3 700 selon Mitrade). Rapport sur l'emploi (NFP) à 14h30 Paris, 90 000 postes, chômage 4,1 % et salaires +0,3 % attendus (Morningstar via Mitrade) : plans en attente, taille réduite, pas d'entrée à partir de 13h30 Paris.",
+  "biasLabel": "Baissier (l'or vers 3 655 avant le NFP, sous 3 690)",
+  "summary": "L'or reprend un peu vers 3 655 $ ce vendredi à 13h Paris (-2,1 %, Trading Economics), après 3 631 à 8h55 Paris (Reuters via MarketScreener) et environ 3 644 en fin de matinée (FinScans). Le dollar au plus haut depuis 21 mois (DXY 105,25 selon FinScans, 105,18 selon Trading Economics), un 10 ans vers 5,08 % et la vente des valeurs technologiques liée à OpenAI pèsent toujours. La hausse de la Fed la semaine prochaine reste vue comme acquise (91 % pour un quart de point, CME FedWatch via Reuters). Aucun plan n'est remplacé : l'or reste entre la zone d'achat 3 600–3 612 et la zone de vente 3 690–3 710, sans toucher aucune des deux. Rapport sur l'emploi (NFP) dans environ 1h25, à 14h30 Paris : 90 000 postes et chômage 4,1 % attendus (FinScans). Plans en attente, aucune entrée à partir de 13h30 Paris, taille réduite.",
   "setups": [
     {
       "side": "sell",
@@ -22,7 +22,7 @@
         3620
       ],
       "invalidAbove": 3722,
-      "note": "Nouveau plan : il remplace la vente sur rejet de 3 766–3 790, devenue sans objet car l'or est tombé vers 3 640 (ses objectifs 3 700 et 3 650) sans passer par la zone d'entrée. Plan gardé à midi Paris : l'or est vers 3 645, environ 45 $ sous la zone ; Mitrade place la zone de reprise à 3 680–3 700 ; pivot 3 691 (Blockchain.News), résistance 3 704 (FXEmpire). Vendre seulement après un rebond dans 3 690–3 710 et un rejet confirmé, pas au prix actuel. Stop au-dessus de la moyenne 100 périodes 4 h (3 715–3 720, Tradingpedia) et de l'invalidation 3 715 (RoboForex), à 3 728. Objectif 1 vers 3 650, objectif 2 vers 3 620 (Kedia Advisory). Une clôture 1 h au-dessus de 3 722 annule le plan. Pas d'entrée dans l'heure qui précède le NFP."
+      "note": "Nouveau plan : il remplace la vente sur rejet de 3 766–3 790, devenue sans objet car l'or est tombé vers 3 640 (ses objectifs 3 700 et 3 650) sans passer par la zone d'entrée. Plan gardé à 13h Paris : l'or est vers 3 655, environ 35 $ sous la zone ; moyenne 21 jours vers 3 754,50 au-dessus (FinScans) ; Mitrade place la zone de reprise à 3 680–3 700 ; pivot 3 691 (Blockchain.News), résistance 3 704 (FXEmpire). Vendre seulement après un rebond dans 3 690–3 710 et un rejet confirmé, pas au prix actuel. Stop au-dessus de la moyenne 100 périodes 4 h (3 715–3 720, Tradingpedia) et de l'invalidation 3 715 (RoboForex), à 3 728. Objectif 1 vers 3 650, objectif 2 vers 3 620 (Kedia Advisory). Une clôture 1 h au-dessus de 3 722 annule le plan. Pas d'entrée dans l'heure qui précède le NFP."
     },
     {
       "side": "sell",
@@ -39,7 +39,7 @@
         3760
       ],
       "invalidAbove": 3862,
-      "note": "Plan gardé : l'or est vers 3 645, environ 185 $ sous la zone, peu probable avant la semaine prochaine. Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan."
+      "note": "Plan gardé : l'or est vers 3 655, environ 175 $ sous la zone, peu probable avant la semaine prochaine. Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan."
     },
     {
       "side": "sell",
@@ -56,7 +56,7 @@
         3905
       ],
       "invalidAbove": 4020,
-      "note": "Plan gardé : l'or est vers 3 645, environ 350 $ sous la zone, très peu probable à court terme. Ancien plancher 4 000 devenu résistance, moyenne 50 jours vers 4 018 (FXEmpire). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Une clôture 1 h au-dessus de 4 020 annule le plan."
+      "note": "Plan gardé : l'or est vers 3 655, environ 340 $ sous la zone, très peu probable à court terme. Ancien plancher 4 000 devenu résistance, moyenne 50 jours vers 4 018 (FXEmpire). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Une clôture 1 h au-dessus de 4 020 annule le plan."
     },
     {
       "side": "buy",
@@ -73,7 +73,7 @@
         3690
       ],
       "invalidBelow": 3585,
-      "note": "Plan gardé, en attente : l'or est vers 3 645, à environ 33 $ au-dessus de la zone ; plus bas de séance 3 630,55 (FXBrokerTrust), support immédiat 3 600 (Mitrade) ; Trading Economics le voit glisser vers 3 600 ; FXEmpire vise 3 618 sous 3 653, juste au-dessus. Si 3 690 ne tient pas, Kedia Advisory vise 3 620, puis la zone d'achat est proche. Entrer seulement sur un repli dans 3 600–3 612 et une bougie 1 h haussière clôturée au-dessus de 3 612, et pas pendant l'annonce du NFP. Premier support 3 596 (Blockchain.News) dans la zone. Stop sous le support 3 584, à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan."
+      "note": "Plan gardé, en attente : l'or est vers 3 655, à environ 43 $ au-dessus de la zone ; FinScans cite aussi 3 600 puis 3 500 comme supports ; plus bas de séance 3 630,55 (FXBrokerTrust), support immédiat 3 600 (Mitrade) ; Trading Economics le voit glisser vers 3 600 ; FXEmpire vise 3 618 sous 3 653, juste au-dessus. Si 3 690 ne tient pas, Kedia Advisory vise 3 620, puis la zone d'achat est proche. Entrer seulement sur un repli dans 3 600–3 612 et une bougie 1 h haussière clôturée au-dessus de 3 612, et pas pendant l'annonce du NFP. Premier support 3 596 (Blockchain.News) dans la zone. Stop sous le support 3 584, à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan."
     }
   ],
   "levels": [
@@ -223,6 +223,11 @@
       "label": "Support 4 h 3 730–3 760 sur une ligne de tendance baissière (FXEmpire), objectif 2 de la vente ; résistance Mitrade 3 750 en séance, bande de Bollinger basse vers 3 770 (KuCoin) ; supports 3 762 / 3 731 (ATFX) ; retracement 38,2 % à 3 750 (TradingPedia)"
     },
     {
+      "p": 3755,
+      "kind": "res",
+      "label": "Moyenne mobile 21 jours vers 3 754,50 (FinScans, 4 déc.) : résistance au-dessus de la zone de vente 3 690–3 710"
+    },
+    {
       "p": 3751,
       "kind": "res",
       "label": "Pivot et résistance 3 755 (FXEmpire), 3 750 (Kitco), haut de l'ancienne zone 3 737–3 747 cassée (LiteFinance) ; plafond 3 750 vu par un analyste tant que la Fed reste dure (FXStreet, 27 nov.)"
@@ -291,6 +296,11 @@
       "p": 3665,
       "kind": "res",
       "label": "Moyenne 200 heures vers 3 665 (FXBrokerTrust), plus haut de vendredi matin vers 3 667 (Investing.com)"
+    },
+    {
+      "p": 3656,
+      "kind": "sup",
+      "label": "Prix vers 3 655–3 656 à 13h Paris (Trading Economics), après 3 631,58 à 8h55 Paris (Reuters via MarketScreener)"
     },
     {
       "p": 3653,
@@ -412,12 +422,12 @@
     {
       "name": "Fed et taux directeurs",
       "impact": -1,
-      "text": "Taux à 3,75–4 %. La hausse d'un quart de point du 9 décembre est donnée à 88 % par CME FedWatch (Reuters, 2 déc., 11,6 % pour un demi-point), 85–89 % selon FXEmpire et 90,9 % selon Mitrade ; le reste (9 à 15 %) va à un demi-point, relancé par les offres d'emploi JOLTS (7,739 millions, +214 000). Selon TMGM (CME FedWatch), un demi-point remonte à 11 % et une nouvelle hausse en janvier est donnée à 64 %. Les marchés voient jusqu'à trois hausses d'ici mars 2027, vers 4,5–4,75 % (FinScans). Inflation d'octobre plus forte que prévu pour le troisième mois de suite. Des taux plus hauts pèsent sur l'or. Après l'ADP, la hausse de décembre reste vue comme quasi acquise et une nouvelle hausse en janvier est donnée à 72 % (CME FedWatch via IUX24) ; selon StoneX, des chiffres plus faibles posent la question de la suite du cycle de hausses. Jeudi matin : 91 % pour un quart de point, 9 % pour un demi-point, nouvelle hausse en janvier au-dessus de 70 % (CME FedWatch via Trading Economics). Jeudi 9h Paris : 91,5 % pour un quart de point les 8–9 décembre, et 40 % de chances d'au moins quatre hausses d'ici novembre 2027 (CME FedWatch via Mitrade). Jeudi 10h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics) ; les marchés voient deux à trois hausses de plus d'ici mi-2027 (Tradingpedia). Jeudi 11h Paris : toujours 91 % pour un quart de point (CME FedWatch via Trading Economics) ; un sondage Reuters voit une hausse le 9 décembre puis une autre au premier trimestre 2027 (ANC). Jeudi midi : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics, Reuters) ; près de 60 % des économistes du sondage Reuters attendent une autre hausse d'ici mars (PiQ Markets). Jeudi 14h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics). Jeudi 15h Paris : toujours 91 % pour un quart de point (CME FedWatch via Trading Economics) ; Longbridge cite près de 97 % après le chiffre du chômage. La Fed est entrée en période de silence avant la réunion (FXBrokerTrust). Jeudi 16h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics). Jeudi 17h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics). Jeudi 19h Paris : 91,5 % pour un quart de point et 8,5 % pour un demi-point (CME FedWatch via BigGo) ; plus de 65 % pour une nouvelle hausse en janvier (Price Futures Group). Jeudi 20h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics). Jeudi 21h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics). Vendredi matin : 92,5 % pour un quart de point et 7,5 % pour un demi-point (CME FedWatch via Business Recorder). Vendredi 7h Paris : toujours 92,5 % pour un quart de point (FXEmpire) ; RSM juge qu'il faudra au moins 1 point de hausse au total (Bloomberg via Swissinfo). Vendredi 11h Paris : la hausse d'un quart de point la semaine prochaine reste largement attendue (Trading Economics)."
+      "text": "Taux à 3,75–4 %. La hausse d'un quart de point du 9 décembre est donnée à 88 % par CME FedWatch (Reuters, 2 déc., 11,6 % pour un demi-point), 85–89 % selon FXEmpire et 90,9 % selon Mitrade ; le reste (9 à 15 %) va à un demi-point, relancé par les offres d'emploi JOLTS (7,739 millions, +214 000). Selon TMGM (CME FedWatch), un demi-point remonte à 11 % et une nouvelle hausse en janvier est donnée à 64 %. Les marchés voient jusqu'à trois hausses d'ici mars 2027, vers 4,5–4,75 % (FinScans). Inflation d'octobre plus forte que prévu pour le troisième mois de suite. Des taux plus hauts pèsent sur l'or. Après l'ADP, la hausse de décembre reste vue comme quasi acquise et une nouvelle hausse en janvier est donnée à 72 % (CME FedWatch via IUX24) ; selon StoneX, des chiffres plus faibles posent la question de la suite du cycle de hausses. Jeudi matin : 91 % pour un quart de point, 9 % pour un demi-point, nouvelle hausse en janvier au-dessus de 70 % (CME FedWatch via Trading Economics). Jeudi 9h Paris : 91,5 % pour un quart de point les 8–9 décembre, et 40 % de chances d'au moins quatre hausses d'ici novembre 2027 (CME FedWatch via Mitrade). Jeudi 10h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics) ; les marchés voient deux à trois hausses de plus d'ici mi-2027 (Tradingpedia). Jeudi 11h Paris : toujours 91 % pour un quart de point (CME FedWatch via Trading Economics) ; un sondage Reuters voit une hausse le 9 décembre puis une autre au premier trimestre 2027 (ANC). Jeudi midi : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics, Reuters) ; près de 60 % des économistes du sondage Reuters attendent une autre hausse d'ici mars (PiQ Markets). Jeudi 14h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics). Jeudi 15h Paris : toujours 91 % pour un quart de point (CME FedWatch via Trading Economics) ; Longbridge cite près de 97 % après le chiffre du chômage. La Fed est entrée en période de silence avant la réunion (FXBrokerTrust). Jeudi 16h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics). Jeudi 17h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics). Jeudi 19h Paris : 91,5 % pour un quart de point et 8,5 % pour un demi-point (CME FedWatch via BigGo) ; plus de 65 % pour une nouvelle hausse en janvier (Price Futures Group). Jeudi 20h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics). Jeudi 21h Paris : toujours 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Trading Economics). Vendredi matin : 92,5 % pour un quart de point et 7,5 % pour un demi-point (CME FedWatch via Business Recorder). Vendredi 7h Paris : toujours 92,5 % pour un quart de point (FXEmpire) ; RSM juge qu'il faudra au moins 1 point de hausse au total (Bloomberg via Swissinfo). Vendredi 11h Paris : la hausse d'un quart de point la semaine prochaine reste largement attendue (Trading Economics). Vendredi 13h Paris : 91 % pour un quart de point et 9 % pour un demi-point (CME FedWatch via Reuters/MarketScreener) ; hausses de janvier et mars dans le viseur (FinScans)."
     },
     {
       "name": "Rendement américain à 10 ans",
       "impact": -1,
-      "text": "Le 10 ans reste au-dessus de 5 % : vers 5,06 % selon Trading Economics, clôture vers 5,05 % mardi (FXBrokerTrust) ; le 2 ans dépasse 4,83 %. Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or. Après l'ADP : 5,048 % (FXEmpire). Kitco le place « vers 5,1 % » mercredi ; 5,0764 % en Asie (Reuters via The Library). En soirée : vers 5,08 % (Trading Economics). Jeudi matin : 5,081 % (Trading Economics), plus haut de séance vers 5,091 % (Mitrade). Vers 9h Paris : 5,06 % (Mitrade), 5,08 % (Trading Economics). Vers 10h Paris : 5,063 % (Trading Economics). Vers 11h Paris : 5,048 % (Trading Economics). Vers midi Paris : vers 5,04 % (Trading Economics). Vers 14h Paris : vers 5,02 % (Trading Economics). Vers 15h Paris : vers 5,04 % (Trading Economics). Vers 16h Paris : vers 5,07 % (Trading Economics), « vers 5,1 % » selon Kitco. Vers 17h Paris : vers 5,08 % (Trading Economics). Vers 18h Paris : vers 5,10 % (Trading Economics). Jeudi 19h Paris : vers 5,10 % (Trading Economics). Jeudi 20h Paris : vers 5,07 % (Trading Economics). Jeudi 21h Paris : vers 5,07 % (Trading Economics). Vendredi 8h Paris : vers 5,07 % (Trading Economics). Vendredi 6h Paris : 5,068 % (-0,8 point de base, investingLive). Vendredi 11h Paris : vers 5,06 % (-3 points de base, Bloomberg via Swissinfo ; 5,064 % selon Investing.com)."
+      "text": "Le 10 ans reste au-dessus de 5 % : vers 5,06 % selon Trading Economics, clôture vers 5,05 % mardi (FXBrokerTrust) ; le 2 ans dépasse 4,83 %. Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or. Après l'ADP : 5,048 % (FXEmpire). Kitco le place « vers 5,1 % » mercredi ; 5,0764 % en Asie (Reuters via The Library). En soirée : vers 5,08 % (Trading Economics). Jeudi matin : 5,081 % (Trading Economics), plus haut de séance vers 5,091 % (Mitrade). Vers 9h Paris : 5,06 % (Mitrade), 5,08 % (Trading Economics). Vers 10h Paris : 5,063 % (Trading Economics). Vers 11h Paris : 5,048 % (Trading Economics). Vers midi Paris : vers 5,04 % (Trading Economics). Vers 14h Paris : vers 5,02 % (Trading Economics). Vers 15h Paris : vers 5,04 % (Trading Economics). Vers 16h Paris : vers 5,07 % (Trading Economics), « vers 5,1 % » selon Kitco. Vers 17h Paris : vers 5,08 % (Trading Economics). Vers 18h Paris : vers 5,10 % (Trading Economics). Jeudi 19h Paris : vers 5,10 % (Trading Economics). Jeudi 20h Paris : vers 5,07 % (Trading Economics). Jeudi 21h Paris : vers 5,07 % (Trading Economics). Vendredi 8h Paris : vers 5,07 % (Trading Economics). Vendredi 6h Paris : 5,068 % (-0,8 point de base, investingLive). Vendredi 11h Paris : vers 5,06 % (-3 points de base, Bloomberg via Swissinfo ; 5,064 % selon Investing.com). Vendredi 13h Paris : vers 5,08 % (Trading Economics)."
     },
     {
       "name": "Banque d'Angleterre",
@@ -437,7 +447,7 @@
     {
       "name": "Dollar",
       "impact": -1,
-      "text": "L'indice du dollar reste au plus haut depuis mars 2025, vers 104,81 ce mercredi midi (Trading Economics), après 104,77 mardi (Yahoo Finance via FXBrokerTrust). Le dollar a pris 2,4 % en novembre. Un dollar fort freine le rebond de l'or. Après l'ADP : 104,747 contre 104,772 avant (FXEmpire), presque sans changement. En soirée : 104,84 (+0,11 %, Trading Economics). Jeudi 9h Paris : 105,07 (+0,23 %, Trading Economics). Vers 10h Paris : 104,99 (+0,15 %, Trading Economics). Plus haut à 105,09 tôt jeudi (Yahoo Finance via ANC), puis vers 104,95 vers 11h Paris (Trading Economics). Vers midi Paris : 104,90 (+0,06 %, Trading Economics) : le dollar ne freine plus la hausse de l'or ce jeudi. Vers 14h Paris : 104,89 (+0,05 %, Trading Economics), stable. Après les inscriptions au chômage : le dollar passe au-dessus de 105, nouveau plus haut du cycle (TMGM), 105,04 (+0,19 %, Trading Economics). Vers 16h Paris : 105,03 (+0,18 %, Trading Economics), près de son plus haut depuis 21 mois (Kitco). Vers 17h Paris : 104,97 (+0,12 %, Trading Economics). Vers 18h Paris : 105,03 (+0,19 %, Trading Economics). Jeudi 21h Paris : 105,00 (+0,16 %, Trading Economics). Vendredi matin : plus haut de 21 mois (Business Recorder), vers 105,16 (+0,11 %, Trading Economics). Vendredi 9h Paris : 105,18 (+0,13 %, Trading Economics). Vendredi 10h Paris : 105,19 (+0,14 %, Trading Economics). Vendredi 11h Paris : 105,22 (+0,17 %, Trading Economics), toujours au plus haut depuis 21 mois. Vendredi midi Paris : toujours au plus haut depuis 21 mois avant le NFP (Reuters via Mitrade)."
+      "text": "L'indice du dollar reste au plus haut depuis mars 2025, vers 104,81 ce mercredi midi (Trading Economics), après 104,77 mardi (Yahoo Finance via FXBrokerTrust). Le dollar a pris 2,4 % en novembre. Un dollar fort freine le rebond de l'or. Après l'ADP : 104,747 contre 104,772 avant (FXEmpire), presque sans changement. En soirée : 104,84 (+0,11 %, Trading Economics). Jeudi 9h Paris : 105,07 (+0,23 %, Trading Economics). Vers 10h Paris : 104,99 (+0,15 %, Trading Economics). Plus haut à 105,09 tôt jeudi (Yahoo Finance via ANC), puis vers 104,95 vers 11h Paris (Trading Economics). Vers midi Paris : 104,90 (+0,06 %, Trading Economics) : le dollar ne freine plus la hausse de l'or ce jeudi. Vers 14h Paris : 104,89 (+0,05 %, Trading Economics), stable. Après les inscriptions au chômage : le dollar passe au-dessus de 105, nouveau plus haut du cycle (TMGM), 105,04 (+0,19 %, Trading Economics). Vers 16h Paris : 105,03 (+0,18 %, Trading Economics), près de son plus haut depuis 21 mois (Kitco). Vers 17h Paris : 104,97 (+0,12 %, Trading Economics). Vers 18h Paris : 105,03 (+0,19 %, Trading Economics). Jeudi 21h Paris : 105,00 (+0,16 %, Trading Economics). Vendredi matin : plus haut de 21 mois (Business Recorder), vers 105,16 (+0,11 %, Trading Economics). Vendredi 9h Paris : 105,18 (+0,13 %, Trading Economics). Vendredi 10h Paris : 105,19 (+0,14 %, Trading Economics). Vendredi 11h Paris : 105,22 (+0,17 %, Trading Economics), toujours au plus haut depuis 21 mois. Vendredi midi Paris : toujours au plus haut depuis 21 mois avant le NFP (Reuters via Mitrade). Vendredi 13h Paris : DXY au plus haut depuis 21 mois à 105,25, en route pour une sixième hausse hebdomadaire de suite (FinScans) ; 105,18 (+0,14 %) selon Trading Economics."
     },
     {
       "name": "Élections de mi-mandat",
@@ -481,7 +491,7 @@
     }
   ],
   "noTrade": [
-    "Ne pas vendre l'or vers 3 645 après une chute de plus de 2 % : attendre un rebond rejeté dans 3 690–3 710.",
+    "Ne pas vendre l'or vers 3 655 après une chute de plus de 2 % : attendre un rebond rejeté dans 3 690–3 710.",
     "Ne pas acheter avant un repli dans 3 600–3 612 et une clôture 1 h au-dessus de 3 612.",
     "NFP aujourd'hui à 14h30 Paris : aucune entrée à partir de 13h30 Paris, taille réduite, plans en attente pendant l'annonce.",
     "Risque maximum de 1 % du capital par trade, stop toujours posé dès l'entrée."
@@ -552,7 +562,7 @@
       "at": "2026-12-04T13:30:00Z",
       "event": "Rapport sur l'emploi (NFP) de novembre",
       "importance": 3,
-      "why": "Aujourd'hui à 14h30 Paris. Dernier grand chiffre avant la Fed. Consensus 90 000 postes (FXStreet via TMGM ; 86 000 à 90 000 selon FXEmpire, Mitrade) (165 000 en octobre), chômage 4,1 %. Emploi fort = hausse confortée = pression sur l'or ; emploi faible = rebond possible. Investing.com confirme 90 000 postes et un chômage stable à 4,1 %."
+      "why": "Aujourd'hui à 14h30 Paris, dans environ 1h25. Dernier grand chiffre avant la Fed. Consensus 90 000 postes (FXStreet via TMGM ; 86 000 à 90 000 selon FXEmpire, Mitrade) (165 000 en octobre), chômage 4,1 %. Emploi fort = hausse confortée = pression sur l'or ; emploi faible = rebond possible. Investing.com confirme 90 000 postes et un chômage stable à 4,1 %. FinScans juge que la baisse de l'emploi dans l'ISM des services fait peser un risque à la baisse sur le chiffre."
     },
     {
       "at": "2026-12-09T19:00:00Z",
@@ -562,6 +572,18 @@
     }
   ],
   "sources": [
+    {
+      "title": "Trading Economics : l'or à 3 656 $ (-2,08 %), dollar 105,18, 10 ans 5,08 % (4 déc.)",
+      "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "FinScans : l'or glisse à 3 644 $, dollar au plus haut depuis 21 mois avant le NFP, moyenne 21 jours 3 754,50 (4 déc.)",
+      "url": "https://finscans.com/news/2026/12/04/gold-slips-to-3644-as-us-dollar-hits-21-month-high-ahead-of"
+    },
+    {
+      "title": "Reuters via MarketScreener : l'or perd plus de 2 % avant le NFP, 3 631,58 $ à 7h55 GMT, FedWatch 91 % / 9 % (4 déc.)",
+      "url": "https://www.marketscreener.com/news/gold-drops-over-2-as-resilient-dollar-drags-prices-ahead-of-us-payrolls-ce7851d2d981f42d"
+    },
     {
       "title": "Trading Economics : l'or glisse vers 3 600 $ sur une nouvelle vente liée à l'IA, 3 646 $ (-2,36 %) (4 déc.)",
       "url": "https://tradingeconomics.com/commodity/gold"
@@ -649,18 +671,6 @@
     {
       "title": "FXEmpire : l'or peut-il tenir 3 653 avant le NFP ? (4 déc.)",
       "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-dollar-firms-before-us-nfp-can-gold-hold-3653-1649716"
-    },
-    {
-      "title": "investingLive : séance Asie, les acheteurs lâchent prise avant le NFP (4 déc.)",
-      "url": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-dip-buyers-lose-their-grip-ahead-of-us-non-farm-payrolls/"
-    },
-    {
-      "title": "Swissinfo (Bloomberg) : le rapport OpenAI freine les actions, l'or recule (4 déc.)",
-      "url": "https://www.swissinfo.ch/eng/stock-rally-falters-on-openai-report,-gold-falls:-markets-wrap/92485213"
-    },
-    {
-      "title": "Blockchain.News : l'or sous 3 650 $, résistances au-dessus (4 déc. 8h50 UTC)",
-      "url": "https://blockchain.news/news/20261204-price-prediction-xau-gold-slips-under-3650-as-resistance"
     }
   ]
 }
