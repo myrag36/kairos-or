@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T19:05:00Z",
-  "price": 3764,
-  "change": -0.9,
-  "priceTime": "7 déc. · 20h00 Paris (Trading Economics : 3 763,54 $, -0,88 %)",
+  "updatedAt": "2026-12-07T20:05:00Z",
+  "price": 3770,
+  "change": -0.7,
+  "priceTime": "7 déc. · 21h00 Paris (Trading Economics : 3 770,24 $, -0,70 %)",
   "bias": "neutral",
-  "biasLabel": "Neutre (or vers 3 764, sous le pivot 3 788 et la résistance 3 800, juste au-dessus de la moyenne 21 jours 3 747)",
-  "summary": "L'or remonte un peu vers 3 764 $ ce lundi à 20h Paris (-0,88 %, Trading Economics), après un plus bas vers 3 751 en fin d'après-midi ; il avait été rejeté vers 3 823 en Asie, son plus haut depuis le 18 novembre (Reuters via Kitco). Le dollar reste vers 104,7 et le rendement à 10 ans vers 5,02 % ; une hausse d'un quart de point de la Fed mercredi est donnée à 95–97 % (CME FedWatch). L'or tient au-dessus de la moyenne 21 jours vers 3 747 ; en dessous, supports 3 727–3 730 puis 3 703, et une cassure de 3 682 viserait 3 629 (World Today Journal). En haut, 3 778–3 800 puis 3 825 bloquent. Le biais reste neutre et les quatre plans sont gardés : aucun n'a été déclenché ni annulé ; Fed mercredi à 20h Paris, inflation CPI jeudi à 14h30 Paris.",
+  "biasLabel": "Neutre (or vers 3 770, sous le pivot 3 788 et la résistance 3 786–3 811, au-dessus de la moyenne 21 jours 3 747)",
+  "summary": "L'or se stabilise vers 3 770 $ ce lundi à 21h Paris (-0,70 %, Trading Economics), au-dessus du plus bas de l'après-midi vers 3 751 ; USAGOLD le donne vers 3 781 en séance, freiné par un dollar ferme avant la Fed. Le dollar est vers 104,6 et le rendement à 10 ans vers 5,01 % ; une hausse d'un quart de point mercredi est quasi acquise, et les marchés ne voient plus que deux hausses de plus en 2027 au lieu de trois (Trading Economics). L'or reste coincé entre le support 3 679–3 694 et la résistance 3 786–3 811 (Mitrade), au-dessus de la moyenne 21 jours vers 3 747 ; une clôture au-dessus de 3 811 ouvrirait 3 860–3 890, une cassure de 3 679 viserait 3 565–3 582. Le biais reste neutre et les quatre plans sont gardés : aucun n'a été déclenché ni annulé. Fed mercredi à 20h Paris, inflation CPI jeudi à 14h30 Paris.",
   "setups": [
     {
       "side": "buy",
@@ -22,7 +22,7 @@
         3790
       ],
       "invalidBelow": 3685,
-      "note": "Plan gardé à 20h Paris lundi : l'or est vers 3 764, environ 50 $ au-dessus de la zone. Support 3 710 cité par RoboForex comme point de rebond possible, 3 703 (FXEmpire) et 3 679–3 694 (Mitrade) autour de la zone, pivot 3 727 au-dessus (FXEmpire). Stop sous 3 679, à 3 676. Objectif 1 vers 3 755, objectif 2 vers 3 790 (résistance 3 786–3 811, Mitrade). Une clôture 1 h sous 3 685 annule le plan."
+      "note": "Plan gardé à 21h Paris lundi : l'or est vers 3 770, environ 60 $ au-dessus de la zone. Support 3 710 cité par RoboForex comme point de rebond possible, 3 703 (FXEmpire) et 3 679–3 694 (Mitrade) autour de la zone, pivot 3 727 au-dessus (FXEmpire). Stop sous 3 679, à 3 676. Objectif 1 vers 3 755, objectif 2 vers 3 790 (résistance 3 786–3 811, Mitrade). Une clôture 1 h sous 3 685 annule le plan."
     },
     {
       "side": "sell",
@@ -39,7 +39,7 @@
         3760
       ],
       "invalidAbove": 3862,
-      "note": "Plan gardé : l'or est vers 3 764, environ 65 à 85 $ sous la zone ; le plus haut de la nuit à 3 822,83 (Reuters) est resté sous 3 830. Il faut d'abord franchir 3 786–3 811 (Mitrade, LiteFinance) puis 3 825 (TradingKey). Résistance suivante 3 860–3 890 (Mitrade), 3 870 (RoboForex). Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan."
+      "note": "Plan gardé : l'or est vers 3 770, environ 60 à 80 $ sous la zone ; le plus haut de la nuit à 3 822,83 (Reuters) est resté sous 3 830. Il faut d'abord franchir 3 786–3 811 (Mitrade, LiteFinance) puis 3 825 (TradingKey). Résistance suivante 3 860–3 890 (Mitrade), 3 870 (RoboForex). Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan."
     },
     {
       "side": "sell",
@@ -56,7 +56,7 @@
         3905
       ],
       "invalidAbove": 4020,
-      "note": "Plan gardé : l'or est vers 3 764, environ 230 $ sous la zone, très peu probable à court terme. Ancien plancher 4 000 devenu résistance, bande de Bollinger haute vers 4 015 (FinScans). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Une clôture 1 h au-dessus de 4 020 annule le plan."
+      "note": "Plan gardé : l'or est vers 3 770, environ 225 $ sous la zone, très peu probable à court terme. Ancien plancher 4 000 devenu résistance, bande de Bollinger haute vers 4 015 (FinScans). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Une clôture 1 h au-dessus de 4 020 annule le plan."
     },
     {
       "side": "buy",
@@ -73,7 +73,7 @@
         3690
       ],
       "invalidBelow": 3585,
-      "note": "Plan gardé, en attente : l'or est vers 3 764, environ 150 $ au-dessus de la zone. Elle sert si le support 3 679–3 694 (Mitrade) puis 3 650 cèdent, par exemple après la Fed ou le CPI. Support 3 565–3 582 (Mitrade) et plus bas du 2 déc. vers 3 570 (FXBrokerTrust) en dessous. Entrer seulement sur un repli dans 3 600–3 612 et une bougie 1 h haussière clôturée au-dessus de 3 612. Stop sous le support 3 584, à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan."
+      "note": "Plan gardé, en attente : l'or est vers 3 770, environ 160 $ au-dessus de la zone. Elle sert si le support 3 679–3 694 (Mitrade) puis 3 650 cèdent, par exemple après la Fed ou le CPI. Support 3 565–3 582 (Mitrade) et plus bas du 2 déc. vers 3 570 (FXBrokerTrust) en dessous. Entrer seulement sur un repli dans 3 600–3 612 et une bougie 1 h haussière clôturée au-dessus de 3 612. Stop sous le support 3 584, à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan."
     }
   ],
   "levels": [
@@ -258,6 +258,11 @@
       "label": "Retracement 38,2 % à 3 774 puis 50 % à 3 751 et 61,8 % à 3 728 (contrat à terme, de 3 654 à 3 848, ANC) : sous 3 728 en clôture, le rebond échoue"
     },
     {
+      "p": 3770,
+      "kind": "sup",
+      "label": "Prix vers 3 770 lundi 21h Paris (Trading Economics, -0,70 %), sous le pivot 3 788, au-dessus de la moyenne 21 jours 3 747"
+    },
+    {
       "p": 3766,
       "kind": "res",
       "label": "Ancien support 3 766 (FXEmpire) : cassé vers 13h GMT"
@@ -271,11 +276,6 @@
       "p": 3765,
       "kind": "res",
       "label": "Plus haut du jour vers 3 766–3 768 (Kitco 3 766,20, Ausecure 3 767,95 via The Library) : la résistance a tenu ; prix vers 3 751 à 19h Paris (Trading Economics), 3 754 à tenir pour les acheteurs (Price Futures Group)"
-    },
-    {
-      "p": 3764,
-      "kind": "sup",
-      "label": "Prix vers 3 764 lundi 20h Paris (Trading Economics, -0,88 %), sous le pivot 3 788, au-dessus de la moyenne 21 jours 3 747"
     },
     {
       "p": 3760,
@@ -527,7 +527,7 @@
     {
       "name": "Rendement américain à 10 ans",
       "impact": -1,
-      "text": "Le 10 ans reste au-dessus de 5 % : vers 5,06 % selon Trading Economics, clôture vers 5,05 % mardi (FXBrokerTrust) ; le 2 ans dépasse 4,83 %. Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or. Après l'ADP : 5,048 % (FXEmpire). Kitco le place « vers 5,1 % » mercredi ; 5,0764 % en Asie (Reuters via The Library). En soirée : vers 5,08 % (Trading Economics). Jeudi matin : 5,081 % (Trading Economics), plus haut de séance vers 5,091 % (Mitrade). Vers 9h Paris : 5,06 % (Mitrade), 5,08 % (Trading Economics). Vers 10h Paris : 5,063 % (Trading Economics). Vers 11h Paris : 5,048 % (Trading Economics). Vers midi Paris : vers 5,04 % (Trading Economics). Vers 14h Paris : vers 5,02 % (Trading Economics). Vers 15h Paris : vers 5,04 % (Trading Economics). Vers 16h Paris : vers 5,07 % (Trading Economics), « vers 5,1 % » selon Kitco. Vers 17h Paris : vers 5,08 % (Trading Economics). Vers 18h Paris : vers 5,10 % (Trading Economics). Jeudi 19h Paris : vers 5,10 % (Trading Economics). Jeudi 20h Paris : vers 5,07 % (Trading Economics). Jeudi 21h Paris : vers 5,07 % (Trading Economics). Vendredi 8h Paris : vers 5,07 % (Trading Economics). Vendredi 6h Paris : 5,068 % (-0,8 point de base, investingLive). Vendredi 11h Paris : vers 5,06 % (-3 points de base, Bloomberg via Swissinfo ; 5,064 % selon Investing.com). Vendredi 13h Paris : vers 5,08 % (Trading Economics). Vendredi après le NFP : de 5,072 % à 5,036 % (FXEmpire), vers 5,05 % à 15h Paris (Trading Economics). Vendredi 16h Paris : 5,044 % (-3,2 points de base, FXBrokerTrust) ; taux réel à 10 ans à 2,95 % (FXEmpire). Vendredi 17h Paris : vers 5,00 % (Trading Economics). Vendredi 18h Paris : vers 5,01 % (Trading Economics), 5,04 % (-10 points de base) en fin de matinée à New York (Eurasia Business News). Vendredi 19h Paris : vers 5,01 % (Trading Economics), 5 % (-9 points de base, TMGM). Vendredi 20h Paris : vers 5,02 % (Trading Economics), passé de 5,08 % à 5,00 % dans la journée (The Company Chronicle). Vendredi 21h Paris : vers 5,03 % (Trading Economics). Lundi 10h Paris : vers 5,04 % (Trading Economics). Lundi 11h Paris : vers 5,03 % (Trading Economics). Lundi midi Paris : vers 5,02 % (Trading Economics). Lundi 13h Paris : vers 5,02 %, stable (Trading Economics). Lundi 14h Paris : vers 5,01 % (Trading Economics) ; les rendements remontent un peu et soutiennent le dollar (RTTNews). Lundi 15h Paris : vers 5,015 %, stable (Trading Economics). Lundi 16h Paris : vers 5,03 % (Trading Economics). Lundi 18h Paris : vers 5,02 % (Kitco). Lundi 19h Paris : revenu au-dessus de 5 % (Heraeus via Kitco)."
+      "text": "Le 10 ans reste au-dessus de 5 % : vers 5,06 % selon Trading Economics, clôture vers 5,05 % mardi (FXBrokerTrust) ; le 2 ans dépasse 4,83 %. Près de ses plus hauts depuis des décennies : des taux hauts pèsent sur l'or. Après l'ADP : 5,048 % (FXEmpire). Kitco le place « vers 5,1 % » mercredi ; 5,0764 % en Asie (Reuters via The Library). En soirée : vers 5,08 % (Trading Economics). Jeudi matin : 5,081 % (Trading Economics), plus haut de séance vers 5,091 % (Mitrade). Vers 9h Paris : 5,06 % (Mitrade), 5,08 % (Trading Economics). Vers 10h Paris : 5,063 % (Trading Economics). Vers 11h Paris : 5,048 % (Trading Economics). Vers midi Paris : vers 5,04 % (Trading Economics). Vers 14h Paris : vers 5,02 % (Trading Economics). Vers 15h Paris : vers 5,04 % (Trading Economics). Vers 16h Paris : vers 5,07 % (Trading Economics), « vers 5,1 % » selon Kitco. Vers 17h Paris : vers 5,08 % (Trading Economics). Vers 18h Paris : vers 5,10 % (Trading Economics). Jeudi 19h Paris : vers 5,10 % (Trading Economics). Jeudi 20h Paris : vers 5,07 % (Trading Economics). Jeudi 21h Paris : vers 5,07 % (Trading Economics). Vendredi 8h Paris : vers 5,07 % (Trading Economics). Vendredi 6h Paris : 5,068 % (-0,8 point de base, investingLive). Vendredi 11h Paris : vers 5,06 % (-3 points de base, Bloomberg via Swissinfo ; 5,064 % selon Investing.com). Vendredi 13h Paris : vers 5,08 % (Trading Economics). Vendredi après le NFP : de 5,072 % à 5,036 % (FXEmpire), vers 5,05 % à 15h Paris (Trading Economics). Vendredi 16h Paris : 5,044 % (-3,2 points de base, FXBrokerTrust) ; taux réel à 10 ans à 2,95 % (FXEmpire). Vendredi 17h Paris : vers 5,00 % (Trading Economics). Vendredi 18h Paris : vers 5,01 % (Trading Economics), 5,04 % (-10 points de base) en fin de matinée à New York (Eurasia Business News). Vendredi 19h Paris : vers 5,01 % (Trading Economics), 5 % (-9 points de base, TMGM). Vendredi 20h Paris : vers 5,02 % (Trading Economics), passé de 5,08 % à 5,00 % dans la journée (The Company Chronicle). Vendredi 21h Paris : vers 5,03 % (Trading Economics). Lundi 10h Paris : vers 5,04 % (Trading Economics). Lundi 11h Paris : vers 5,03 % (Trading Economics). Lundi midi Paris : vers 5,02 % (Trading Economics). Lundi 13h Paris : vers 5,02 %, stable (Trading Economics). Lundi 14h Paris : vers 5,01 % (Trading Economics) ; les rendements remontent un peu et soutiennent le dollar (RTTNews). Lundi 15h Paris : vers 5,015 %, stable (Trading Economics). Lundi 16h Paris : vers 5,03 % (Trading Economics). Lundi 18h Paris : vers 5,02 % (Kitco). Lundi 19h Paris : revenu au-dessus de 5 % (Heraeus via Kitco). Lundi 21h Paris : rendement à 10 ans vers 5,01 % (Trading Economics)."
     },
     {
       "name": "Banque d'Angleterre",
@@ -547,7 +547,7 @@
     {
       "name": "Dollar",
       "impact": -1,
-      "text": "L'indice du dollar reste au plus haut depuis mars 2025, vers 104,81 ce mercredi midi (Trading Economics), après 104,77 mardi (Yahoo Finance via FXBrokerTrust). Le dollar a pris 2,4 % en novembre. Un dollar fort freine le rebond de l'or. Après l'ADP : 104,747 contre 104,772 avant (FXEmpire), presque sans changement. En soirée : 104,84 (+0,11 %, Trading Economics). Jeudi 9h Paris : 105,07 (+0,23 %, Trading Economics). Vers 10h Paris : 104,99 (+0,15 %, Trading Economics). Plus haut à 105,09 tôt jeudi (Yahoo Finance via ANC), puis vers 104,95 vers 11h Paris (Trading Economics). Vers midi Paris : 104,90 (+0,06 %, Trading Economics) : le dollar ne freine plus la hausse de l'or ce jeudi. Vers 14h Paris : 104,89 (+0,05 %, Trading Economics), stable. Après les inscriptions au chômage : le dollar passe au-dessus de 105, nouveau plus haut du cycle (TMGM), 105,04 (+0,19 %, Trading Economics). Vers 16h Paris : 105,03 (+0,18 %, Trading Economics), près de son plus haut depuis 21 mois (Kitco). Vers 17h Paris : 104,97 (+0,12 %, Trading Economics). Vers 18h Paris : 105,03 (+0,19 %, Trading Economics). Jeudi 21h Paris : 105,00 (+0,16 %, Trading Economics). Vendredi matin : plus haut de 21 mois (Business Recorder), vers 105,16 (+0,11 %, Trading Economics). Vendredi 9h Paris : 105,18 (+0,13 %, Trading Economics). Vendredi 10h Paris : 105,19 (+0,14 %, Trading Economics). Vendredi 11h Paris : 105,22 (+0,17 %, Trading Economics), toujours au plus haut depuis 21 mois. Vendredi midi Paris : toujours au plus haut depuis 21 mois avant le NFP (Reuters via Mitrade). Vendredi 13h Paris : DXY au plus haut depuis 21 mois à 105,25, en route pour une sixième hausse hebdomadaire de suite (FinScans) ; 105,18 (+0,14 %) selon Trading Economics. Vendredi 14h Paris : toujours au plus haut depuis 21 mois, DXY jusqu'à 105,23 (ANC, Mitrade). Vendredi après le NFP : le DXY recule de 105,17 à 104,70 (FXEmpire), vers 104,84 (-0,19 %) à 15h Paris (Trading Economics). Vendredi 16h Paris : DXY vers 104,79 (-0,24 %, FXBrokerTrust). Vendredi 17h Paris : DXY à 104,81 (-0,22 %, Trading Economics), toujours en route pour sa plus longue série de hausses hebdomadaires en près de deux ans (Reuters/MarketScreener). Vendredi 18h Paris : DXY à 104,80 (-0,23 %, Trading Economics), -0,3 % après l'emploi mais toujours en route pour un gain hebdomadaire (Reuters via rallies.ai). Vendredi 19h Paris : DXY vers 104,87 (-0,17 %, Trading Economics). Vendredi 20h Paris : DXY vers 104,89 (-0,14 %, Trading Economics). Vendredi 21h Paris : DXY vers 104,90 (-0,13 %, Trading Economics). Lundi matin : le dollar se reprend, près de son plus haut de l'année, et pèse sur l'or (IUX24). Lundi 10h Paris : indice dollar vers 104,74 (-0,15 %, Trading Economics), après un plus haut 105,31 jeudi. Lundi 11h Paris : indice vers 104,77 (-0,13 %, Trading Economics). Lundi midi Paris : indice vers 104,64 (-0,25 %, Trading Economics). Lundi 13h Paris : indice dollar vers 104,6 (-0,27 %, Trading Economics). Lundi 14h Paris : indice dollar vers 104,68 (-0,20 %, Trading Economics), près de son plus haut de l'année (RTTNews). Lundi 15h Paris : indice dollar vers 104,65 (-0,23 %, Trading Economics). Lundi 16h Paris : indice dollar vers 104,68 (-0,20 %, Trading Economics), près de son plus haut de l'année (Reuters). Lundi 18h Paris : indice dollar vers 104,7, jugé ferme (Kitco). Lundi 19h Paris : indice dollar au-dessus de 105 (Heraeus via Kitco)."
+      "text": "L'indice du dollar reste au plus haut depuis mars 2025, vers 104,81 ce mercredi midi (Trading Economics), après 104,77 mardi (Yahoo Finance via FXBrokerTrust). Le dollar a pris 2,4 % en novembre. Un dollar fort freine le rebond de l'or. Après l'ADP : 104,747 contre 104,772 avant (FXEmpire), presque sans changement. En soirée : 104,84 (+0,11 %, Trading Economics). Jeudi 9h Paris : 105,07 (+0,23 %, Trading Economics). Vers 10h Paris : 104,99 (+0,15 %, Trading Economics). Plus haut à 105,09 tôt jeudi (Yahoo Finance via ANC), puis vers 104,95 vers 11h Paris (Trading Economics). Vers midi Paris : 104,90 (+0,06 %, Trading Economics) : le dollar ne freine plus la hausse de l'or ce jeudi. Vers 14h Paris : 104,89 (+0,05 %, Trading Economics), stable. Après les inscriptions au chômage : le dollar passe au-dessus de 105, nouveau plus haut du cycle (TMGM), 105,04 (+0,19 %, Trading Economics). Vers 16h Paris : 105,03 (+0,18 %, Trading Economics), près de son plus haut depuis 21 mois (Kitco). Vers 17h Paris : 104,97 (+0,12 %, Trading Economics). Vers 18h Paris : 105,03 (+0,19 %, Trading Economics). Jeudi 21h Paris : 105,00 (+0,16 %, Trading Economics). Vendredi matin : plus haut de 21 mois (Business Recorder), vers 105,16 (+0,11 %, Trading Economics). Vendredi 9h Paris : 105,18 (+0,13 %, Trading Economics). Vendredi 10h Paris : 105,19 (+0,14 %, Trading Economics). Vendredi 11h Paris : 105,22 (+0,17 %, Trading Economics), toujours au plus haut depuis 21 mois. Vendredi midi Paris : toujours au plus haut depuis 21 mois avant le NFP (Reuters via Mitrade). Vendredi 13h Paris : DXY au plus haut depuis 21 mois à 105,25, en route pour une sixième hausse hebdomadaire de suite (FinScans) ; 105,18 (+0,14 %) selon Trading Economics. Vendredi 14h Paris : toujours au plus haut depuis 21 mois, DXY jusqu'à 105,23 (ANC, Mitrade). Vendredi après le NFP : le DXY recule de 105,17 à 104,70 (FXEmpire), vers 104,84 (-0,19 %) à 15h Paris (Trading Economics). Vendredi 16h Paris : DXY vers 104,79 (-0,24 %, FXBrokerTrust). Vendredi 17h Paris : DXY à 104,81 (-0,22 %, Trading Economics), toujours en route pour sa plus longue série de hausses hebdomadaires en près de deux ans (Reuters/MarketScreener). Vendredi 18h Paris : DXY à 104,80 (-0,23 %, Trading Economics), -0,3 % après l'emploi mais toujours en route pour un gain hebdomadaire (Reuters via rallies.ai). Vendredi 19h Paris : DXY vers 104,87 (-0,17 %, Trading Economics). Vendredi 20h Paris : DXY vers 104,89 (-0,14 %, Trading Economics). Vendredi 21h Paris : DXY vers 104,90 (-0,13 %, Trading Economics). Lundi matin : le dollar se reprend, près de son plus haut de l'année, et pèse sur l'or (IUX24). Lundi 10h Paris : indice dollar vers 104,74 (-0,15 %, Trading Economics), après un plus haut 105,31 jeudi. Lundi 11h Paris : indice vers 104,77 (-0,13 %, Trading Economics). Lundi midi Paris : indice vers 104,64 (-0,25 %, Trading Economics). Lundi 13h Paris : indice dollar vers 104,6 (-0,27 %, Trading Economics). Lundi 14h Paris : indice dollar vers 104,68 (-0,20 %, Trading Economics), près de son plus haut de l'année (RTTNews). Lundi 15h Paris : indice dollar vers 104,65 (-0,23 %, Trading Economics). Lundi 16h Paris : indice dollar vers 104,68 (-0,20 %, Trading Economics), près de son plus haut de l'année (Reuters). Lundi 18h Paris : indice dollar vers 104,7, jugé ferme (Kitco). Lundi 19h Paris : indice dollar au-dessus de 105 (Heraeus via Kitco). Lundi 21h Paris : indice dollar vers 104,6 (-0,25 %, Trading Economics) ; USAGOLD juge le dollar ferme avant la Fed."
     },
     {
       "name": "Élections de mi-mandat",
@@ -591,8 +591,8 @@
     }
   ],
   "noTrade": [
-    "Ne pas acheter vers 3 764 sous le pivot 3 788 : attendre un repli dans 3 700–3 712 et une clôture 1 h au-dessus de 3 715.",
-    "Ne pas vendre vers 3 764 sans signal : la vente n'est prévue que dans 3 830–3 850 avec une bougie 1 h de rejet.",
+    "Ne pas acheter vers 3 770 sous le pivot 3 788 : attendre un repli dans 3 700–3 712 et une clôture 1 h au-dessus de 3 715.",
+    "Ne pas vendre vers 3 770 sans signal : la vente n'est prévue que dans 3 830–3 850 avec une bougie 1 h de rejet.",
     "Fed mercredi 20h Paris et CPI jeudi 14h30 Paris : réduire la taille, ne pas entrer dans l'heure qui précède, attendre la clôture de chaque bougie 1 h.",
     "Risque maximum de 1 % du capital par trade, stop toujours posé dès l'entrée."
   ],
@@ -680,8 +680,12 @@
   ],
   "sources": [
     {
-      "title": "Trading Economics : l'or à 3 751,35 $ (-1,20 %), recul depuis ses plus hauts de deux semaines (7 déc.)",
+      "title": "Trading Economics : l'or à 3 770,24 $ (-0,70 %), recul depuis ses plus hauts de deux semaines avant la Fed (7 déc.)",
       "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "USAGOLD : l'or recule vers 3 781 $, dollar ferme avant la décision de la Fed mercredi (7 déc.)",
+      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-7-2026/"
     },
     {
       "title": "World Today Journal : l'or recule de plus de 1 %, rejet à 3 822,83, résistance 3 825, support 3 682 (7 déc.)",
