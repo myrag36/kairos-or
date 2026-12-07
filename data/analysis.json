@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T18:05:00Z",
-  "price": 3751,
-  "change": -1.2,
-  "priceTime": "7 déc. · 19h00 Paris (Trading Economics : 3 751,35 $, -1,20 %)",
+  "updatedAt": "2026-12-07T19:05:00Z",
+  "price": 3764,
+  "change": -0.9,
+  "priceTime": "7 déc. · 20h00 Paris (Trading Economics : 3 763,54 $, -0,88 %)",
   "bias": "neutral",
-  "biasLabel": "Neutre (or vers 3 751, sous le pivot 3 788 et la résistance 3 800, au contact de la moyenne 21 jours 3 747)",
-  "summary": "L'or glisse vers 3 751 $ ce lundi à 19h Paris (-1,20 %, Trading Economics), après avoir été rejeté vers 3 823 en Asie, son plus haut depuis le 18 novembre (World Today Journal). Le dollar reste au-dessus de 105 et le rendement à 10 ans au-dessus de 5 % (Kitco) ; une hausse d'un quart de point de la Fed mercredi est donnée à 95–97 % (CME FedWatch), et Heraeus juge que le ton de Kevin Warsh sur 2027 comptera plus que la hausse elle-même. L'or teste la moyenne 21 jours vers 3 747 ; en dessous, supports 3 727–3 730 puis 3 703, et une cassure de 3 682 viserait 3 629 (World Today Journal). En haut, 3 778–3 800 puis 3 825 bloquent. Le biais reste neutre et les quatre plans sont gardés : aucun n'a été déclenché ni annulé ; Fed mercredi à 20h Paris, inflation CPI jeudi à 14h30 Paris.",
+  "biasLabel": "Neutre (or vers 3 764, sous le pivot 3 788 et la résistance 3 800, juste au-dessus de la moyenne 21 jours 3 747)",
+  "summary": "L'or remonte un peu vers 3 764 $ ce lundi à 20h Paris (-0,88 %, Trading Economics), après un plus bas vers 3 751 en fin d'après-midi ; il avait été rejeté vers 3 823 en Asie, son plus haut depuis le 18 novembre (Reuters via Kitco). Le dollar reste vers 104,7 et le rendement à 10 ans vers 5,02 % ; une hausse d'un quart de point de la Fed mercredi est donnée à 95–97 % (CME FedWatch). L'or tient au-dessus de la moyenne 21 jours vers 3 747 ; en dessous, supports 3 727–3 730 puis 3 703, et une cassure de 3 682 viserait 3 629 (World Today Journal). En haut, 3 778–3 800 puis 3 825 bloquent. Le biais reste neutre et les quatre plans sont gardés : aucun n'a été déclenché ni annulé ; Fed mercredi à 20h Paris, inflation CPI jeudi à 14h30 Paris.",
   "setups": [
     {
       "side": "buy",
@@ -22,7 +22,7 @@
         3790
       ],
       "invalidBelow": 3685,
-      "note": "Plan gardé à 19h Paris lundi : l'or est vers 3 751, environ 40 $ au-dessus de la zone. Support 3 710 cité par RoboForex comme point de rebond possible, 3 703 (FXEmpire) et 3 679–3 694 (Mitrade) autour de la zone, pivot 3 727 au-dessus (FXEmpire). Stop sous 3 679, à 3 676. Objectif 1 vers 3 755, objectif 2 vers 3 790 (résistance 3 786–3 811, Mitrade). Une clôture 1 h sous 3 685 annule le plan."
+      "note": "Plan gardé à 20h Paris lundi : l'or est vers 3 764, environ 50 $ au-dessus de la zone. Support 3 710 cité par RoboForex comme point de rebond possible, 3 703 (FXEmpire) et 3 679–3 694 (Mitrade) autour de la zone, pivot 3 727 au-dessus (FXEmpire). Stop sous 3 679, à 3 676. Objectif 1 vers 3 755, objectif 2 vers 3 790 (résistance 3 786–3 811, Mitrade). Une clôture 1 h sous 3 685 annule le plan."
     },
     {
       "side": "sell",
@@ -39,7 +39,7 @@
         3760
       ],
       "invalidAbove": 3862,
-      "note": "Plan gardé : l'or est vers 3 751, environ 80 à 100 $ sous la zone ; le plus haut de la nuit à 3 822,83 (Reuters) est resté sous 3 830. Il faut d'abord franchir 3 786–3 811 (Mitrade, LiteFinance) puis 3 825 (TradingKey). Résistance suivante 3 860–3 890 (Mitrade), 3 870 (RoboForex). Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan."
+      "note": "Plan gardé : l'or est vers 3 764, environ 65 à 85 $ sous la zone ; le plus haut de la nuit à 3 822,83 (Reuters) est resté sous 3 830. Il faut d'abord franchir 3 786–3 811 (Mitrade, LiteFinance) puis 3 825 (TradingKey). Résistance suivante 3 860–3 890 (Mitrade), 3 870 (RoboForex). Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan."
     },
     {
       "side": "sell",
@@ -56,7 +56,7 @@
         3905
       ],
       "invalidAbove": 4020,
-      "note": "Plan gardé : l'or est vers 3 751, environ 245 $ sous la zone, très peu probable à court terme. Ancien plancher 4 000 devenu résistance, bande de Bollinger haute vers 4 015 (FinScans). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Une clôture 1 h au-dessus de 4 020 annule le plan."
+      "note": "Plan gardé : l'or est vers 3 764, environ 230 $ sous la zone, très peu probable à court terme. Ancien plancher 4 000 devenu résistance, bande de Bollinger haute vers 4 015 (FinScans). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Une clôture 1 h au-dessus de 4 020 annule le plan."
     },
     {
       "side": "buy",
@@ -73,7 +73,7 @@
         3690
       ],
       "invalidBelow": 3585,
-      "note": "Plan gardé, en attente : l'or est vers 3 751, environ 140 $ au-dessus de la zone. Elle sert si le support 3 679–3 694 (Mitrade) puis 3 650 cèdent, par exemple après la Fed ou le CPI. Support 3 565–3 582 (Mitrade) et plus bas du 2 déc. vers 3 570 (FXBrokerTrust) en dessous. Entrer seulement sur un repli dans 3 600–3 612 et une bougie 1 h haussière clôturée au-dessus de 3 612. Stop sous le support 3 584, à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan."
+      "note": "Plan gardé, en attente : l'or est vers 3 764, environ 150 $ au-dessus de la zone. Elle sert si le support 3 679–3 694 (Mitrade) puis 3 650 cèdent, par exemple après la Fed ou le CPI. Support 3 565–3 582 (Mitrade) et plus bas du 2 déc. vers 3 570 (FXBrokerTrust) en dessous. Entrer seulement sur un repli dans 3 600–3 612 et une bougie 1 h haussière clôturée au-dessus de 3 612. Stop sous le support 3 584, à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan."
     }
   ],
   "levels": [
@@ -273,6 +273,11 @@
       "label": "Plus haut du jour vers 3 766–3 768 (Kitco 3 766,20, Ausecure 3 767,95 via The Library) : la résistance a tenu ; prix vers 3 751 à 19h Paris (Trading Economics), 3 754 à tenir pour les acheteurs (Price Futures Group)"
     },
     {
+      "p": 3764,
+      "kind": "sup",
+      "label": "Prix vers 3 764 lundi 20h Paris (Trading Economics, -0,88 %), sous le pivot 3 788, au-dessus de la moyenne 21 jours 3 747"
+    },
+    {
       "p": 3760,
       "kind": "res",
       "label": "Support 4 h 3 730–3 760 sur une ligne de tendance baissière (FXEmpire), objectif 2 de la vente ; résistance Mitrade 3 750 en séance, bande de Bollinger basse vers 3 770 (KuCoin) ; supports 3 762 / 3 731 (ATFX) ; retracement 38,2 % à 3 750 (TradingPedia)"
@@ -281,11 +286,6 @@
       "p": 3755,
       "kind": "res",
       "label": "Moyenne mobile 21 jours vers 3 754,50 (FinScans, 4 déc.) : résistance au-dessus de la zone de vente 3 690–3 710"
-    },
-    {
-      "p": 3751,
-      "kind": "sup",
-      "label": "Prix vers 3 751 lundi 19h Paris (Trading Economics, -1,20 %), sous le pivot 3 788, au contact de la moyenne 21 jours 3 747"
     },
     {
       "p": 3751,
@@ -591,8 +591,8 @@
     }
   ],
   "noTrade": [
-    "Ne pas acheter vers 3 751 sous le pivot 3 788 : attendre un repli dans 3 700–3 712 et une clôture 1 h au-dessus de 3 715.",
-    "Ne pas vendre vers 3 751 sans signal : la vente n'est prévue que dans 3 830–3 850 avec une bougie 1 h de rejet.",
+    "Ne pas acheter vers 3 764 sous le pivot 3 788 : attendre un repli dans 3 700–3 712 et une clôture 1 h au-dessus de 3 715.",
+    "Ne pas vendre vers 3 764 sans signal : la vente n'est prévue que dans 3 830–3 850 avec une bougie 1 h de rejet.",
     "Fed mercredi 20h Paris et CPI jeudi 14h30 Paris : réduire la taille, ne pas entrer dans l'heure qui précède, attendre la clôture de chaque bougie 1 h.",
     "Risque maximum de 1 % du capital par trade, stop toujours posé dès l'entrée."
   ],
@@ -922,6 +922,14 @@
     {
       "title": "Kitco : l'or et l'argent reculent avant la Fed, résistances 3 778 / 3 823, supports 3 727 / 3 703 (7 déc.)",
       "url": "https://www.kitco.com/news/article/2026-12-07/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report"
+    },
+    {
+      "title": "Trading Economics : l'or vers 3 763,54 $ (-0,88 %), recul depuis un plus haut de deux semaines (7 déc.)",
+      "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "TLDR Daily News : l'or à 3 761,70 $, FedWatch 97 % pour un quart de point, dollar 104,7, 10 ans 5,02 % (7 déc.)",
+      "url": "https://tldrdailynews.com/news/business/economy/gold-and-silver-retreat-from-two-week-highs-as-fed-rate-hike-expectations-loom-lt6lb2vavl"
     }
   ]
 }
