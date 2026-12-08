@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T19:05:00Z",
-  "price": 3766,
-  "change": -0.4,
-  "priceTime": "8 déc. · 20h00 Paris (Trading Economics : 3 766 $, -0,4 %)",
+  "updatedAt": "2026-12-08T20:05:00Z",
+  "price": 3762,
+  "change": -0.5,
+  "priceTime": "8 déc. · 21h00 Paris (Trading Economics : 3 762 $, -0,5 %)",
   "bias": "neutral",
-  "biasLabel": "Neutre (or vers 3 766, sous la résistance 3 786–3 811, au-dessus des supports 3 742–3 762)",
-  "summary": "L'or reste vers 3 766 $ ce mardi à 20h Paris (-0,4 %, Trading Economics), sous le plus haut de près de trois semaines à 3 822,83 touché lundi (Reuters via Kitco). La hausse d'un quart de point de la Fed mercredi est donnée à 95 % (CME FedWatch via Trading Economics) et le dollar reste près d'un plus haut de 21 mois. Résistances 3 783 (pivot FXEmpire), 3 786–3 811 puis 3 818–3 822, supports 3 762 (retracement 23,6 %, ANC), 3 742–3 750 (S1 FXEmpire) puis 3 725 et 3 683–3 694. Le biais reste neutre et les quatre plans sont gardés, aucune zone touchée. Fed mercredi à 20h Paris, CPI jeudi à 14h30 Paris : pas de grosse entrée avant.",
+  "biasLabel": "Neutre (or vers 3 762, sous la résistance 3 786–3 811, au contact du support 3 762)",
+  "summary": "L'or recule un peu vers 3 762 $ ce mardi à 21h Paris (-0,5 %, Trading Economics), après un plus haut de près de trois semaines à 3 822,83 lundi (Reuters via Business Recorder). La hausse d'un quart de point de la Fed mercredi est donnée à 95 % (CME FedWatch) et le dollar reste près d'un plus haut de 21 mois (indice vers 104,7). L'or teste le support 3 762 (retracement 23,6 %, ANC) ; dessous, 3 742–3 750 puis 3 725, et au-dessus 3 783 puis 3 786–3 811. Le biais reste neutre et les quatre plans sont gardés, aucune zone touchée. Fed mercredi à 20h Paris, CPI jeudi à 14h30 Paris : pas de grosse entrée avant.",
   "setups": [
     {
       "side": "buy",
@@ -22,7 +22,7 @@
         3790
       ],
       "invalidBelow": 3685,
-      "note": "Plan gardé à 15h Paris mardi : l'or est vers 3 771, environ 60 $ au-dessus de la zone ; le plus bas sur 24 h vers 3 751 (Wisevoter) est resté loin ; retracement 50 % vers 3 695 juste sous la zone (ANC). Support 3 710 cité par RoboForex comme point de rebond possible, 3 703 (FXEmpire) et 3 679–3 694 (Mitrade) autour de la zone, pivot 3 727 au-dessus (FXEmpire). Stop sous 3 679, à 3 676. Objectif 1 vers 3 755, objectif 2 vers 3 790 (résistance 3 786–3 811, Mitrade). Une clôture 1 h sous 3 685 annule le plan. Mardi 15h : support 3 710 au bas du canal (FinScans), cible de RoboForex sous 3 750. Mardi 17h : or vers 3 777, plan toujours valable, zone non touchée. Mardi 18h : or vers 3 770 (Trading Economics), plan toujours valable, zone non touchée. Mardi 19h : or vers 3 769 (Trading Economics), plan toujours valable, zone non touchée. Mardi 20h : or vers 3 766 (Trading Economics), plan toujours valable, zone non touchée."
+      "note": "Plan gardé à 15h Paris mardi : l'or est vers 3 771, environ 60 $ au-dessus de la zone ; le plus bas sur 24 h vers 3 751 (Wisevoter) est resté loin ; retracement 50 % vers 3 695 juste sous la zone (ANC). Support 3 710 cité par RoboForex comme point de rebond possible, 3 703 (FXEmpire) et 3 679–3 694 (Mitrade) autour de la zone, pivot 3 727 au-dessus (FXEmpire). Stop sous 3 679, à 3 676. Objectif 1 vers 3 755, objectif 2 vers 3 790 (résistance 3 786–3 811, Mitrade). Une clôture 1 h sous 3 685 annule le plan. Mardi 15h : support 3 710 au bas du canal (FinScans), cible de RoboForex sous 3 750. Mardi 17h : or vers 3 777, plan toujours valable, zone non touchée. Mardi 18h : or vers 3 770 (Trading Economics), plan toujours valable, zone non touchée. Mardi 19h : or vers 3 769 (Trading Economics), plan toujours valable, zone non touchée. Mardi 20h : or vers 3 766 (Trading Economics), plan toujours valable, zone non touchée. Mardi 21h : or vers 3 762 (Trading Economics), plan toujours valable, zone non touchée."
     },
     {
       "side": "sell",
@@ -39,7 +39,7 @@
         3760
       ],
       "invalidAbove": 3862,
-      "note": "Plan gardé à 15h Paris mardi : l'or est vers 3 771, environ 60 à 80 $ sous la zone ; le plus haut de lundi à 3 823 et le plus haut sur 24 h vers 3 813 (Wisevoter) sont restés sous 3 830. Il faut d'abord franchir 3 786–3 811 (Mitrade, LiteFinance) puis 3 825 (TradingKey). Résistance suivante 3 860–3 890 (Mitrade), 3 870 (RoboForex). Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan. Résistance 3 850 citée par VT Markets (Reuters, 8 déc.), dans la zone. Mardi 15h : résistance 3 850–3 860 (FinScans), 3 865–3 870 (RoboForex) juste au-dessus de la zone. Mardi 17h : or vers 3 777, plan toujours valable, zone non touchée. Mardi 18h : or vers 3 770 (Trading Economics), plan toujours valable, zone non touchée. Mardi 19h : or vers 3 769 (Trading Economics), plan toujours valable, zone non touchée. Mardi 20h : or vers 3 766 (Trading Economics), plan toujours valable, zone non touchée."
+      "note": "Plan gardé à 15h Paris mardi : l'or est vers 3 771, environ 60 à 80 $ sous la zone ; le plus haut de lundi à 3 823 et le plus haut sur 24 h vers 3 813 (Wisevoter) sont restés sous 3 830. Il faut d'abord franchir 3 786–3 811 (Mitrade, LiteFinance) puis 3 825 (TradingKey). Résistance suivante 3 860–3 890 (Mitrade), 3 870 (RoboForex). Stop au-dessus du pivot 3 859, à 3 866. Objectif 1 vers 3 790, objectif 2 sur 3 760. Une clôture 1 h au-dessus de 3 862 annule le plan. Résistance 3 850 citée par VT Markets (Reuters, 8 déc.), dans la zone. Mardi 15h : résistance 3 850–3 860 (FinScans), 3 865–3 870 (RoboForex) juste au-dessus de la zone. Mardi 17h : or vers 3 777, plan toujours valable, zone non touchée. Mardi 18h : or vers 3 770 (Trading Economics), plan toujours valable, zone non touchée. Mardi 19h : or vers 3 769 (Trading Economics), plan toujours valable, zone non touchée. Mardi 20h : or vers 3 766 (Trading Economics), plan toujours valable, zone non touchée. Mardi 21h : or vers 3 762 (Trading Economics), plan toujours valable, zone non touchée."
     },
     {
       "side": "sell",
@@ -56,7 +56,7 @@
         3905
       ],
       "invalidAbove": 4020,
-      "note": "Plan gardé : l'or est vers 3 771, environ 220 $ sous la zone, très peu probable à court terme. Ancien plancher 4 000 devenu résistance, bande de Bollinger haute vers 4 015 (FinScans). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Une clôture 1 h au-dessus de 4 020 annule le plan. Mardi 17h : or vers 3 777, plan toujours valable, zone non touchée. Mardi 18h : or vers 3 770 (Trading Economics), plan toujours valable, zone non touchée. Mardi 19h : or vers 3 769 (Trading Economics), plan toujours valable, zone non touchée. Mardi 20h : or vers 3 766 (Trading Economics), plan toujours valable, zone non touchée."
+      "note": "Plan gardé : l'or est vers 3 771, environ 220 $ sous la zone, très peu probable à court terme. Ancien plancher 4 000 devenu résistance, bande de Bollinger haute vers 4 015 (FinScans). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Une clôture 1 h au-dessus de 4 020 annule le plan. Mardi 17h : or vers 3 777, plan toujours valable, zone non touchée. Mardi 18h : or vers 3 770 (Trading Economics), plan toujours valable, zone non touchée. Mardi 19h : or vers 3 769 (Trading Economics), plan toujours valable, zone non touchée. Mardi 20h : or vers 3 766 (Trading Economics), plan toujours valable, zone non touchée. Mardi 21h : or vers 3 762 (Trading Economics), plan toujours valable, zone non touchée."
     },
     {
       "side": "buy",
@@ -73,7 +73,7 @@
         3690
       ],
       "invalidBelow": 3585,
-      "note": "Plan gardé, en attente : l'or est vers 3 771, environ 160 $ au-dessus de la zone. Elle sert si le support 3 679–3 694 (Mitrade) puis 3 650 cèdent, par exemple après la Fed ou le CPI. Support 3 565–3 582 (Mitrade) et plus bas du 2 déc. vers 3 570 (FXBrokerTrust) en dessous. Entrer seulement sur un repli dans 3 600–3 612 et une bougie 1 h haussière clôturée au-dessus de 3 612. Stop sous le support 3 584, à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan. Mardi 17h : or vers 3 777, plan toujours valable, zone non touchée. Mardi 18h : or vers 3 770 (Trading Economics), plan toujours valable, zone non touchée. Mardi 19h : or vers 3 769 (Trading Economics), plan toujours valable, zone non touchée. Mardi 20h : or vers 3 766 (Trading Economics), plan toujours valable, zone non touchée."
+      "note": "Plan gardé, en attente : l'or est vers 3 771, environ 160 $ au-dessus de la zone. Elle sert si le support 3 679–3 694 (Mitrade) puis 3 650 cèdent, par exemple après la Fed ou le CPI. Support 3 565–3 582 (Mitrade) et plus bas du 2 déc. vers 3 570 (FXBrokerTrust) en dessous. Entrer seulement sur un repli dans 3 600–3 612 et une bougie 1 h haussière clôturée au-dessus de 3 612. Stop sous le support 3 584, à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan. Mardi 17h : or vers 3 777, plan toujours valable, zone non touchée. Mardi 18h : or vers 3 770 (Trading Economics), plan toujours valable, zone non touchée. Mardi 19h : or vers 3 769 (Trading Economics), plan toujours valable, zone non touchée. Mardi 20h : or vers 3 766 (Trading Economics), plan toujours valable, zone non touchée. Mardi 21h : or vers 3 762 (Trading Economics), plan toujours valable, zone non touchée."
     }
   ],
   "levels": [
@@ -311,6 +311,11 @@
       "p": 3762,
       "kind": "sup",
       "label": "Retracement 23,6 % vers 3 762 (ANC), plus bas de séance vers 3 760–3 762 (ANC, markets.com) ; puis 3 725 (38,2 %) et 3 695 (50 %)"
+    },
+    {
+      "p": 3762,
+      "kind": "sup",
+      "label": "Prix vers 3 762 mardi 21h Paris (Trading Economics, -0,5 %), au contact du retracement 23,6 % (ANC)"
     },
     {
       "p": 3760,
@@ -646,8 +651,8 @@
     }
   ],
   "noTrade": [
-    "Ne pas acheter vers 3 766 sous la résistance 3 786–3 811 : attendre un repli dans 3 700–3 712 et une clôture 1 h au-dessus de 3 715.",
-    "Ne pas vendre vers 3 766 sans signal : la vente n'est prévue que dans 3 830–3 850 avec une bougie 1 h de rejet.",
+    "Ne pas acheter vers 3 762 sous la résistance 3 786–3 811 : attendre un repli dans 3 700–3 712 et une clôture 1 h au-dessus de 3 715.",
+    "Ne pas vendre vers 3 762 sans signal : la vente n'est prévue que dans 3 830–3 850 avec une bougie 1 h de rejet.",
     "Fed mercredi 20h Paris et CPI jeudi 14h30 Paris : réduire la taille, ne pas entrer dans l'heure qui précède, attendre la clôture de chaque bougie 1 h.",
     "Risque maximum de 1 % du capital par trade, stop toujours posé dès l'entrée."
   ],
@@ -1117,6 +1122,14 @@
     {
       "title": "Kitco (Reuters) : l'or stable avant la Fed et le CPI (8 déc.)",
       "url": "http://www.kitco.com/news/off-the-wire/2026-12-08/gold-steady-ahead-fed-rate-call-us-inflation-data"
+    },
+    {
+      "title": "Trading Economics : l'or vers 3 762, -0,48 %, FedWatch 95 % (8 déc., 21h Paris)",
+      "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "Business Recorder (Reuters) : l'or en légère hausse avant la dernière décision de la Fed de l'année (8 déc.)",
+      "url": "https://www.brecorder.com/news/40452645/gold-edges-up-as-traders-brace-for-feds-final-rate-decision-of-the-year"
     }
   ]
 }
