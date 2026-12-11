@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T07:06:00Z",
-  "price": 3660,
-  "change": -0.5,
-  "priceTime": "11 déc. · 8h00 Paris (spot vers 3 648–3 666 : Trading Economics 3 666,13, -0,47 % ; FXEmpire 3 651,57 ; FXStreet 3 646,87 ; clôture de jeudi 3 682,70, -3,9 %)",
+  "updatedAt": "2026-12-11T08:06:00Z",
+  "price": 3704,
+  "change": 0.6,
+  "priceTime": "11 déc. · 9h00 Paris (spot vers 3 700–3 704 : Trading Economics 3 704,46, +0,57 % ; PANews 3 704,29 à 9h01 Paris ; plus bas de la nuit vers 3 642, ANC)",
   "bias": "sell",
-  "biasLabel": "Vendeur à court terme : l'or est passé sous 3 700 et cherche un appui vers 3 636–3 650 (résistances 3 686–3 700 puis 3 718)",
-  "summary": "L'or continue de glisser ce vendredi matin : il est vers 3 650–3 666, après une chute de 3,9 % jeudi (clôture 3 682,70) et un nouveau plus bas de la semaine sous 3 650 (FXStreet, Trading Economics). Le dollar reste près de son plus haut depuis 21 mois, vers 105,6–105,7 : la Fed a monté ses taux à 4–4,25 % et une nouvelle hausse en janvier est donnée à plus de 75 % (FXEmpire, FXStreet). Supports : 3 636 puis 3 625, 3 600 et 3 586 ; résistances 3 686–3 700 (moyenne 21 jours vers 3 696), puis 3 718 (FXStreet, Mitrade, FXEmpire). Le biais reste vendeur. L'achat vers 3 705 est annulé (clôture sous 3 685) et remplacé par une vente sur rebond vers 3 690–3 700, à condition de voir une bougie 1 h de rejet. Aucun chiffre américain important n'est prévu aujourd'hui, mais le RSI 4 h vers 34 laisse place à un petit rebond : ne pas vendre au plus bas.",
+  "biasLabel": "Vendeur à court terme, mais rebond en cours : l'or remonte tester l'ancien support 3 700 (résistances 3 696–3 715 puis 3 725–3 735 ; supports 3 640–3 650 puis 3 625)",
+  "summary": "L'or rebondit ce vendredi matin : après un plus bas vers 3 642 en Asie (ANC), il repasse au-dessus de 3 700, vers 3 704 (+0,57 %, Trading Economics, PANews). Le contexte reste défavorable : la Fed a monté ses taux et prévoit deux hausses de plus en 2027, et le dollar reste au-dessus de 105,5, près de son plus haut depuis mars 2025 (TMGM). Le prix est maintenant dans la zone de vente 3 688–3 700, sous la moyenne 20 jours vers 3 713 (ANC) : c'est le test de l'ancien support 3 700 devenu résistance. Le biais reste vendeur tant que l'or ne clôture pas une bougie 1 h au-dessus de 3 715 ; on attend une bougie 1 h de rejet avant de vendre, pas de vente à l'aveugle. Pas de chiffre américain important aujourd'hui, mais plusieurs membres de la Fed parlent cet après-midi (TMGM) : un ton ferme peut relancer la baisse.",
   "setups": [
     {
       "side": "sell",
@@ -22,7 +22,7 @@
         3612
       ],
       "invalidAbove": 3715,
-      "note": "Nouveau plan vendredi 8h Paris. Il remplace l'achat sur repli vers 3 705 : l'or a clôturé jeudi à 3 682,70 (FXBrokerTrust), sous le seuil d'annulation 3 685, sans que le signal d'achat (clôture 1 h au-dessus de 3 715) soit apparu ; le plan n'a donc pas été déclenché. Ici, on vend dans le sens du biais si l'or remonte tester l'ancien support 3 700. Stop au-dessus du pivot 3 718–3 721 (FXEmpire), à 3 724. Objectif 1 vers 3 640, juste au-dessus du support 3 625–3 640 (Mitrade) et du retracement 50 % à 3 636 (FXStreet) ; objectif 2 vers 3 612, juste au-dessus de la zone d'achat 3 600–3 612. Une clôture 1 h au-dessus de 3 715 annule le plan. Ratio gain/risque vers 2,7 sur l'objectif 2. Or vers 3 660 : environ 30 $ sous la zone."
+      "note": "Nouveau plan vendredi 8h Paris. Il remplace l'achat sur repli vers 3 705 : l'or a clôturé jeudi à 3 682,70 (FXBrokerTrust), sous le seuil d'annulation 3 685, sans que le signal d'achat (clôture 1 h au-dessus de 3 715) soit apparu ; le plan n'a donc pas été déclenché. Ici, on vend dans le sens du biais si l'or remonte tester l'ancien support 3 700. Stop au-dessus du pivot 3 718–3 721 (FXEmpire), à 3 724. Objectif 1 vers 3 640, juste au-dessus du support 3 625–3 640 (Mitrade) et du retracement 50 % à 3 636 (FXStreet) ; objectif 2 vers 3 612, juste au-dessus de la zone d'achat 3 600–3 612. Une clôture 1 h au-dessus de 3 715 annule le plan. Ratio gain/risque vers 2,7 sur l'objectif 2. Or vers 3 660 : environ 30 $ sous la zone. Vendredi 9h : l'or est remonté vers 3 700–3 704 (Trading Economics, PANews), dans le haut de la zone et un peu au-dessus, sans clôture 1 h au-dessus de 3 715 : plan toujours valable. Attendre la bougie 1 h de rejet ; moyenne 20 jours vers 3 713 (ANC) juste sous l'invalidation, résistance 3 725–3 735 (ANC) sous le stop."
     },
     {
       "side": "sell",
@@ -39,7 +39,7 @@
         3740
       ],
       "invalidAbove": 3850,
-      "note": "Nouveau plan jeudi 8h Paris. Il remplace la vente vers 3 840 : la zone 3 830–3 850 a été touchée mercredi soir (plus haut 3 853,98, FXBrokerTrust), le stop 3 866 n'a pas été atteint et l'or est retombé vers 3 760–3 775 : les deux objectifs (3 790 et 3 760) sont atteints. Ici, le stop est au-dessus du plus haut de trois semaines 3 853,98, à 3 858. Objectif 1 vers 3 770, objectif 2 sur 3 740, au contact de la ligne de tendance 3 735–3 750 (Mitrade). Une clôture 1 h au-dessus de 3 850 annule le plan. Attendre le CPI de 14h30 Paris avant toute entrée. Jeudi 9h : or vers 3 767 (Trading Economics), zone non touchée, plan toujours valable ; résistances 3 800 puis 3 854–3 870 (Mitrade), 3 856 (FXEmpire) au-dessus du stop. Jeudi 10h : or vers 3 769 (Trading Economics), zone non touchée, plan toujours valable ; au-dessus de 3 856 en clôture, FXEmpire vise 3 923. Jeudi 11h : or vers 3 765 (Trading Economics), zone non touchée, plan toujours valable ; résistance 3 823,79 (FX Leaders) dans la zone, puis 3 892. Jeudi 12h : or vers 3 777 (Trading Economics), zone non touchée, plan toujours valable ; résistances 3 800 puis 3 835 (Myfxbook) autour de la zone. Jeudi 13h : or vers 3 781 (Trading Economics), zone non touchée, plan toujours valable ; contrat à terme sous 3 800 (Upstox). Jeudi 14h : or vers 3 779 (Trading Economics), zone non touchée, plan toujours valable ; R1 3 827,15 (FXBrokerTrust) juste au-dessus de la zone ; CPI à 14h30 Paris. Jeudi 15h : CPI conforme, or vers 3 782 (Trading Economics), zone non touchée, plan toujours valable ; résistance 3 823,79 (FX Leaders) dans la zone, l'or devrait rester dessous avec une inflation de fond à 0,2 %. Jeudi 16h : juste avant le CPI, l'or a frôlé 3 804,65 (FXEmpire) sans entrer dans la zone, puis il est retombé vers 3 768 (Trading Economics) : pas de signal, plan toujours valable. Jeudi 17h : or vers 3 745 (Trading Economics, FXEmpire), environ 60 $ sous la zone, non touchée : plan toujours valable, dans le sens du biais vendeur ; pivot 3 798,51 (FXEmpire) juste sous la zone. Jeudi 18h : or vers 3 735 (Trading Economics), environ 70 $ sous la zone, non touchée : plan toujours valable, dans le sens du biais ; résistance 3 856 (Kitco) au-dessus du stop. Jeudi 19h : or vers 3 725 (Trading Economics), environ 80 $ sous la zone, non touchée : plan toujours valable, dans le sens du biais ; résistance 3 780–3 800 (FXEmpire) juste sous la zone. Jeudi 20h : or vers 3 712 (Trading Economics, FXEmpire), environ 95 $ sous la zone, non touchée : plan toujours valable, dans le sens du biais ; résistance 3 800 (FXStreet) au bas de la zone. Jeudi 21h : or vers 3 698 (Trading Economics), environ 105 $ sous la zone, non touchée : plan toujours valable, dans le sens du biais. Vendredi 8h : or vers 3 650–3 666 (Trading Economics, FXEmpire), environ 150 $ sous la zone, non touchée : plan toujours valable, dans le sens du biais ; résistance 3 800–3 820 (Mitrade) toujours sur la zone, ancienne ligne de tendance vers 3 789 (FXStreet) juste en dessous."
+      "note": "Nouveau plan jeudi 8h Paris. Il remplace la vente vers 3 840 : la zone 3 830–3 850 a été touchée mercredi soir (plus haut 3 853,98, FXBrokerTrust), le stop 3 866 n'a pas été atteint et l'or est retombé vers 3 760–3 775 : les deux objectifs (3 790 et 3 760) sont atteints. Ici, le stop est au-dessus du plus haut de trois semaines 3 853,98, à 3 858. Objectif 1 vers 3 770, objectif 2 sur 3 740, au contact de la ligne de tendance 3 735–3 750 (Mitrade). Une clôture 1 h au-dessus de 3 850 annule le plan. Attendre le CPI de 14h30 Paris avant toute entrée. Jeudi 9h : or vers 3 767 (Trading Economics), zone non touchée, plan toujours valable ; résistances 3 800 puis 3 854–3 870 (Mitrade), 3 856 (FXEmpire) au-dessus du stop. Jeudi 10h : or vers 3 769 (Trading Economics), zone non touchée, plan toujours valable ; au-dessus de 3 856 en clôture, FXEmpire vise 3 923. Jeudi 11h : or vers 3 765 (Trading Economics), zone non touchée, plan toujours valable ; résistance 3 823,79 (FX Leaders) dans la zone, puis 3 892. Jeudi 12h : or vers 3 777 (Trading Economics), zone non touchée, plan toujours valable ; résistances 3 800 puis 3 835 (Myfxbook) autour de la zone. Jeudi 13h : or vers 3 781 (Trading Economics), zone non touchée, plan toujours valable ; contrat à terme sous 3 800 (Upstox). Jeudi 14h : or vers 3 779 (Trading Economics), zone non touchée, plan toujours valable ; R1 3 827,15 (FXBrokerTrust) juste au-dessus de la zone ; CPI à 14h30 Paris. Jeudi 15h : CPI conforme, or vers 3 782 (Trading Economics), zone non touchée, plan toujours valable ; résistance 3 823,79 (FX Leaders) dans la zone, l'or devrait rester dessous avec une inflation de fond à 0,2 %. Jeudi 16h : juste avant le CPI, l'or a frôlé 3 804,65 (FXEmpire) sans entrer dans la zone, puis il est retombé vers 3 768 (Trading Economics) : pas de signal, plan toujours valable. Jeudi 17h : or vers 3 745 (Trading Economics, FXEmpire), environ 60 $ sous la zone, non touchée : plan toujours valable, dans le sens du biais vendeur ; pivot 3 798,51 (FXEmpire) juste sous la zone. Jeudi 18h : or vers 3 735 (Trading Economics), environ 70 $ sous la zone, non touchée : plan toujours valable, dans le sens du biais ; résistance 3 856 (Kitco) au-dessus du stop. Jeudi 19h : or vers 3 725 (Trading Economics), environ 80 $ sous la zone, non touchée : plan toujours valable, dans le sens du biais ; résistance 3 780–3 800 (FXEmpire) juste sous la zone. Jeudi 20h : or vers 3 712 (Trading Economics, FXEmpire), environ 95 $ sous la zone, non touchée : plan toujours valable, dans le sens du biais ; résistance 3 800 (FXStreet) au bas de la zone. Jeudi 21h : or vers 3 698 (Trading Economics), environ 105 $ sous la zone, non touchée : plan toujours valable, dans le sens du biais. Vendredi 8h : or vers 3 650–3 666 (Trading Economics, FXEmpire), environ 150 $ sous la zone, non touchée : plan toujours valable, dans le sens du biais ; résistance 3 800–3 820 (Mitrade) toujours sur la zone, ancienne ligne de tendance vers 3 789 (FXStreet) juste en dessous. Vendredi 9h : or vers 3 704 (Trading Economics), environ 100 $ sous la zone, non touchée : plan toujours valable."
     },
     {
       "side": "sell",
@@ -56,7 +56,7 @@
         3905
       ],
       "invalidAbove": 4020,
-      "note": "Plan gardé : l'or est vers 3 771, environ 220 $ sous la zone, très peu probable à court terme. Ancien plancher 4 000 devenu résistance, bande de Bollinger haute vers 4 015 (FinScans). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Une clôture 1 h au-dessus de 4 020 annule le plan. Mardi 17h : or vers 3 777, plan toujours valable, zone non touchée. Mardi 18h : or vers 3 770 (Trading Economics), plan toujours valable, zone non touchée. Mardi 19h : or vers 3 769 (Trading Economics), plan toujours valable, zone non touchée. Mardi 20h : or vers 3 766 (Trading Economics), plan toujours valable, zone non touchée. Mardi 21h : or vers 3 762 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 8h : or vers 3 754 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 9h : or vers 3 765 (Trading Economics), plan toujours valable, zone non touchée ; 4 000 reste la résistance clé (FXEmpire). Mercredi 10h : or vers 3 778 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 11h : or vers 3 783 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 12h : or vers 3 780 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 13h : or vers 3 777 (Trading Economics), plan toujours valable, zone non touchée ; moyenne 50 jours vers 3 973 sous la zone (TradingNews). Mercredi 14h : or vers 3 778 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 15h : or vers 3 780 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 16h : or vers 3 793 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 17h : or vers 3 790 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 18h : or vers 3 792 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 19h : or vers 3 782 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 20h : or vers 3 785 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 21h : or vers 3 725 après la Fed, zone non touchée, plan toujours valable. Jeudi 8h : plus haut de la nuit 3 853,98 (FXBrokerTrust), environ 140 $ sous la zone : plan toujours valable, zone non touchée. Des analystes voient une consolidation puis 4 000 (FXBrokerTrust). Jeudi 9h : or vers 3 767 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 10h : or vers 3 769 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 11h : or vers 3 765 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 12h : or vers 3 777 (Trading Economics), zone non touchée, plan toujours valable ; FXEmpire place la barrière principale dans 3 900–4 000. Jeudi 13h : or vers 3 781 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 14h : or vers 3 779 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 15h : CPI conforme, or vers 3 782 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 16h : or vers 3 768 (Trading Economics), zone non touchée, plan toujours valable ; moyenne 50 jours vers 3 926 (TalkMarkets) sous la zone. Jeudi 17h : or vers 3 745 (Trading Economics), zone non touchée, plan toujours valable ; moyenne exponentielle 50 jours vers 3 924 (FXEmpire) sous la zone. Jeudi 18h : or vers 3 735 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 19h : or vers 3 725 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 20h : or vers 3 712 (Trading Economics, FXEmpire), zone non touchée, plan toujours valable ; moyenne 50 jours 3 925 (FXStreet) sous la zone. Jeudi 21h : or vers 3 698 (Trading Economics), zone non touchée, plan toujours valable. Vendredi 8h : or vers 3 660, zone non touchée, plan toujours valable ; moyenne 50 jours 3 914,74 (FXStreet) sous la zone."
+      "note": "Plan gardé : l'or est vers 3 771, environ 220 $ sous la zone, très peu probable à court terme. Ancien plancher 4 000 devenu résistance, bande de Bollinger haute vers 4 015 (FinScans). Stop au-dessus de la ligne de tendance 4 022, à 4 025. Une clôture 1 h au-dessus de 4 020 annule le plan. Mardi 17h : or vers 3 777, plan toujours valable, zone non touchée. Mardi 18h : or vers 3 770 (Trading Economics), plan toujours valable, zone non touchée. Mardi 19h : or vers 3 769 (Trading Economics), plan toujours valable, zone non touchée. Mardi 20h : or vers 3 766 (Trading Economics), plan toujours valable, zone non touchée. Mardi 21h : or vers 3 762 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 8h : or vers 3 754 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 9h : or vers 3 765 (Trading Economics), plan toujours valable, zone non touchée ; 4 000 reste la résistance clé (FXEmpire). Mercredi 10h : or vers 3 778 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 11h : or vers 3 783 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 12h : or vers 3 780 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 13h : or vers 3 777 (Trading Economics), plan toujours valable, zone non touchée ; moyenne 50 jours vers 3 973 sous la zone (TradingNews). Mercredi 14h : or vers 3 778 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 15h : or vers 3 780 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 16h : or vers 3 793 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 17h : or vers 3 790 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 18h : or vers 3 792 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 19h : or vers 3 782 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 20h : or vers 3 785 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 21h : or vers 3 725 après la Fed, zone non touchée, plan toujours valable. Jeudi 8h : plus haut de la nuit 3 853,98 (FXBrokerTrust), environ 140 $ sous la zone : plan toujours valable, zone non touchée. Des analystes voient une consolidation puis 4 000 (FXBrokerTrust). Jeudi 9h : or vers 3 767 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 10h : or vers 3 769 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 11h : or vers 3 765 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 12h : or vers 3 777 (Trading Economics), zone non touchée, plan toujours valable ; FXEmpire place la barrière principale dans 3 900–4 000. Jeudi 13h : or vers 3 781 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 14h : or vers 3 779 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 15h : CPI conforme, or vers 3 782 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 16h : or vers 3 768 (Trading Economics), zone non touchée, plan toujours valable ; moyenne 50 jours vers 3 926 (TalkMarkets) sous la zone. Jeudi 17h : or vers 3 745 (Trading Economics), zone non touchée, plan toujours valable ; moyenne exponentielle 50 jours vers 3 924 (FXEmpire) sous la zone. Jeudi 18h : or vers 3 735 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 19h : or vers 3 725 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 20h : or vers 3 712 (Trading Economics, FXEmpire), zone non touchée, plan toujours valable ; moyenne 50 jours 3 925 (FXStreet) sous la zone. Jeudi 21h : or vers 3 698 (Trading Economics), zone non touchée, plan toujours valable. Vendredi 8h : or vers 3 660, zone non touchée, plan toujours valable ; moyenne 50 jours 3 914,74 (FXStreet) sous la zone. Vendredi 9h : or vers 3 704, zone non touchée, plan toujours valable ; moyenne 50 jours vers 3 939 (ANC) sous la zone."
     },
     {
       "side": "buy",
@@ -73,7 +73,7 @@
         3690
       ],
       "invalidBelow": 3585,
-      "note": "Plan gardé, en attente : l'or est vers 3 771, environ 160 $ au-dessus de la zone. Elle sert si le support 3 679–3 694 (Mitrade) puis 3 650 cèdent, par exemple après la Fed ou le CPI. Support 3 565–3 582 (Mitrade) et plus bas du 2 déc. vers 3 570 (FXBrokerTrust) en dessous. Entrer seulement sur un repli dans 3 600–3 612 et une bougie 1 h haussière clôturée au-dessus de 3 612. Stop sous le support 3 584, à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan. Mardi 17h : or vers 3 777, plan toujours valable, zone non touchée. Mardi 18h : or vers 3 770 (Trading Economics), plan toujours valable, zone non touchée. Mardi 19h : or vers 3 769 (Trading Economics), plan toujours valable, zone non touchée. Mardi 20h : or vers 3 766 (Trading Economics), plan toujours valable, zone non touchée. Mardi 21h : or vers 3 762 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 8h : or vers 3 754 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 9h : or vers 3 765 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 10h : or vers 3 778 (Trading Economics), plan toujours valable, zone non touchée ; retracement 23,6 % vers 3 601 (Tradingpedia) dans la zone. Mercredi 11h : or vers 3 783 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 12h : or vers 3 780 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 13h : or vers 3 777 (Trading Economics), plan toujours valable, zone non touchée ; support 3 650 (TradingNews) au-dessus de la zone. Mercredi 14h : or vers 3 778 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 15h : or vers 3 780 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 16h : or vers 3 793 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 17h : or vers 3 790 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 18h : or vers 3 792 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 19h : or vers 3 782 (Trading Economics), zone non touchée, plan toujours valable; seuil 3 600 (TMGM) dans la zone. Mercredi 20h : or vers 3 785 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 21h : or vers 3 725 après la Fed, environ 115 $ au-dessus de la zone : plan toujours valable ; une cassure de 3 700 après le CPI rapprocherait le prix de la zone (TradingNews : 3 630 puis 3 600 dans le scénario baissier). Jeudi 8h : plus bas de la nuit vers 3 717, or vers 3 775, environ 165 $ au-dessus de la zone : plan toujours valable, zone non touchée ; support 3 565–3 582 (Mitrade) sous la zone. Jeudi 9h : or vers 3 767 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 10h : or vers 3 769 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 11h : or vers 3 765 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 12h : or vers 3 777 (Trading Economics), zone non touchée, plan toujours valable ; 3 615 est un objectif baissier de FXStreet si 3 704 cède. Jeudi 13h : or vers 3 781 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 14h : or vers 3 779 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 15h : CPI conforme, or vers 3 782 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 16h : or vers 3 768 (Trading Economics), zone non touchée, plan toujours valable ; seuil 3 600 (TalkMarkets) dans la zone. Jeudi 17h : or vers 3 745 (Trading Economics), environ 135 $ au-dessus de la zone, non touchée : plan toujours valable ; plus bas hebdomadaire 3 586 (FXEmpire) sous la zone. Jeudi 18h : or vers 3 735 (Trading Economics), environ 125 $ au-dessus de la zone, non touchée : plan toujours valable. Jeudi 19h : or vers 3 725 (Trading Economics), environ 115 $ au-dessus de la zone, non touchée : plan toujours valable ; support 3 630–3 650 (FXEmpire) au-dessus de la zone, 3 550 visé sous 3 630. Jeudi 20h : or vers 3 712 (Trading Economics, FXEmpire), environ 100 $ au-dessus de la zone, non touchée : plan toujours valable ; seuil 3 600 (FXStreet) dans la zone, plus bas du 2 déc. 3 570 sous le stop. Jeudi 21h : or vers 3 698 (Trading Economics, TokenPost), environ 90 $ au-dessus de la zone, non touchée : plan toujours valable ; sellers visent 3 700 puis 3 600 (FinScans). Vendredi 8h : or vers 3 650–3 666, plus bas de la semaine juste sous 3 650 (FXStreet), environ 40 à 50 $ au-dessus de la zone, non touchée : plan toujours valable. Supports 3 636 (retracement 50 %) au-dessus de la zone, 3 586 (61,8 %, FXStreet) juste sous l'invalidation, 3 570 (FXEmpire) sous le stop. Le biais est vendeur : ce plan va contre la tendance, attendre la bougie 1 h haussière et rester petit."
+      "note": "Plan gardé, en attente : l'or est vers 3 771, environ 160 $ au-dessus de la zone. Elle sert si le support 3 679–3 694 (Mitrade) puis 3 650 cèdent, par exemple après la Fed ou le CPI. Support 3 565–3 582 (Mitrade) et plus bas du 2 déc. vers 3 570 (FXBrokerTrust) en dessous. Entrer seulement sur un repli dans 3 600–3 612 et une bougie 1 h haussière clôturée au-dessus de 3 612. Stop sous le support 3 584, à 3 578. Objectif 1 vers 3 650, objectif 2 vers 3 690. Une clôture 1 h sous 3 585 annule le plan. Mardi 17h : or vers 3 777, plan toujours valable, zone non touchée. Mardi 18h : or vers 3 770 (Trading Economics), plan toujours valable, zone non touchée. Mardi 19h : or vers 3 769 (Trading Economics), plan toujours valable, zone non touchée. Mardi 20h : or vers 3 766 (Trading Economics), plan toujours valable, zone non touchée. Mardi 21h : or vers 3 762 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 8h : or vers 3 754 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 9h : or vers 3 765 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 10h : or vers 3 778 (Trading Economics), plan toujours valable, zone non touchée ; retracement 23,6 % vers 3 601 (Tradingpedia) dans la zone. Mercredi 11h : or vers 3 783 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 12h : or vers 3 780 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 13h : or vers 3 777 (Trading Economics), plan toujours valable, zone non touchée ; support 3 650 (TradingNews) au-dessus de la zone. Mercredi 14h : or vers 3 778 (Trading Economics), plan toujours valable, zone non touchée. Mercredi 15h : or vers 3 780 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 16h : or vers 3 793 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 17h : or vers 3 790 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 18h : or vers 3 792 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 19h : or vers 3 782 (Trading Economics), zone non touchée, plan toujours valable; seuil 3 600 (TMGM) dans la zone. Mercredi 20h : or vers 3 785 (Trading Economics), zone non touchée, plan toujours valable. Mercredi 21h : or vers 3 725 après la Fed, environ 115 $ au-dessus de la zone : plan toujours valable ; une cassure de 3 700 après le CPI rapprocherait le prix de la zone (TradingNews : 3 630 puis 3 600 dans le scénario baissier). Jeudi 8h : plus bas de la nuit vers 3 717, or vers 3 775, environ 165 $ au-dessus de la zone : plan toujours valable, zone non touchée ; support 3 565–3 582 (Mitrade) sous la zone. Jeudi 9h : or vers 3 767 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 10h : or vers 3 769 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 11h : or vers 3 765 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 12h : or vers 3 777 (Trading Economics), zone non touchée, plan toujours valable ; 3 615 est un objectif baissier de FXStreet si 3 704 cède. Jeudi 13h : or vers 3 781 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 14h : or vers 3 779 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 15h : CPI conforme, or vers 3 782 (Trading Economics), zone non touchée, plan toujours valable. Jeudi 16h : or vers 3 768 (Trading Economics), zone non touchée, plan toujours valable ; seuil 3 600 (TalkMarkets) dans la zone. Jeudi 17h : or vers 3 745 (Trading Economics), environ 135 $ au-dessus de la zone, non touchée : plan toujours valable ; plus bas hebdomadaire 3 586 (FXEmpire) sous la zone. Jeudi 18h : or vers 3 735 (Trading Economics), environ 125 $ au-dessus de la zone, non touchée : plan toujours valable. Jeudi 19h : or vers 3 725 (Trading Economics), environ 115 $ au-dessus de la zone, non touchée : plan toujours valable ; support 3 630–3 650 (FXEmpire) au-dessus de la zone, 3 550 visé sous 3 630. Jeudi 20h : or vers 3 712 (Trading Economics, FXEmpire), environ 100 $ au-dessus de la zone, non touchée : plan toujours valable ; seuil 3 600 (FXStreet) dans la zone, plus bas du 2 déc. 3 570 sous le stop. Jeudi 21h : or vers 3 698 (Trading Economics, TokenPost), environ 90 $ au-dessus de la zone, non touchée : plan toujours valable ; sellers visent 3 700 puis 3 600 (FinScans). Vendredi 8h : or vers 3 650–3 666, plus bas de la semaine juste sous 3 650 (FXStreet), environ 40 à 50 $ au-dessus de la zone, non touchée : plan toujours valable. Supports 3 636 (retracement 50 %) au-dessus de la zone, 3 586 (61,8 %, FXStreet) juste sous l'invalidation, 3 570 (FXEmpire) sous le stop. Le biais est vendeur : ce plan va contre la tendance, attendre la bougie 1 h haussière et rester petit. Vendredi 9h : or remonté vers 3 704 (Trading Economics), environ 90 $ au-dessus de la zone, non touchée : plan toujours valable ; extension 127,2 % vers 3 588 (ANC) juste au-dessus de l'invalidation."
     }
   ],
   "levels": [
@@ -831,6 +831,11 @@
       "p": 3425,
       "kind": "sup",
       "label": "Plus bas de swing 3 424–3 425 : cible baissière de FXStreet (11 déc.)"
+    },
+    {
+      "p": 3704,
+      "kind": "sup",
+      "label": "Prix vers 3 704 vendredi 9h Paris (Trading Economics +0,57 %, PANews 3 704,29) ; résistances 3 696 (23,6 %), 3 713 (moyenne 20 jours), 3 725–3 735 (38,2 %) et 3 756 (50 %) ; supports 3 640–3 650 et 3 625 (ANC)"
     }
   ],
   "factors": [
@@ -906,9 +911,10 @@
     }
   ],
   "noTrade": [
-    "Ne pas vendre la baisse vers 3 650 en plein mouvement : RSI 4 h vers 34, attendre un rebond vers 3 688–3 700 et une bougie 1 h de rejet.",
+    "Ne pas vendre dès l'entrée dans 3 688–3 700 : attendre une bougie 1 h de rejet, le rebond peut encore pousser vers 3 713.",
     "Ne pas vendre au-dessus de 3 715 : la vente sur rebond est alors annulée.",
-    "Ne pas acheter avant 3 600–3 612 et sans bougie 1 h haussière : la tendance reste baissière.",
+    "Ne pas acheter le rebond actuel : la tendance reste baissière sous 3 715–3 735 ; achat seulement vers 3 600–3 612 avec bougie 1 h haussière.",
+    "Prudence cet après-midi : discours de membres de la Fed, mouvements brusques possibles.",
     "Risque maximum de 1 % du capital par trade, stop toujours posé dès l'entrée."
   ],
   "calendar": [
@@ -1022,6 +1028,22 @@
   ],
   "sources": [
     {
+      "title": "PANews : l'or au comptant repasse au-dessus de 3 700 $, 3 704,29 (+0,57 %) (11 déc., 9h01 Paris)",
+      "url": "https://panews.io/articles/01a2641e-a890-70e2-87e5-e892150af44b"
+    },
+    {
+      "title": "Trading Economics : or 3 704,46 $ (+0,57 %), toujours vers une baisse hebdomadaire après la Fed (11 déc.)",
+      "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "ANC : analyse or 11 déc., plus bas testés ; supports 3 640–3 650 et 3 625, résistances 3 696, 3 725–3 735 et 3 756 (11 déc., 7h59 Paris)",
+      "url": "https://ancstockinvestments.com/blog/2026/12/11/gold-eurusd-bitcoin-analysis-today-11-december-2026-daily-market-outlook/"
+    },
+    {
+      "title": "TMGM : le dollar se stabilise près d'un plus haut de 21 mois, discours de la Fed attendus (11 déc.)",
+      "url": "https://www.tmgm.com/en/analysis/market-news/article/forex-today-us-dollar-stabilizes-near-21-month-high-markets-await-comments-from-fed-officials-202612110723"
+    },
+    {
       "title": "FXEmpire : l'or perd 3 718 $, les paris de hausse de taux l'emportent sur les achats chinois ; 3 648 $ à 3h44 Paris, pivot 3 718, supports 3 570 puis 3 502, résistances 3 718 et 3 833 (11 déc., 7h15 Paris)",
       "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-gold-loses-3718-as-hike-bets-beat-china-buying-1651494"
     },
@@ -1032,10 +1054,6 @@
     {
       "title": "FXStreet : l'or pourrait retester 3 425 $ ; 3 646,87, moyenne 21 jours 3 696,27, RSI 41 (11 déc., 5h28 Paris)",
       "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-could-retest-swing-lows-at-3-425-in-the-near-term-202612110428"
-    },
-    {
-      "title": "Trading Economics : l'or vers une baisse hebdomadaire après une Fed ferme, 3 666,13 $ (-0,47 %) (11 déc.)",
-      "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
       "title": "Mitrade : l'or casse sa ligne de tendance après un CPI tenace ; 3 673, résistance 3 690–3 700, supports 3 625–3 640 et 3 565–3 582 (11 déc.)",
@@ -1054,16 +1072,8 @@
       "url": "https://www.fxstreet.com/news/gold-plunges-as-hawkish-fed-propels-us-dollar-higher-202612101852"
     },
     {
-      "title": "Trading Economics : l'or perd près de 3 % sous le poids des perspectives de taux, 3 717 $, dollar 105,52 (10 déc., 20h Paris)",
-      "url": "https://tradingeconomics.com/commodity/gold"
-    },
-    {
       "title": "FXEmpire : prévisions or, 3 706,01 (-3,07 %) à 20h04 Paris, support 3 661,80, résistance 3 742,65 (10 déc.)",
       "url": "https://www.fxempire.com/forecasts/gold"
-    },
-    {
-      "title": "Trading Economics : l'or perd près de 3 % sous le poids des perspectives de taux, 3 722–3 728 $ (-2,7 à -2,8 %), dollar 105,48 (10 déc., 19h Paris)",
-      "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
       "title": "FXEmpire : l'or chute de 2,5 % et le dollar teste ses plus hauts de l'année ; supports 3 630–3 650, résistance 3 780–3 800 (10 déc., 18h46 Paris)",
@@ -1082,20 +1092,12 @@
       "url": "https://www.actionforex.com/economic-calendar/663156-summary-12-7-12-11-2/"
     },
     {
-      "title": "Trading Economics : l'or recule sous le poids des perspectives de taux, 3 727–3 736 $ (-2,6 %), dollar 105,35 (10 déc., 18h Paris)",
-      "url": "https://tradingeconomics.com/commodity/gold"
-    },
-    {
       "title": "TokenPost : l'or perd plus de 100 $ en séance, sous 3 740 $ (-2,45 %) à 17h25 Paris (10 déc.)",
       "url": "https://www.tokenpost.com/news/investing/72289"
     },
     {
       "title": "Kitco : l'or repasse sous 3 800 $, supports 3 752 puis 3 680, résistances 3 856 puis 3 923 (10 déc.)",
       "url": "https://www.kitco.com/news/article/2026-12-10/gold-falls-below-3800-silver-tumbles-fed-signals-more-rate-hikes-kitco-am"
-    },
-    {
-      "title": "Trading Economics : l'or perd près de 2 % sous le poids des taux, 3 740–3 754 $ (-2,0 à -2,4 %), dollar 105,51 (10 déc., 17h Paris)",
-      "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
       "title": "FXEmpire : prévisions or, 3 746,39 (-2,02 %) à 17h05 Paris, S1 3 742,65, pivot 3 798,51 (10 déc.)",
@@ -1114,10 +1116,6 @@
       "url": "https://www.briskmarkets.com/blog/xauusd-levels-today-golds-comeback-faces-the-3750-test/"
     },
     {
-      "title": "Trading Economics : l'or vers 3 765–3 770 $ (-1,6 à -1,75 %) après le CPI, dollar 105,39 (10 déc., 16h Paris)",
-      "url": "https://tradingeconomics.com/commodity/gold"
-    },
-    {
       "title": "FXEmpire : CPI de novembre -0,1 %, l'or baisse et le dollar monte ; 3 804,65 avant, 3 772,63 après, rendement 10 ans 4,967 % (10 déc.)",
       "url": "https://www.fxempire.com/forecasts/article/november-cpi-falls-0-1-as-core-inflation-cools-gold-drops-and-dollar-rises-1651252"
     },
@@ -1130,10 +1128,6 @@
       "url": "https://www.fxbrokertrust.com/insights/us-november-cpi-meets-forecasts-dollar-firms-as-metals-retreat"
     },
     {
-      "title": "Trading Economics : l'or vers 3 776–3 781 $ (-1,34 à -1,45 %), en repli de son plus haut de trois semaines, dollar 104,88 (10 déc., 14h Paris)",
-      "url": "https://tradingeconomics.com/commodity/gold"
-    },
-    {
       "title": "FXBrokerTrust : l'or tient au-dessus du pivot 3 752 avant le CPI, pivot 3 781,84, R1 3 827,15, S1 3 746,97 (10 déc.)",
       "url": "https://www.fxbrokertrust.com/insights/gold-holds-above-3752-pivot-as-markets-eye-us-cpi-and-rate-path"
     },
@@ -1142,16 +1136,8 @@
       "url": "https://www.aol.com/articles/gold-price-today-gold-falls-110923000.html"
     },
     {
-      "title": "Trading Economics : l'or vers 3 781 $ (-1,32 %), en repli de son plus haut de trois semaines, dollar 104,79 (10 déc., 13h Paris)",
-      "url": "https://tradingeconomics.com/commodity/gold"
-    },
-    {
       "title": "Upstox : suivi de l'or du 10 déc., contrat à terme Comex sous 3 800 $, plus bas 3 742,40 après la Fed, CPI à 14h30 Paris",
       "url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-10-mcx-gold-mcx-silver-in-focus-after-us-fed-rate-hike-comex-gold-silver-drops-check-jewellery-stocks-today/liveblog-204781/"
-    },
-    {
-      "title": "Trading Economics : l'or vers 3 777 $ (-1,44 %), en repli de son plus haut de trois semaines, dollar 104,75 (10 déc., 12h Paris)",
-      "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
       "title": "FXEmpire : la hausse de la Fed peut freiner le rebond de l'or avant le CPI, or vers 3 768, S1 3 742,65, résistance 3 900–4 000 (10 déc.)",
@@ -1166,24 +1152,12 @@
       "url": "https://www.myfxbook.com/community/general/gold-xauusd--thursday-/3395992,1"
     },
     {
-      "title": "Trading Economics : l'or vers 3 765 $ (-1,75 %) après la Fed, dollar 104,80, CPI attendu (10 déc., 11h Paris)",
-      "url": "https://tradingeconomics.com/commodity/gold"
-    },
-    {
       "title": "FX Leaders : l'or tient 3 755 avant le CPI, supports 3 755 / 3 688, résistances 3 824 / 3 892, RSI 1 h vers 49 (10 déc.)",
       "url": "https://www.fxleaders.com/news/2026/12/10/gold-price-forecast-xau-usd-holds-3755-as-core-cpi-tests-the-feds-dots/"
     },
     {
       "title": "LiteFinance : analyse court terme du 10 déc., or sur le support 3 762–3 753, objectifs 3 803 et 3 854",
       "url": "https://www.litefinance.org/blog/analysts-opinions/short-term-analysis-for-oil-gold-and-eurusd-for-10122026/"
-    },
-    {
-      "title": "Trading Economics : l'or vers 3 769 $ (-1,64 %) en repli de son plus haut de trois semaines, dollar 104,92 (10 déc., 10h Paris)",
-      "url": "https://tradingeconomics.com/commodity/gold"
-    },
-    {
-      "title": "Trading Economics : l'or recule vers 3 750–3 767 $ après la hausse de la Fed, dollar 104,78 (10 déc., 9h Paris)",
-      "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
       "title": "FXEmpire : l'or tient 3 752 alors que la Fed annonce des hausses en 2027, résistance 3 856, objectifs 3 923 / 3 680 (10 déc.)",
@@ -1214,16 +1188,8 @@
       "url": "https://www.goodreturns.in/news/gold-silver-rates-today-live-10-12-2026-fed-rate-hike-silver-mcx-gold-price-24k-22k-18k-gold-rates-1552707.html"
     },
     {
-      "title": "Trading Economics : l'or recule vers 3 750–3 785 $ jeudi, dollar 104,62 (10 déc.)",
-      "url": "https://tradingeconomics.com/commodity/gold"
-    },
-    {
       "title": "Continuum Economics : avant-première du CPI de novembre, 3,9 % sur un an, inflation de fond 3,0 %",
       "url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
-    },
-    {
-      "title": "Trading Economics : l'or vers 3 785 $ (+0,68 %), dollar 104,95, FedWatch 95 % (9 déc., 20h Paris)",
-      "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
       "title": "Yahoo Finance : direct Fed du 9 déc., hausse attendue vers 4–4,25 %, Banque du Canada à 2,75 %, or à terme 3 810 $",
@@ -1234,20 +1200,12 @@
       "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
     },
     {
-      "title": "Trading Economics : l'or vers 3 782 $ (+0,6 %), dollar 104,72, rendement 4,98 % (9 déc., 19h Paris)",
-      "url": "https://tradingeconomics.com/commodity/gold"
-    },
-    {
       "title": "TMGM : l'or progresse avant la Fed, résistance 3 800, supports 3 704 / 3 600, RSI 49, scénario ING pour 2027 (9 déc.)",
       "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/gold-gains-ground-ahead-of-fed-rate-decision-2027-outlook-in-focus-202612091114"
     },
     {
       "title": "IBTimes : l'or à 3 781 $ avant la hausse de la Fed, FedWatch 94–95 %, rendement 4,97 % (9 déc.)",
       "url": "https://www.ibtimes.com.au/gold-prices-fed-rate-decision-treasury-yields-dollar-1880145"
-    },
-    {
-      "title": "Trading Economics : l'or vers 3 788–3 792 $ (+0,75 à +0,86 %), dollar 104,68, rendement 4,97 % (9 déc., 18h Paris)",
-      "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
       "title": "The Library : l'or remonte vers 3 800 $ avant la Fed, FedWatch 95 %, Kitco 3 780,40 (9 déc.)",
@@ -1686,16 +1644,8 @@
       "url": "https://en.sedaily.com/world/2026/12/10/us-fed-raises-benchmark-rate-025-point-to-400-425-percent"
     },
     {
-      "title": "Trading Economics : l'or baisse après la décision de la Fed (9 déc.)",
-      "url": "https://tradingeconomics.com/commodity/gold/news/596022"
-    },
-    {
       "title": "TradingNews : or à 3 788 le jour de la Fed, niveaux 3 700–3 870 (9 déc.)",
       "url": "https://www.tradingnews.com/news/gold-xau-usd-holds-3788-on-fomc-day-close-above-3800-opens-3870-upside-usd-target"
-    },
-    {
-      "title": "Trading Economics : l'or vers 3 780 après le CPI de novembre (10 déc.)",
-      "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
       "title": "Upstox : suivi de l'or le 10 déc., CPI américain conforme",
