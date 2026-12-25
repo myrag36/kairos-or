@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T19:05:00Z",
+  "updatedAt": "2026-12-25T20:05:00Z",
   "price": 3637,
   "change": 0.31,
-  "priceTime": "25 déc. · 20h00 Paris (Noël, marché américain fermé, spot figé vers 3 636–3 639 : Kitco 3 636,10, +0,31 %, plage du jour 3 635,80–3 637,80 ; Trading Economics 3 638,64, +0,39 % à la clôture de jeudi)",
+  "priceTime": "25 déc. · 21h00 Paris (Noël, marché américain fermé, spot figé vers 3 636–3 639 : Kitco 3 636,10, +0,31 %, plage du jour 3 635,80–3 637,80 ; Trading Economics 3 638,64, +0,39 % à la clôture de jeudi)",
   "bias": "sell",
   "biasLabel": "Vendeur à court terme (vente sur rebond) : jour de Noël, l'or reste figé vers 3 637 (Kitco 3 636,10, +0,31 % ; Trading Economics 3 638,64, +0,39 %) après un plus haut du jour à 3 663,30 (Kitco), sous la moyenne 200 heures vers 3 656 (investingLive), sous la moyenne 21 jours vers 3 680 et sous les moyennes 50 et 100 jours vers 3 826 et 4 080 (FXStreet) ; résistances 3 690–3 702 (Mitrade, FX Leaders) puis 3 740–3 760 (Mitrade) ; environ 85 % de chances d'une hausse de la Fed en janvier et plus de 60 % en mars (Trading Economics) ; supports 3 600, 3 567 (investingLive) puis 3 500",
-  "summary": "C'est Noël : le marché américain est fermé et l'or ne bouge presque pas, toujours vers 3 637 à 20h Paris (Kitco 3 636,10, +0,31 % ; Trading Economics 3 638,64, +0,39 %). Il reste sous la moyenne 200 heures vers 3 656 (investingLive) et proche de ses plus bas depuis environ 15 mois, avec un dollar stable vers 106,11 (Trading Economics). Environ 85 % de chances d'une hausse de la Fed en janvier et plus de 60 % en mars (Trading Economics) pèsent toujours sur l'or : le biais reste vendeur sur rebond. Aucun plan n'est touché ni annulé : la vente vers 3 692 attend toujours une remontée dans 3 685–3 698. Presque aucun volume aujourd'hui : mieux vaut attendre la reprise normale des échanges.",
+  "summary": "C'est Noël : le marché américain est fermé et l'or ne bouge presque pas, toujours vers 3 637 à 21h Paris (Kitco 3 636,10, +0,31 % ; Trading Economics 3 638,64, +0,39 %). Il reste sous la moyenne 200 heures vers 3 656 (investingLive) et proche de ses plus bas depuis environ 15 mois, avec un dollar stable vers 106,11 (Trading Economics). Environ 85 % de chances d'une hausse de la Fed en janvier et plus de 60 % en mars (Trading Economics) pèsent toujours sur l'or : le biais reste vendeur sur rebond. Aucun plan n'est touché ni annulé : la vente vers 3 692 attend toujours une remontée dans 3 685–3 698. Presque aucun volume aujourd'hui : mieux vaut attendre la reprise normale des échanges.",
   "setups": [
     {
       "side": "sell",
@@ -1465,11 +1465,11 @@
   ],
   "sources": [
     {
-      "title": "Kitco : or 3 636,10, +11,20 (+0,31 %), plage du jour 3 635,80–3 637,80, marché de Noël figé (25 déc., 20h Paris)",
+      "title": "Kitco : or 3 636,10, +11,20 (+0,31 %), plage du jour 3 635,80–3 637,80, marché de Noël figé (25 déc., 21h Paris)",
       "url": "https://www.kitco.com/charts/gold"
     },
     {
-      "title": "Trading Economics : or 3 638,64, +0,39 %, « Gold Rises but Remains Near Multi-Month Lows », 85 % de chances d'une hausse en janvier, dollar 106,11 (25 déc., 20h Paris)",
+      "title": "Trading Economics : or 3 638,64, +0,39 %, « Gold Rises but Remains Near Multi-Month Lows », 85 % de chances d'une hausse en janvier, dollar 106,11 (25 déc., 21h Paris)",
       "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
