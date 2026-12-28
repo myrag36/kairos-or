@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T15:05:00Z",
-  "price": 3585,
-  "change": -1.5,
-  "priceTime": "28 déc. · 16h05 Paris (Trading Economics 3 585,51, -1,46 % ; plus bas de la nuit 3 584,40 selon Kitco)",
+  "updatedAt": "2026-12-28T16:05:00Z",
+  "price": 3595,
+  "change": -1.2,
+  "priceTime": "28 déc. · 17h05 Paris (Trading Economics 3 595,10, -1,20 % ; nouveau plus bas du jour 3 581,10 selon Kitco)",
   "bias": "sell",
-  "biasLabel": "Vendeur à court terme (vente sur rebond) : à la reprise après Noël, l'or recule vers 3 600 (Kitco 3 597,50, -1,05 %) après un plus bas à 3 584,40 ; il a cassé le support 3 625–3 635 (Mitrade) et reste sous la moyenne 200 périodes 4 h vers 3 743 (FX Leaders) ; RSI 4 h 43 ; environ 85 % de chances d'une hausse de la Fed en janvier et plus de 60 % en mars (Trading Economics) ; dollar vers 106,4 ; résistances 3 657–3 667, 3 700–3 710 puis 3 740–3 760 (Mitrade) ; supports 3 580–3 600 (FX Leaders), 3 565–3 582 (Mitrade) puis 3 460–3 500",
-  "summary": "Le marché reprend après Noël et l'or baisse encore : vers 3 585 à 16h05 Paris (Trading Economics 3 585,51, -1,46 %), sous 3 590, après un plus bas à 3 584,40 dans la nuit, près de son plus bas de 15 mois (Trading Economics). Le dollar monte vers 106,38 et les marchés voient toujours environ 85 % de chances d'une hausse de la Fed en janvier (CME FedWatch via FXEmpire). Les tensions au Moyen-Orient, avec des attaques iraniennes contre des pétroliers, font surtout craindre plus d'inflation, donc des taux plus hauts : cela pèse sur l'or. L'or teste la zone 3 580–3 600 et reste sous la moyenne 20 jours vers 3 679 (FinScans) : le biais reste vendeur sur rebond, aucun plan n'est touché. Londres est fermée aujourd'hui et les minutes de la Fed tombent mercredi 30 déc. à 20h Paris : prudence.",
+  "biasLabel": "Vendeur à court terme (vente sur rebond) : à la reprise après Noël, l'or recule vers 3 595 (Trading Economics 3 595,10, -1,20 %) après un plus bas à 3 581,10 (Kitco) ; il a cassé le support 3 625–3 635 (Mitrade) et reste sous la moyenne 200 périodes 4 h vers 3 743 (FX Leaders) ; RSI 4 h 43 ; environ 85 % de chances d'une hausse de la Fed en janvier et plus de 60 % en mars (Trading Economics) ; dollar vers 106,4 ; résistances 3 657–3 667, 3 700–3 710 puis 3 740–3 760 (Mitrade) ; supports 3 580–3 600 (FX Leaders), 3 565–3 582 (Mitrade) puis 3 460–3 500",
+  "summary": "L'or reste en baisse à la reprise après Noël : vers 3 595 à 17h05 Paris (Trading Economics 3 595,10, -1,20 %), après un nouveau plus bas du jour à 3 581,10 (Kitco), près de son plus bas de 15 mois (Trading Economics). Le dollar monte vers son plus haut de 21 mois et les marchés voient toujours plus de 80 % de chances d'une hausse de la Fed en janvier et environ 60 % en mars (Trading Economics). Les tensions au Moyen-Orient font surtout craindre plus d'inflation, donc des taux plus hauts : cela pèse sur l'or. L'or rebondit un peu sur la zone 3 580–3 600 mais reste sous la moyenne 20 jours vers 3 679 (FinScans) : le biais reste vendeur sur rebond, aucun plan n'est touché. Londres est fermée aujourd'hui et les minutes de la Fed tombent mercredi 30 déc. à 20h Paris : prudence.",
   "setups": [
     {
       "side": "sell",
@@ -1276,10 +1276,10 @@
     }
   ],
   "noTrade": [
-    "Ne pas vendre au prix actuel : l'or est vers 3 600, loin sous la zone 3 685–3 698 ; attendre une remontée et une bougie 1 h de rejet.",
+    "Ne pas vendre au prix actuel : l'or est vers 3 595, loin sous la zone 3 685–3 698 ; attendre une remontée et une bougie 1 h de rejet.",
     "Ne pas vendre au-dessus de 3 706 en clôture 1 h : la vente vers 3 692 est alors annulée ; au-dessus de 3 762, la vente vers 3 745 aussi.",
     "Ne pas acheter pour l'instant : la Fed devrait monter ses taux en janvier et l'or a cassé 3 625–3 635 ; pas d'achat contre la tendance sans nouveau signal.",
-    "Ne pas vendre dans le creux vers 3 580–3 600 : support (FX Leaders), déjà défendu cette nuit à 3 584 ; risque de rebond.",
+    "Ne pas vendre dans le creux vers 3 580–3 600 : support (FX Leaders), déjà défendu à 3 581–3 584 (Kitco) ; risque de rebond.",
     "Londres fermée ce lundi 28 déc. (pas de prix LBMA) : peu de volume, mouvements brusques possibles.",
     "Risque maximum de 1 % du capital par trade, stop toujours posé dès l'entrée."
   ],
@@ -1492,11 +1492,11 @@
   ],
   "sources": [
     {
-      "title": "Trading Economics : « Gold Falls on Stronger Dollar », or 3 585,51, -1,46 %, plus de 80 % de chances d'une hausse en janvier, environ 60 % en mars, dollar 106,43 (28 déc., 16h Paris)",
+      "title": "Trading Economics : « Gold Falls on Stronger Dollar », or 3 595,10, -1,20 %, plus de 80 % de chances d'une hausse en janvier, environ 60 % en mars, dollar vers un plus haut de 21 mois (28 déc., 17h Paris)",
       "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
-      "title": "Kitco : or 3 589,10, -1,28 %, plage 3 584,40–3 643,90 (28 déc., 14h19 Paris)",
+      "title": "Kitco : or 3 590,60, -1,24 %, plage 3 581,10–3 643,90 (28 déc., 16h11 Paris)",
       "url": "https://www.kitco.com/charts/gold"
     },
     {
