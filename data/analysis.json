@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T18:05:00Z",
-  "price": 3587,
+  "updatedAt": "2026-12-28T19:05:00Z",
+  "price": 3586,
   "change": -1.4,
-  "priceTime": "28 déc. · 19h05 Paris (Trading Economics 3 586,47, -1,43 % ; plus bas du jour 3 581,10 selon Kitco, 3 585,06 selon FXBrokerTrust)",
+  "priceTime": "28 déc. · 20h05 Paris (Trading Economics 3 586,93, -1,42 % ; plus bas du jour 3 581,10 selon Kitco)",
   "bias": "sell",
-  "biasLabel": "Vendeur à court terme (vente sur rebond) : à la reprise après Noël, l'or recule vers 3 587 (Trading Economics 3 586,47, -1,43 %) après un plus bas à 3 581,10 (Kitco) ; il a cassé le support 3 625–3 635 (Mitrade) et reste sous la moyenne 200 périodes 4 h vers 3 743 (FX Leaders) ; RSI 4 h 43 ; environ 85 % de chances d'une hausse de la Fed en janvier et plus de 60 % en mars (Trading Economics) ; dollar vers 106,4 ; résistances 3 657–3 667, 3 700–3 710 puis 3 740–3 760 (Mitrade) ; supports 3 580–3 600 (FX Leaders), 3 565–3 582 (Mitrade) puis 3 460–3 500",
-  "summary": "L'or reste en baisse à la reprise après Noël : vers 3 587 à 19h05 Paris (Trading Economics 3 586,47, -1,43 %), au-dessus du plus bas du jour à 3 581,10 (Kitco), près de son plus bas de 15 mois (Trading Economics). Le dollar monte vers son plus haut de 21 mois et les marchés voient toujours plus de 80 % de chances d'une hausse de la Fed en janvier et environ 60 % en mars (Trading Economics). Les tensions au Moyen-Orient font surtout craindre plus d'inflation, donc des taux plus hauts : cela pèse sur l'or. L'or tient pour l'instant la zone 3 580–3 600 mais reste sous la moyenne 20 jours vers 3 679 (FinScans) : le biais reste vendeur sur rebond, aucun plan n'est touché. Londres est fermée aujourd'hui et les minutes de la Fed tombent mercredi 30 déc. à 20h Paris : prudence.",
+  "biasLabel": "Vendeur à court terme (vente sur rebond) : à la reprise après Noël, l'or recule vers 3 586 (Trading Economics 3 586,93, -1,42 %) après un plus bas à 3 581,10 (Kitco) ; il a cassé le support 3 625–3 635 (Mitrade) et reste sous la moyenne 200 périodes 4 h vers 3 743 (FX Leaders) ; RSI 4 h 43 ; environ 85 % de chances d'une hausse de la Fed en janvier et plus de 60 % en mars (Trading Economics) ; dollar vers 106,4 ; résistances 3 657–3 667, 3 700–3 710 puis 3 740–3 760 (Mitrade) ; supports 3 580–3 600 (FX Leaders), 3 565–3 582 (Mitrade) puis 3 460–3 500",
+  "summary": "L'or reste en baisse à la reprise après Noël : vers 3 586 à 20h05 Paris (Trading Economics 3 586,93, -1,42 %), au-dessus du plus bas du jour à 3 581,10 (Kitco), près de son plus bas de 15 mois (Trading Economics). Le dollar monte vers son plus haut de 21 mois et les marchés voient toujours plus de 80 % de chances d'une hausse de la Fed en janvier et environ 60 % en mars (Trading Economics). Les tensions au Moyen-Orient font surtout craindre plus d'inflation, donc des taux plus hauts : cela pèse sur l'or. L'or tient pour l'instant la zone 3 580–3 600 mais reste sous la moyenne 20 jours vers 3 679 (FinScans) : le biais reste vendeur sur rebond, aucun plan n'est touché. Londres est fermée aujourd'hui et les minutes de la Fed tombent mercredi 30 déc. à 20h Paris : prudence.",
   "setups": [
     {
       "side": "sell",
@@ -1492,12 +1492,12 @@
   ],
   "sources": [
     {
-      "title": "Trading Economics : « Gold Falls on Stronger Dollar », or 3 586,47, -1,43 %, plus de 80 % de chances d'une hausse en janvier, environ 60 % en mars, dollar vers un plus haut de 21 mois, minutes de la Fed mercredi (28 déc., 19h Paris)",
+      "title": "Trading Economics : « Gold Falls on Stronger Dollar », or 3 586,93, -1,42 %, plus de 80 % de chances d'une hausse en janvier, environ 60 % en mars, dollar vers un plus haut de 21 mois, minutes de la Fed mercredi (28 déc., 20h Paris)",
       "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
-      "title": "FXBrokerTrust : « Spot Gold Slips Below $3,600 as 2027 Rate Hikes Loom », or 3 592,16 (-1,26 %), plus bas du jour 3 585,06, plus haut 3 643,07, deux hausses de la Fed attendues en 2027 (28 déc.)",
-      "url": "https://www.fxbrokertrust.com/insights/spot-gold-slips-below-3600-as-2027-rate-hikes-loom"
+      "title": "MyJoyOnline (Reuters) : « Gold drops over 1% as Fed rate-hike bets, firm dollar weigh », or au comptant 3 592,51 (-1,3 %), contrat de février 3 605, 85 % de chances d'une hausse en janvier (CME FedWatch) (28 déc.)",
+      "url": "https://www.myjoyonline.com/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh/"
     },
     {
       "title": "Business Recorder : l'or au comptant -1 % à 3 604,49 à 6h54 Paris, contrat de février 3 617,10, 85 % de chances d'une hausse en janvier (28 déc.)",
