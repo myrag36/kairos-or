@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T13:05:00Z",
-  "price": 3592,
+  "updatedAt": "2026-12-28T14:20:00Z",
+  "price": 3589,
   "change": -1.3,
-  "priceTime": "28 déc. · 14h00 Paris (Trading Economics 3 591,68, -1,29 % ; Kitco 3 597,70, -1,05 %, plage 3 584,40–3 643,90)",
+  "priceTime": "28 déc. · 15h20 Paris (Kitco 3 589,10, -1,28 %, plage 3 584,40–3 643,90 ; Trading Economics 3 588,31, -1,38 %)",
   "bias": "sell",
   "biasLabel": "Vendeur à court terme (vente sur rebond) : à la reprise après Noël, l'or recule vers 3 600 (Kitco 3 597,50, -1,05 %) après un plus bas à 3 584,40 ; il a cassé le support 3 625–3 635 (Mitrade) et reste sous la moyenne 200 périodes 4 h vers 3 743 (FX Leaders) ; RSI 4 h 43 ; environ 85 % de chances d'une hausse de la Fed en janvier et plus de 60 % en mars (Trading Economics) ; dollar vers 106,4 ; résistances 3 657–3 667, 3 700–3 710 puis 3 740–3 760 (Mitrade) ; supports 3 580–3 600 (FX Leaders), 3 565–3 582 (Mitrade) puis 3 460–3 500",
-  "summary": "Le marché reprend après Noël et l'or baisse encore : vers 3 592 à 14h Paris (Trading Economics 3 591,68, -1,29 % ; Kitco 3 597,70), passé un moment sous 3 590 selon Trading Economics, après un plus bas à 3 584,40 dans la nuit, près de son plus bas de 15 mois (Trading Economics). Le dollar monte vers 106,38 et les marchés voient toujours environ 85 % de chances d'une hausse de la Fed en janvier (CME FedWatch via FXEmpire). Les tensions au Moyen-Orient, avec des attaques iraniennes contre des pétroliers, font surtout craindre plus d'inflation, donc des taux plus hauts : cela pèse sur l'or. L'or teste la zone 3 580–3 600 et reste sous la moyenne 20 jours vers 3 679 (FinScans) : le biais reste vendeur sur rebond, aucun plan n'est touché. Londres est fermée aujourd'hui et les minutes de la Fed tombent mercredi 30 déc. à 20h Paris : prudence.",
+  "summary": "Le marché reprend après Noël et l'or baisse encore : vers 3 589 à 15h20 Paris (Kitco 3 589,10, -1,28 % ; Trading Economics 3 588,31, -1,38 %), passé un moment sous 3 590 selon Trading Economics, après un plus bas à 3 584,40 dans la nuit, près de son plus bas de 15 mois (Trading Economics). Le dollar monte vers 106,38 et les marchés voient toujours environ 85 % de chances d'une hausse de la Fed en janvier (CME FedWatch via FXEmpire). Les tensions au Moyen-Orient, avec des attaques iraniennes contre des pétroliers, font surtout craindre plus d'inflation, donc des taux plus hauts : cela pèse sur l'or. L'or teste la zone 3 580–3 600 et reste sous la moyenne 20 jours vers 3 679 (FinScans) : le biais reste vendeur sur rebond, aucun plan n'est touché. Londres est fermée aujourd'hui et les minutes de la Fed tombent mercredi 30 déc. à 20h Paris : prudence.",
   "setups": [
     {
       "side": "sell",
@@ -1492,11 +1492,11 @@
   ],
   "sources": [
     {
-      "title": "Kitco : or 3 597,70, -38,10 (-1,05 %), plage 3 584,40–3 643,90 (28 déc., 13h09 Paris)",
+      "title": "Kitco : or 3 589,10, -46,70 (-1,28 %), plage 3 584,40–3 643,90 (28 déc., 14h19 Paris)",
       "url": "https://www.kitco.com/charts/gold"
     },
     {
-      "title": "Trading Economics : « Gold Approaches 15-Month Low », or 3 591,68, -1,29 %, sous 3 590 en séance, 85 % de chances d'une hausse en janvier, plus de 60 % en mars, dollar 106,38 (28 déc., 14h Paris)",
+      "title": "Trading Economics : « Gold Approaches 15-Month Low », or 3 588,31, -1,38 %, 85 % de chances d'une hausse en janvier, plus de 60 % en mars, dollar 106,42 (28 déc., 15h Paris)",
       "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
