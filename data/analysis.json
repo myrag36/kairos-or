@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T08:05:00Z",
-  "price": 3613,
-  "change": 0.5,
-  "priceTime": "29 déc. · 9h05 Paris (Trading Economics 3 613,09, +0,54 %)",
+  "updatedAt": "2026-12-29T09:05:00Z",
+  "price": 3616,
+  "change": 0.6,
+  "priceTime": "29 déc. · 10h05 Paris (Trading Economics 3 615,66, +0,61 %)",
   "bias": "sell",
-  "biasLabel": "Vendeur à court terme (vente sur rebond) : l'or reste vers 3 613 (Trading Economics 3 613,09, +0,54 %) après -1,3 % lundi, mais reste dans un canal baissier : résistances 3 637 (R1, FXEmpire), 3 640–3 651 (moyenne 200 heures et haut du canal, FXStreet), ligne de tendance baissière vers 3 666 (FXEmpire) puis 3 685–3 700 ; supports 3 595–3 598 (pivot, FXEmpire, FX Leaders), 3 575 (S1, FXEmpire) puis 3 538 (bas du canal, FXStreet) ; RSI journalier vers 41 ; 83 % de chances d'une hausse de la Fed en janvier (CME FedWatch via FXEmpire)",
-  "summary": "L'or reste en petit rebond ce mardi matin : vers 3 613 à 9h05 Paris (Trading Economics 3 613,09, +0,54 %), après une baisse de plus de 1 % lundi. Le rebond vient d'un dollar un peu moins fort, mais il reste limité car les marchés voient toujours 83 % de chances d'une hausse de la Fed en janvier (CME FedWatch via FXEmpire). Techniquement, l'or reste dans un canal baissier, sous la moyenne 200 heures vers 3 640 et le haut du canal vers 3 651 (FXStreet), avec un RSI journalier vers 41 (FXEmpire) ; le RSI horaire remonte vers 56 (FXStreet). Le biais reste vendeur sur rebond : aucun plan n'est touché, la première zone de vente 3 685–3 698 est environ 70 $ plus haut. Les minutes de la Fed tombent mercredi 30 déc. à 20h Paris : prudence avant ce rendez-vous.",
+  "biasLabel": "Vendeur à court terme (vente sur rebond) : l'or reste vers 3 616 (Trading Economics 3 615,66, +0,61 %) après -1,3 % lundi, mais reste dans un canal baissier : résistances 3 637 (R1, FXEmpire), 3 640–3 651 (moyenne 200 heures et haut du canal, FXStreet), ligne de tendance baissière vers 3 666 (FXEmpire) puis 3 685–3 700 ; supports 3 595–3 598 (pivot, FXEmpire, FX Leaders), 3 575 (S1, FXEmpire) puis 3 538 (bas du canal, FXStreet) ; RSI journalier vers 41 ; 83 % de chances d'une hausse de la Fed en janvier (CME FedWatch via FXEmpire)",
+  "summary": "L'or reste en petit rebond ce mardi matin : vers 3 616 à 10h05 Paris (Trading Economics 3 615,66, +0,61 %), après une baisse de 1,3 % lundi. Le rebond vient d'un dollar un peu moins fort (indice vers 106,36) et des tensions après la frappe américaine sur Cuba (Investing.com), mais il reste limité car les marchés voient toujours 83 % de chances d'une hausse de la Fed en janvier (CME FedWatch via FXEmpire). Techniquement, l'or reste dans un canal baissier, sous la moyenne 200 heures vers 3 640 et le haut du canal vers 3 651 (FXStreet), avec un RSI journalier vers 41 (FXEmpire) ; le RSI horaire remonte vers 56 (FXStreet). Le biais reste vendeur sur rebond : aucun plan n'est touché, la première zone de vente 3 685–3 698 est environ 70 $ plus haut. Les minutes de la Fed tombent mercredi 30 déc. à 20h Paris : prudence avant ce rendez-vous.",
   "setups": [
     {
       "side": "sell",
@@ -1492,8 +1492,12 @@
   ],
   "sources": [
     {
-      "title": "Trading Economics : « Gold Edges Higher », or 3 613,09, +0,54 %, dollar 106,46, gains limités par le dollar et les paris de hausse de la Fed (29 déc., 9h Paris)",
+      "title": "Trading Economics : « Gold Prices Rise », or 3 615,66, +0,61 %, indice dollar 106,36 (29 déc., 10h Paris)",
       "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "Investing.com : « Gold edges higher amid geopolitical risks, but Fed hike bets cap upside », or 3 614,90 (+0,6 %), frappe américaine sur Cuba, 83 % de chances d'une hausse en janvier (CME FedWatch), minutes de la Fed mercredi (29 déc.)",
+      "url": "https://www.investing.com/news/commodities-news/gold-edges-higher-amid-geopolitical-risks-but-fed-hike-bets-cap-upside-5105690"
     },
     {
       "title": "FXStreet : « Gold Price Forecast: XAU/USD attracts bids below $3,600, bears still in control », plus de 80 % de chances d'une hausse en janvier, environ 60 % pour mars, rendement 10 ans au-dessus de 5 % (29 déc.)",
