@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T09:05:00Z",
-  "price": 3555,
-  "change": 0.3,
-  "priceTime": "30 déc. · 10h05 Paris (Trading Economics 3 553–3 556, +0,3 % ; Kitco 3 560,50 à 8h57 Paris)",
+  "updatedAt": "2026-12-30T10:05:00Z",
+  "price": 3549,
+  "change": 0.2,
+  "priceTime": "30 déc. · 11h05 Paris (Trading Economics 3 548–3 550, +0,1 à +0,2 %)",
   "bias": "sell",
-  "biasLabel": "Vendeur à court terme (vente sur rebond) : l'or reste vers 3 555 (Trading Economics 3 553–3 556, +0,3 %) après un plus bas du mois à 3 531–3 538 en Asie, mais reste sous la moyenne 200 heures vers 3 625 et le haut du canal baissier vers 3 632 (TalkMarkets) ; moyenne 21 jours vers 3 673,50, 50 jours vers 3 791 (FXStreet) ; supports 3 523 (bas du canal), 3 500 puis le plus bas de l'année 3 426 ; RSI journalier vers 38 ; plus de 80 % de chances d'une hausse de la Fed en janvier (CME FedWatch via TalkMarkets)",
-  "summary": "L'or reste calme : vers 3 555 à 10h05 Paris (Trading Economics 3 553–3 556, +0,3 %), après un plus haut du matin à 3 573,70 et un plus bas du mois vers 3 531 en Asie (Kitco). Le dollar reste vers 106,9, près de son plus haut depuis 21 mois, et le rendement américain vers 5,09 % (Trading Economics) ; les marchés voient environ 84 % de chances d'une hausse de la Fed en janvier et 62 % d'une autre en mars (CME FedWatch via Reuters et Mitrade). Techniquement, l'or reste sous la moyenne 200 heures vers 3 625 et la moyenne 20 jours vers 3 680 ; RSI journalier vers 37, support à la bande de Bollinger basse vers 3 530 (Mitrade). Le biais reste vendeur sur rebond : aucun plan n'est touché, la première zone de vente 3 685–3 698 est environ 130 $ plus haut. Les minutes de la Fed tombent ce soir à 20h Paris, dans un marché de fin d'année peu actif : prudence avant ce rendez-vous.",
+  "biasLabel": "Vendeur à court terme (vente sur rebond) : l'or reste vers 3 549 (Trading Economics 3 548–3 550, +0,1 à +0,2 %) après un plus bas du mois à 3 531–3 538 en Asie, mais reste sous la moyenne 200 heures vers 3 625 et le haut du canal baissier vers 3 632 (TalkMarkets) ; moyenne 21 jours vers 3 673,50, 50 jours vers 3 791 (FXStreet) ; supports 3 523 (bas du canal), 3 500 puis le plus bas de l'année 3 426 ; RSI journalier vers 38 ; plus de 80 % de chances d'une hausse de la Fed en janvier (CME FedWatch via TalkMarkets)",
+  "summary": "L'or reste calme : vers 3 549 à 11h05 Paris (Trading Economics 3 548–3 550, +0,1 à +0,2 %), après un plus haut du matin à 3 573,70 et un plus bas du mois vers 3 531 en Asie (Kitco). Le dollar reste vers 106,9, près de son plus haut depuis 21 mois, et le rendement américain vers 5,08 % (Trading Economics) ; les marchés voient environ 84 % de chances d'une hausse de la Fed en janvier et 62 % d'une autre en mars (CME FedWatch via Reuters et Mitrade). Techniquement, l'or reste sous la moyenne 200 heures vers 3 625 et la moyenne 20 jours vers 3 680 ; RSI journalier vers 37, support à la bande de Bollinger basse vers 3 530 (Mitrade). Le biais reste vendeur sur rebond : aucun plan n'est touché, la première zone de vente 3 685–3 698 est environ 135 $ plus haut. Les minutes de la Fed tombent ce soir à 20h Paris, dans un marché de fin d'année peu actif : prudence avant ce rendez-vous.",
   "setups": [
     {
       "side": "sell",
@@ -1291,7 +1291,7 @@
     }
   ],
   "noTrade": [
-    "Ne pas vendre au prix actuel : l'or est vers 3 555, environ 130 $ sous la zone 3 685–3 698 ; attendre une remontée et une bougie 1 h de rejet.",
+    "Ne pas vendre au prix actuel : l'or est vers 3 549, environ 135 $ sous la zone 3 685–3 698 ; attendre une remontée et une bougie 1 h de rejet.",
     "Ne pas vendre au-dessus de 3 706 en clôture 1 h : la vente vers 3 692 est alors annulée ; au-dessus de 3 762, la vente vers 3 745 aussi.",
     "Ne pas acheter pour l'instant : la Fed devrait monter ses taux en janvier et l'or a cassé 3 625–3 635 ; pas d'achat contre la tendance sans nouveau signal.",
     "Ne pas vendre dans le creux vers 3 525–3 575 : bas du canal baissier vers 3 523 (TalkMarkets) et seuil 3 500 proches, l'or tient vers 3 560 après un plus bas à 3 531.",
@@ -1507,6 +1507,10 @@
   ],
   "sources": [
     {
+      "title": "Trading Economics : « Gold Holds Losses Ahead of Fed Minutes », or 3 548–3 550 (+0,1 à +0,2 %), dollar 106,91, rendement 5,08 % (30 déc., 11h Paris)",
+      "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
       "title": "Mitrade (FXStreet) : « Gold slumps below $3,550, set for weakest year since 2013 ahead of Fed Minutes », Bollinger basse 3 530, moyenne 20 jours 3 680, RSI 37,25, 83,8 % de chances d'une hausse en janvier (30 déc., matin)",
       "url": "https://www.mitrade.com/insights/commodity-analysis/gold/fxstreet-XAUUSDXAGUSDUSDOLLARF-202612300942"
     },
@@ -1517,10 +1521,6 @@
     {
       "title": "Kitco : or 3 560,50 (+0,5 %), plus bas du jour 3 531, plus haut 3 573,70 (30 déc., 8h57 Paris)",
       "url": "https://www.kitco.com/charts/gold"
-    },
-    {
-      "title": "Trading Economics : « Gold Holds Losses Ahead of Fed Minutes », or 3 553–3 556 (+0,3 %), dollar 106,89, rendement 5,09 % (30 déc., 10h Paris)",
-      "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
       "title": "TalkMarkets : « Gold Extends Recovery From Monthly Low Beyond $3,550 As USD Bulls Await FOMC Minutes », résistances 3 625 (moyenne 200 heures) et 3 632, support 3 523, plus de 80 % de chances d'une hausse en janvier (30 déc., 7h30 Paris)",
