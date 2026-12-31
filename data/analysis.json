@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T13:05:00Z",
-  "price": 3553,
-  "change": 0.8,
-  "priceTime": "31 déc. · 14h05 Paris (Trading Economics 3 554,45, +0,85 % ; Kitco 3 552,20, +0,77 %)",
+  "updatedAt": "2026-12-31T14:05:00Z",
+  "price": 3571,
+  "change": 1.3,
+  "priceTime": "31 déc. · 15h05 Paris (Trading Economics 3 570–3 573, +1,3 à +1,4 %)",
   "bias": "sell",
-  "biasLabel": "Vendeur à court terme (vente sur rebond) : l'or tient vers 3 553 (+0,8 %, Trading Economics et Kitco) après un rejet sous la résistance 3 568–3 580 (plus haut du jour 3 580,30) et un plus bas vers 3 508, un rachat de fin d'année sans changement de fond (FinScans) ; il reste sous la moyenne 200 périodes 4 h vers 3 611 et le haut du canal vers 3 617 (FinScans) ; résistances 3 568–3 575 puis 3 617–3 624, supports 3 506–3 514 puis 3 480–3 490 (Mitrade) ; une hausse de la Fed reste attendue en janvier (85 %, Mitrade)",
-  "summary": "L'or reste stable en début d'après-midi : vers 3 553 à 14h05 Paris (Trading Economics 3 554,45, +0,85 % ; Kitco 3 552,20, +0,77 %), entre un plus bas du jour vers 3 508 et un plus haut à 3 580,30 (Kitco). Le rebond du matin bute toujours sous la résistance 3 568–3 580 : il vient surtout de rachats dans un marché très calme de fin d'année, pas d'un changement de fond ; les minutes de la Fed restent dures et les marchés voient toujours 85 % de chances d'une hausse en janvier (FXBrokerTrust, FXStreet, Mitrade). Le dollar reste vers 107,1, près de son plus haut depuis 22 mois, et les taux réels restent élevés (Trading Economics, FXBrokerTrust) ; l'or finit l'année en baisse de près de 18 %, sa pire année depuis 2013 (Trading Economics). Techniquement, les résistances sont 3 566–3 580 (R1 3 565,64 et plus haut du jour), 3 595 puis 3 611–3 624 ; les supports sont le pivot 3 543,5, puis 3 506–3 514 et 3 480–3 492 (FXBrokerTrust, Mitrade, FinScans). Le biais reste vendeur sur rebond : aucun plan n'est touché, la première zone de vente 3 685–3 698 est environ 130 $ plus haut ; les inscriptions au chômage US tombent dans moins d'une demi-heure (14h30 Paris, 190 000 attendues, 181 000 avant) : plans en attente.",
+  "biasLabel": "Vendeur à court terme (vente sur rebond) : l'or remonte vers 3 571 (+1,3 %, Trading Economics) après des inscriptions au chômage conformes (188 000, ActionForex) et teste la résistance 3 568–3 580 (plus haut du jour 3 580,30, Kitco) ; un rachat de fin d'année sans changement de fond (FinScans) ; il reste sous la moyenne 200 périodes 4 h vers 3 611 et le haut du canal vers 3 617 (FinScans) ; résistances 3 568–3 580 puis 3 617–3 624, supports 3 506–3 514 puis 3 480–3 490 (Mitrade) ; une hausse de la Fed reste attendue en janvier (85 %, Mitrade)",
+  "summary": "L'or monte un peu en milieu d'après-midi : vers 3 571 à 15h05 Paris (Trading Economics 3 570–3 573, +1,3 à +1,4 %), entre un plus bas du jour vers 3 508 et un plus haut à 3 580,30 (Kitco). Les inscriptions au chômage US sont sorties à 188 000, presque comme prévu (189 000 attendues, 182 000 avant) et les inscriptions continues baissent à 1,637 million (ActionForex) : un chiffre sans surprise, qui ne change rien pour la hausse de la Fed attendue en janvier (85 %, Mitrade). Le dollar reste vers 107,2, près de son plus haut depuis 22 mois (Trading Economics) ; l'or finit l'année en baisse de près de 18 %, sa pire année depuis 2013 (Trading Economics). Techniquement, l'or teste la résistance 3 568–3 580 (R1 3 565,64 et plus haut du jour) ; au-dessus, 3 595 puis 3 611–3 624 ; les supports sont le pivot 3 543,5, puis 3 506–3 514 et 3 480–3 492 (FXBrokerTrust, Mitrade, FinScans). Le biais reste vendeur sur rebond : aucun plan n'est touché, la première zone de vente 3 685–3 698 est environ 115 $ plus haut ; marché très calme de fin d'année, séance obligataire courte et marchés US fermés vendredi.",
   "setups": [
     {
       "side": "sell",
@@ -1237,7 +1237,7 @@
     {
       "name": "Emploi américain",
       "impact": 1,
-      "text": "Mise à jour 24 déc. 15h Paris : inscriptions au chômage publiées mercredi, 181 000 pour la semaine au 19 déc., sous les 190 000 attendus (Trading Economics). NFP d'octobre à 165 000 postes (65 000 attendus), septembre révisé de 29 000 à 60 000, août et septembre relevés de 84 000 au total. Chômage à 4,1 % (4,2 % attendu), salaire horaire +0,4 % sur un mois (+0,3 % attendu) (Trading Economics, Bloomberg). Inscriptions au chômage à 189 000, ADP à 86 000. Un marché du travail aussi solide justifie une hausse des taux. Inscriptions au chômage de la semaine à 200 000 (195 000 attendues, 191 000 révisé la semaine d'avant) ; inscriptions continues à 1,697 million (IndexBox). Jeudi 19 nov. : inscriptions au chômage à 203 000 (197 000 à 199 000 attendues, 202 000 révisé avant), inscriptions continues en forte hausse à 1,763 million (1,71 million attendu) (ActionForex, Newsquawk). Un peu de détente, sans effet sur l'or pour l'instant. Offres d'emploi JOLTS d'octobre à 7,74 millions (7,44 attendus, septembre révisé à 7,525) (FXEmpire, FatTail) : marché du travail toujours solide avant l'ADP et le NFP. Mercredi 2 déc. : ADP de novembre à 76 000 (80 000 attendus), octobre révisé de 86 000 à 67 000, salaires de base +3,3 % sur un an (Kitco, GlobalEye24) : un peu plus faible que prévu, l'or monte. Jeudi 3 déc. : inscriptions au chômage à 181 000 (195 000 attendues, 191 000 révisé avant), plus bas de l'année ; inscriptions continues à 1,73 million (+44 000) (ActionForex, Longbridge) : licenciements toujours faibles, Fed confortée. Vendredi 4 déc. : NFP de novembre à -6 000 postes (80 000 à 86 000 attendus), septembre et octobre révisés de -78 000 au total, chômage en baisse à 4,0 % (4,1 % attendu), salaire horaire +0,2 % sur un mois (0,3 % attendu) et +3,0 % sur un an, taux de participation 61,8 % (FXEmpire, Unusual Whales). Emploi nettement plus faible que prévu : l'or remonte de 3 637 vers 3 700–3 710. Octobre révisé à 144 000 postes (Reuters via rallies.ai) ; l'or remonte ensuite vers 3 720–3 729."
+      "text": "Mise à jour 24 déc. 15h Paris : inscriptions au chômage publiées mercredi, 181 000 pour la semaine au 19 déc., sous les 190 000 attendus (Trading Economics). NFP d'octobre à 165 000 postes (65 000 attendus), septembre révisé de 29 000 à 60 000, août et septembre relevés de 84 000 au total. Chômage à 4,1 % (4,2 % attendu), salaire horaire +0,4 % sur un mois (+0,3 % attendu) (Trading Economics, Bloomberg). Inscriptions au chômage à 189 000, ADP à 86 000. Un marché du travail aussi solide justifie une hausse des taux. Inscriptions au chômage de la semaine à 200 000 (195 000 attendues, 191 000 révisé la semaine d'avant) ; inscriptions continues à 1,697 million (IndexBox). Jeudi 19 nov. : inscriptions au chômage à 203 000 (197 000 à 199 000 attendues, 202 000 révisé avant), inscriptions continues en forte hausse à 1,763 million (1,71 million attendu) (ActionForex, Newsquawk). Un peu de détente, sans effet sur l'or pour l'instant. Offres d'emploi JOLTS d'octobre à 7,74 millions (7,44 attendus, septembre révisé à 7,525) (FXEmpire, FatTail) : marché du travail toujours solide avant l'ADP et le NFP. Mercredi 2 déc. : ADP de novembre à 76 000 (80 000 attendus), octobre révisé de 86 000 à 67 000, salaires de base +3,3 % sur un an (Kitco, GlobalEye24) : un peu plus faible que prévu, l'or monte. Jeudi 3 déc. : inscriptions au chômage à 181 000 (195 000 attendues, 191 000 révisé avant), plus bas de l'année ; inscriptions continues à 1,73 million (+44 000) (ActionForex, Longbridge) : licenciements toujours faibles, Fed confortée. Vendredi 4 déc. : NFP de novembre à -6 000 postes (80 000 à 86 000 attendus), septembre et octobre révisés de -78 000 au total, chômage en baisse à 4,0 % (4,1 % attendu), salaire horaire +0,2 % sur un mois (0,3 % attendu) et +3,0 % sur un an, taux de participation 61,8 % (FXEmpire, Unusual Whales). Emploi nettement plus faible que prévu : l'or remonte de 3 637 vers 3 700–3 710. Octobre révisé à 144 000 postes (Reuters via rallies.ai) ; l'or remonte ensuite vers 3 720–3 729. Jeudi 31 déc. : inscriptions au chômage à 188 000 (189 000 attendues), inscriptions continues 1,637 million (ActionForex) : marché de l'emploi solide, sans surprise."
     },
     {
       "name": "Dollar",
@@ -1291,8 +1291,8 @@
     }
   ],
   "noTrade": [
-    "Inscriptions au chômage US à 14h30 Paris : pas de nouvelle position juste avant ; marché très calme et mouvements brusques possibles.",
-    "Ne pas vendre au prix actuel : l'or est vers 3 557, environ 130 $ sous la zone 3 685–3 698 ; attendre une remontée et une bougie 1 h de rejet.",
+    "Fin de séance avant le Nouvel An : séance obligataire courte aujourd'hui et marchés US fermés vendredi, peu de volume et mouvements brusques possibles.",
+    "Ne pas vendre au prix actuel : l'or est vers 3 571, environ 115 $ sous la zone 3 685–3 698 ; attendre une remontée et une bougie 1 h de rejet.",
     "Ne pas vendre au-dessus de 3 706 en clôture 1 h : la vente vers 3 692 est alors annulée ; au-dessus de 3 762, la vente vers 3 745 aussi.",
     "Ne pas acheter pour l'instant : la Fed devrait monter ses taux en janvier et l'or a cassé 3 625–3 635 ; pas d'achat contre la tendance sans nouveau signal.",
     "Ne pas acheter le rebond par réflexe : il vient de rachats de fin d'année (FinScans) et bute sur 3 568–3 575 puis 3 611–3 624 (Mitrade, FinScans).",
@@ -1510,13 +1510,18 @@
       "at": "2026-12-31T13:30:00Z",
       "event": "Inscriptions hebdomadaires au chômage aux États-Unis",
       "importance": 2,
-      "why": "Jeudi 31 déc. à 14h30 Paris (Mitrade) : 190 000 attendues, 181 000 la semaine passée ; inscriptions continues 1,679 million attendues (FXBrokerTrust). Chiffre bas = marché de l'emploi solide = hausse de la Fed confortée = pression sur l'or ; chiffre haut = petit soutien."
+      "why": "Jeudi 31 déc. à 14h30 Paris (Mitrade) : 190 000 attendues, 181 000 la semaine passée ; inscriptions continues 1,679 million attendues (FXBrokerTrust). Chiffre bas = marché de l'emploi solide = hausse de la Fed confortée = pression sur l'or ; chiffre haut = petit soutien.",
+      "result": "188 000 (189 000 attendues), semaine précédente révisée à 182 000 ; inscriptions continues 1,637 million (ActionForex) : chiffre conforme, sans effet net ; l'or monte ensuite vers 3 570–3 573 (Trading Economics)."
     }
   ],
   "sources": [
     {
-      "title": "Trading Economics : « Gold Falls the Most Since 2013 », or 3 554,45 (+0,85 %), baisse de près de 18 % sur 2026, dollar 107,07 (31 déc., 14h05 Paris)",
+      "title": "Trading Economics : « Gold Falls the Most Since 2013 », or 3 570–3 573 (+1,3 à +1,4 %), baisse de près de 18 % sur 2026, dollar 107,16 (31 déc., 15h05 Paris)",
       "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "ActionForex : « US Initial Jobless Claims Rise to 188k, but Continuing Claims Extend Decline », 188 000 (189 000 attendues), précédent 182 000, continues 1,637 million (31 déc., 14h36 Paris)",
+      "url": "https://www.actionforex.com/live-comments/665501-us-initial-jobless-claims-rise-to-188k-but-continuing-claims-extend-decline/"
     },
     {
       "title": "Kitco : or 3 552,20 (+0,77 %), plus bas du jour 3 508,50, plus haut 3 580,30 (31 déc., 13h45 Paris)",
