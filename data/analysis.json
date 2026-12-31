@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T10:05:00Z",
-  "price": 3566,
-  "change": 1.2,
-  "priceTime": "31 déc. · 11h05 Paris (Trading Economics 3 566,49, +1,19 % ; Kitco 3 561,20, +1,02 % à 8h51)",
+  "updatedAt": "2026-12-31T11:05:00Z",
+  "price": 3550,
+  "change": 0.7,
+  "priceTime": "31 déc. · 12h05 Paris (Trading Economics 3 550,01, +0,72 % ; Kitco 3 550,40, +0,72 % à 11h33)",
   "bias": "sell",
-  "biasLabel": "Vendeur à court terme (vente sur rebond) : l'or rebondit vers 3 566 (+1,2 %, Trading Economics ; 3 561 chez Kitco) après un plus bas vers 3 500–3 508, un rachat de fin d'année sans changement de fond (FinScans) ; il reste sous la moyenne 200 périodes 4 h vers 3 611 et le haut du canal vers 3 617 (FinScans) ; résistances 3 568–3 575 puis 3 617–3 624, supports 3 506–3 514 puis 3 480–3 490 (Mitrade) ; une hausse de la Fed reste attendue en janvier (85 %, Mitrade)",
-  "summary": "L'or rebondit ce matin : vers 3 566 à 11h05 Paris (Trading Economics 3 566,49, +1,19 %), après être passé au-dessus de 3 570 ; plus bas du jour vers 3 508 et plus haut à 3 580,30 (Kitco). Ce rebond vient surtout de rachats dans un marché très calme de fin d'année, pas d'un changement de fond : FXStreet parle d'une « vente sur rebond » et les marchés voient 85 % de chances d'une hausse de la Fed en janvier (FXStreet, Mitrade). Le dollar reste vers 106,9, près de son plus haut depuis 22 mois, et le rendement américain reste au-dessus de 5 % (Trading Economics, FXStreet) ; l'or finit l'année en baisse de plus de 17 %, sa pire année depuis 2013. Techniquement, l'or est au contact de la résistance 3 568–3 575 (3 567,95 chez IC Markets), puis 3 611–3 624 (moyenne 200 périodes 4 h et haut du canal) et la moyenne 21 jours vers 3 670 ; les supports sont 3 506–3 514 puis 3 480–3 490 (Mitrade, FinScans, FXStreet). Le biais reste vendeur sur rebond : aucun plan n'est touché, la première zone de vente 3 685–3 698 est environ 119 $ plus haut ; inscriptions au chômage US à 14h30 Paris.",
+  "biasLabel": "Vendeur à court terme (vente sur rebond) : l'or retombe vers 3 550 (+0,7 %, Trading Economics et Kitco) après un rejet sous la résistance 3 568–3 580 (plus haut du jour 3 580,30) et un plus bas vers 3 508, un rachat de fin d'année sans changement de fond (FinScans) ; il reste sous la moyenne 200 périodes 4 h vers 3 611 et le haut du canal vers 3 617 (FinScans) ; résistances 3 568–3 575 puis 3 617–3 624, supports 3 506–3 514 puis 3 480–3 490 (Mitrade) ; une hausse de la Fed reste attendue en janvier (85 %, Mitrade)",
+  "summary": "L'or recule un peu ce midi : vers 3 550 à 12h05 Paris (Trading Economics 3 550,01, +0,72 % ; Kitco 3 550,40, +0,72 %), après un plus haut du jour à 3 580,30 et un plus bas vers 3 508 (Kitco). Le rebond du matin a buté sur la résistance 3 568–3 575 : il vient surtout de rachats dans un marché très calme de fin d'année, pas d'un changement de fond ; FXStreet parle d'une « vente sur rebond » et les marchés voient toujours 85 % de chances d'une hausse de la Fed en janvier (FXStreet, Mitrade, Trading Economics). Le dollar reste vers 107, près de son plus haut depuis 22 mois, et le rendement américain reste au-dessus de 5 % (Trading Economics, FXStreet) ; l'or finit l'année en baisse de plus de 17 %, sa pire année depuis 2013. Techniquement, les résistances sont 3 568–3 575, puis 3 611–3 624 (moyenne 200 périodes 4 h et haut du canal) et la moyenne 21 jours vers 3 670 ; les supports sont 3 506–3 514 puis 3 480–3 490 (Mitrade, FinScans, FXStreet). Le biais reste vendeur sur rebond : aucun plan n'est touché, la première zone de vente 3 685–3 698 est environ 135 $ plus haut ; inscriptions au chômage US à 14h30 Paris.",
   "setups": [
     {
       "side": "sell",
@@ -1292,7 +1292,7 @@
   ],
   "noTrade": [
     "Inscriptions au chômage US à 14h30 Paris : pas de nouvelle position juste avant ; marché très calme et mouvements brusques possibles.",
-    "Ne pas vendre au prix actuel : l'or est vers 3 566, environ 119 $ sous la zone 3 685–3 698 ; attendre une remontée et une bougie 1 h de rejet.",
+    "Ne pas vendre au prix actuel : l'or est vers 3 550, environ 135 $ sous la zone 3 685–3 698 ; attendre une remontée et une bougie 1 h de rejet.",
     "Ne pas vendre au-dessus de 3 706 en clôture 1 h : la vente vers 3 692 est alors annulée ; au-dessus de 3 762, la vente vers 3 745 aussi.",
     "Ne pas acheter pour l'instant : la Fed devrait monter ses taux en janvier et l'or a cassé 3 625–3 635 ; pas d'achat contre la tendance sans nouveau signal.",
     "Ne pas acheter le rebond par réflexe : il vient de rachats de fin d'année (FinScans) et bute sur 3 568–3 575 puis 3 611–3 624 (Mitrade, FinScans).",
@@ -1531,11 +1531,11 @@
       "url": "https://finscans.com/news/2026/12/31/gold-rebounds-to-3500-as-us-dollar-pauses-amid-thin-year"
     },
     {
-      "title": "Trading Economics : « Gold Set for Biggest Decline Since 2013 », or 3 566,49 (+1,19 %), passé au-dessus de 3 570, indice dollar 106,93 (31 déc., 11h05 Paris)",
+      "title": "Trading Economics : « Gold Set for Biggest Decline Since 2013 », or 3 550,01 (+0,72 %) après un passage au-dessus de 3 570, indice dollar 107,03, hausse de 25 points de base attendue en janvier (31 déc., 12h05 Paris)",
       "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
-      "title": "Kitco : or 3 561,20 (+1,02 %), plus bas du jour 3 508,50, plus haut 3 580,30 (31 déc., 8h51 Paris)",
+      "title": "Kitco : or 3 550,40 (+0,72 %), plus bas du jour 3 508,50, plus haut 3 580,30 (31 déc., 11h33 Paris)",
       "url": "https://www.kitco.com/charts/gold"
     },
     {
