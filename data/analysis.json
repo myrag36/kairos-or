@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T19:05:00Z",
+  "updatedAt": "2027-01-01T20:05:00Z",
   "price": 3576,
   "change": 1.5,
-  "priceTime": "1er janv. · 20h05 Paris, marché fermé (clôture du 31 déc. : Trading Economics 3 578,50, Kitco 3 575,40, +1,4 à +1,5 %)",
+  "priceTime": "1er janv. · 21h05 Paris, marché fermé (clôture du 31 déc. : Trading Economics 3 578,50, Kitco 3 575,40, +1,4 à +1,5 %)",
   "bias": "sell",
   "biasLabel": "Vendeur à court terme (vente sur rebond) : l'or est vers 3 576 (+1,5 %, Trading Economics, Kitco) après un plus haut du jour à 3 594,80, juste sous la résistance 3 595 (Kitco) ; un rachat de fin d'année avant le Nouvel An, l'analyste de FXStreet parle de « vente sur rebond » ; il reste sous toutes les moyennes journalières (21 jours vers 3 670, 50 jours vers 3 779, FXStreet) ; résistances 3 595 puis 3 611–3 624, supports 3 568–3 571 puis 3 506–3 514 (Mitrade, FXStreet) ; une hausse de la Fed reste attendue en janvier (85 %, FXStreet)",
-  "summary": "Jour de l'An (20h Paris) : le marché est fermé et l'or n'a pas bougé depuis jeudi soir ; il reste vers 3 576 (Trading Economics 3 578,50, Kitco 3 575,40, +1,4 à +1,5 %), après un nouveau plus haut du jour à 3 594,80, juste sous la résistance 3 595, et un plus bas vers 3 508 (Kitco). Ce rebond vient surtout de rachats de fin d'année : rien n'a changé pour la Fed, avec une hausse de taux attendue à 85 % en janvier et à plus de 60 % en mars (FXStreet). Le dollar monte vers 107,4 (+0,4 %), près de son plus haut depuis 22 mois (Trading Economics), et l'or finit l'année en baisse de près de 17 à 18 % (FXStreet, Trading Economics). Techniquement, l'or a passé 3 568–3 580 mais reste sous toutes ses moyennes journalières (21 jours vers 3 670, 50 jours vers 3 779) avec un RSI vers 41 (FXStreet) ; au-dessus, 3 595 puis 3 611–3 624 ; les supports sont 3 568–3 571 puis 3 506–3 514 (FXStreet, Mitrade). Le biais reste vendeur sur rebond : aucun plan n'est touché, la première zone de vente 3 685–3 698 est environ 109 $ plus haut, juste au-dessus de la moyenne 21 jours ; marchés fermés ce vendredi 1er janvier, reprise normale lundi.",
+  "summary": "Jour de l'An (21h Paris) : le marché est fermé et l'or n'a pas bougé depuis jeudi soir ; il reste vers 3 576 (Trading Economics 3 578,50, Kitco 3 575,40, +1,4 à +1,5 %), après un nouveau plus haut du jour à 3 594,80, juste sous la résistance 3 595, et un plus bas vers 3 508 (Kitco). Ce rebond vient surtout de rachats de fin d'année : rien n'a changé pour la Fed, avec une hausse de taux attendue à 85 % en janvier et à plus de 60 % en mars (FXStreet). Le dollar monte vers 107,4 (+0,4 %), près de son plus haut depuis 22 mois (Trading Economics), et l'or finit l'année en baisse de près de 17 à 18 % (FXStreet, Trading Economics). Techniquement, l'or a passé 3 568–3 580 mais reste sous toutes ses moyennes journalières (21 jours vers 3 670, 50 jours vers 3 779) avec un RSI vers 41 (FXStreet) ; au-dessus, 3 595 puis 3 611–3 624 ; les supports sont 3 568–3 571 puis 3 506–3 514 (FXStreet, Mitrade). Le biais reste vendeur sur rebond : aucun plan n'est touché, la première zone de vente 3 685–3 698 est environ 109 $ plus haut, juste au-dessus de la moyenne 21 jours ; marchés fermés ce vendredi 1er janvier, reprise normale lundi.",
   "setups": [
     {
       "side": "sell",
@@ -1528,11 +1528,11 @@
   ],
   "sources": [
     {
-      "title": "Trading Economics : or 3 578,50 (+1,53 %), dernière cotation du 31 déc., page mise à jour le 1er janv. (marché fermé, vérifié 20h05 Paris)",
+      "title": "Trading Economics : or 3 578,50 (+1,53 %), dernière cotation du 31 déc., page mise à jour le 1er janv. (marché fermé, vérifié 21h05 Paris)",
       "url": "https://tradingeconomics.com/commodity/gold"
     },
     {
-      "title": "Kitco : or 3 575,40 (+1,43 %), cours figé du Jour de l'An (1er janv., cotation 17h42 Paris, vérifié 20h05)",
+      "title": "Kitco : or 3 575,40 (+1,43 %), cours figé du Jour de l'An (1er janv., cotation 17h42 Paris, vérifié 21h05)",
       "url": "https://www.kitco.com/charts/gold"
     },
     {
